@@ -1,0 +1,331 @@
+/**
+ * E-Learning Custom Styles
+ * Using Thai Sarabun font for better Thai language support
+ */
+
+/* Global Styles */
+* {
+    font-family: 'Sarabun', sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: #212529;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.hero-section h1 {
+    color: white;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Lesson Number Badge */
+.lesson-number {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Lesson Content Styles */
+.lesson-content {
+    background: white;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.lesson-content h1,
+.lesson-content h2,
+.lesson-content h3,
+.lesson-content h4,
+.lesson-content h5,
+.lesson-content h6 {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+.lesson-content h1 {
+    font-size: 2.5rem;
+    border-bottom: 3px solid #0d6efd;
+    padding-bottom: 0.5rem;
+}
+
+.lesson-content h2 {
+    font-size: 2rem;
+    border-bottom: 2px solid #6c757d;
+    padding-bottom: 0.5rem;
+}
+
+.lesson-content h3 {
+    font-size: 1.75rem;
+}
+
+.lesson-content h4 {
+    font-size: 1.5rem;
+}
+
+.lesson-content p {
+    margin-bottom: 1.25rem;
+    text-align: justify;
+    text-indent: 2em;
+}
+
+.lesson-content ul,
+.lesson-content ol {
+    margin-bottom: 1.5rem;
+    padding-left: 2.5rem;
+}
+
+.lesson-content li {
+    margin-bottom: 0.75rem;
+}
+
+.lesson-content strong {
+    color: #212529;
+    font-weight: 600;
+}
+
+.lesson-content em {
+    font-style: italic;
+    color: #495057;
+}
+
+.lesson-content table {
+    margin: 2rem 0;
+}
+
+.lesson-content table th {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.lesson-content table td {
+    padding: 0.75rem;
+}
+
+/* Lesson Header */
+.lesson-header {
+    border-bottom: 3px solid #0d6efd;
+    padding-bottom: 1.5rem;
+}
+
+/* List Group Active State */
+.list-group-item.active {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.list-group-item:hover:not(.active) {
+    background-color: #f8f9fa;
+}
+
+/* Button Styles */
+.btn {
+    border-radius: 8px;
+    padding: 0.625rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #653a8b 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 12px;
+    border: none;
+}
+
+/* Footer */
+footer {
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .lesson-content {
+        font-size: 16px;
+    }
+
+    .lesson-content h1 {
+        font-size: 2rem;
+    }
+
+    .lesson-content h2 {
+        font-size: 1.75rem;
+    }
+
+    .lesson-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .lesson-content h4 {
+        font-size: 1.25rem;
+    }
+
+    .lesson-number {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .btn,
+    footer,
+    .list-group {
+        display: none;
+    }
+
+    .lesson-content {
+        box-shadow: none;
+        border: none;
+    }
+
+    body {
+        background: white;
+    }
+}
+
+/* Loading Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card,
+.lesson-content {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Image Placeholder for Future Use */
+.lesson-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Code Block Styles (if needed in future) */
+.lesson-content code {
+    background-color: #f8f9fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #d63384;
+}
+
+.lesson-content pre {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+.lesson-content pre code {
+    background: none;
+    padding: 0;
+    color: #212529;
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 6: Chapter 6</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 6</h1>
+                        <span class="text-muted small">บทเรียนที่ 6 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">เพจ (Page) และเมนู (Menu)</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p class="lead mb-4" style="text-indent: 2em;">ดังที่ได้กล่าวมาแล้ว เนื้อหาที่อยู่ใน WordPress มีอยู่ด้วยกัน 2 ส่วนคือ โพสต์ (Post) และเพจ (Page) โดยจากบทที่ผ่านมาผู้อ่านคงจะได้ทราบวิธีเขียนโพสต์ และวิธีการนำเอาเนื้อหามาแสดงบนเว็บไซต์อย่างละเอียดไปแล้ว มาถึงบทนี้จะได้กล่าวถึงวิธีสร้างหน้าเพจ ซึ่งก็เป็นวิธีแสดงเนื้อหาของเว็บไซต์อีกรูปแบบหนึ่ง</p>
+                        <p style="text-indent: 2em;">ในแต่ละเพจสามารถแสดงข้อมูลได้ค่อนข้างอิสระ เช่น แสดงลิงก์สำหรับดาวน์โหลด แสดงเว็บบอร์ดให้สื่อสารกัน แสดงแบบฟอร์มสำหรับกรอกข้อมูล หรืออาจเป็นเพียงการแสดงข้อมูลทั่วไป ความสำคัญของหน้าเพจอีกประการหนึ่งคือ WordPress จะใช้หน้าเพจนี้สำหรับสร้างเมนูหลักเพื่อให้ผู้เยี่ยมชมสามารถเข้าไปยังส่วนต่าง ๆ ของเว็บไซต์ได้</p>
+
+                        <h2>ตำแหน่งของเมนู</h2>
+                        <p style="text-indent: 2em;">เมนูหลักของเว็บไซต์ (Main Navigation) คือ เมนูที่ใช้สำหรับเปิดหน้าเพจหลักของเว็บไซต์ สำหรับ WordPress ตำแหน่งของเมนูหลัก จะไม่แน่นอนขึ้นอยู่กับการออกแบบของแต่ละธีม ซึ่งธีมส่วนใหญ่เมนูหลักจะอยู่ด้านบนของเพจ แต่ในบางธีมเมนูหลักอาจอยู่ด้านข้าง</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG1.png" alt="ตำแหน่งของเมนูใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG2.png" alt="ตัวอย่างเมนูของเว็บไซต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เลือกเมนูสำหรับใช้เป็นเมนูหลัก</h2>
+                        <p style="text-indent: 2em;">ในแต่ละธีมจะมีการจัดวางตำแหน่งเมนูที่แตกต่างกัน และมีจำนวนเมนูไม่เท่ากัน เช่น ในธีม Twenty Nineteen จะมีเมนู 2 ชุด คือเมนูหลัก (Top Menu) ซึ่งอยู่ด้านบนของเพจ และเมนูสำหรับลิงก์ไปยังโซเซียล (Social Links Menu) โดยจะแสดงอยู่ในส่วนล่างของเพจ</p>
+                        <p style="text-indent: 2em;">หากเป็นธีม Rara Academic ที่เป็นธีมแบบพรีเมียม (สามารถซื้อได้จากเว็บไซต์ themeforest.net หรือ theme-fusion.com) จะมีเมนูมากถึง 4 เมนู ได้แก่:</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG3.jpg" alt="ตัวอย่างเมนูในธีม Rara Academic" class="img-fluid rounded shadow">
+                        </div>
+
+                        <ul>
+                            <li><strong>Main Navigation</strong> - คือ เมนูหลักของเว็บไซต์</li>
+                            <li><strong>Top Navigation</strong> - คือ เมนูที่อยู่ด้านบนสุดของเว็บไซต์</li>
+                            <li><strong>404 Useful Pages</strong> - คือ เมนูที่จะปรากฏเมื่อเกิดข้อผิดพลาด เช่น ผู้ใช้ไปยังหน้าเพจที่ไม่มีอยู่ในเว็บไซต์</li>
+                            <li><strong>Sticky Header Navigation</strong> - คือ เมนูที่จะปรากฏเมื่อผู้ใช้เลื่อนหน้าจอ (Scroll)</li>
+                        </ul>
+                        <p style="text-indent: 2em;">แม้แต่ละธีมจะมีเมนูหลายแบบและมีความแตกต่างกัน แต่สิ่งที่แต่ละธีมเหมือนกันคือ มีเมนูหลัก (บางธีมอาจเรียกเมนูหลักว่า Main Navigation, Primary Menu หรือ Top Navigation) ดังนั้น จึงควรเริ่มจากกำหนดเมนูหลักก่อน จากนั้นจึงค่อยกำหนดเมนูในตำแหน่งอื่น ๆ เป็นลำดับถัดไป</p>
+
+                        <h2>สร้างเพจ</h2>
+                        <p style="text-indent: 2em;">เพจ (เมนูภาษาไทยใช้คำว่า หน้า) เป็นการแสดงเนื้อหาที่ไม่มีการระบุผู้เขียน ไม่มีการระบุวันเวลา ไม่มีการกำหนดหมวดหมู่ และไม่มีการกำหนดแท็ก (ป้ายกำกับ) เพจจึงเป็นเสมือนหน้ากระดาษที่ใช้แสดงเนื้อหาบนเว็บไซต์ ซึ่งเมื่อใดที่ผู้เยี่ยมชมต้องการดูเนื้อหา ก็ให้เปิดมายังเพจดังกล่าวโดยตรง</p>
+                        <p style="text-indent: 2em;">วิธีสร้างเพจใน WordPress มีลักษณะคล้ายกับการเขียนโพสต์เกือบทุกประการ</p>
+                        <p style="text-indent: 2em;">นอกจากวิธีดังกล่าวข้างต้น ยังสามารถสร้างเพจโดยใช้วิธีคลิกที่ปุ่ม + New (สร้างใหม่) ที่อยู่บน WordPress Toolbar แล้วเลือก Page (หน้า)</p>
+                        <p style="text-indent: 2em;">ในการสร้างเพจจะไม่มีการเลือกประเภทของเนื้อหาเหมือนกับการเขียนโพสต์ นอกจากนั้นเมื่อสร้างเพจขึ้นมาใหม่แล้ว WordPress จะนำชื่อเพจไปสร้างเป็นเมนูโดยอัตโนมัติ (สามารถยกเลิกได้)</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG5.jpg" alt="การสร้างเพจใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG6.jpg" alt="ตัวอย่างการสร้างเพจ" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เมนูที่เกิดจากการสร้างเพจ</h2>
+                        <p style="text-indent: 2em;">เพจจะมีการจัดเรียงด้วยโครงสร้างที่มีลำดับชั้น (เรียกว่า Hierarchy) คือ จะมีการกำหนด Parent Page และ Child Page ซึ่งหมายถึง เพจในระดับชั้นที่สูงกว่า และชั้นที่ต่ำกว่าตามลำดับ</p>
+                        <p style="text-indent: 2em;">ในเบื้องต้น WordPress จะสร้างเพจในระดับที่อยู่ชั้นบนสุด พร้อมกับสร้างเมนูมาให้อัตโนมัติเพื่อให้ผู้เยี่ยมชมเว็บไซต์สามารถเข้าไปดูข้อมูลในเพจดังกล่าวได้ทันที</p>
+                        <p style="text-indent: 2em;">เมื่อดูผลลัพธ์ที่เว็บเพจ และกำหนดให้อยู่ในระดับชั้นบนสุด จะพบเมนู เพจใหม่ และเพจที่สอง ปรากฏที่ด้านบนของเว็บไซต์ ซึ่งเมนูทั้งสองเกิดจากการสร้างเพจใหม่ และเพจที่สองตามลำดับ</p>
+                        <p style="text-indent: 2em;">หลังจากที่ได้สร้างหน้าเพจที่อยู่ในระดับบนไปแล้ว ต่อไปก็ให้สร้างเพจในระดับย่อย ซึ่ง WordPress จะสร้างเมนูย่อยให้อัตโนมัติหรือไม่นั้นจะขึ้นอยู่กับธีมที่เลือกใช้ เช่น หากเราใช้ธีม Twenty Seventeen เมื่อสร้างเพจย่อยก็จะสร้างเมนูย่อยมาให้โดยอัตโนมัติ แต่ถ้าปัจจุบันใช้ธีม Twenty Nineteen ก็จะไม่สร้างเมนูย่อย</p>
+                        <p style="text-indent: 2em;">หลังจากจัดเรียงโครงสร้างเพจแล้ว หากต้องการทราบว่า เพจแต่ละหน้ามีโครงสร้างอย่างไรเป็น Parent หรือเป็น Child หรือมีความสัมพันธ์กับเพจอื่น ๆ อย่างไร สามารถตรวจสอบได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG7.jpg" alt="โครงสร้างเพจแบบ Hierarchy" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG8.jpg" alt="ตัวอย่างโครงสร้าง Parent และ Child Page" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แก้ไขเพจ</h2>
+                        <p style="text-indent: 2em;">วิธีแก้ไขเพจ มีลักษณะคล้ายกับการแก้ไขโพสต์ คือสามารถเข้าไปแก้ไขโดยตรง หรืออาจใช้การแก้ไขอย่างรวดเร็ว (Quick Edit)</p>
+                        <p style="text-indent: 2em;">เมื่อคลิก Quick Edit (แก้ไขอย่างรวดเร็ว) จะพบคำสั่งสำหรับการแก้ไขเพจต่าง ๆ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG9.jpg" alt="การแก้ไขเพจแบบ Quick Edit" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>สร้างเมนูขึ้นใช้เอง</h2>
+                        <p style="text-indent: 2em;">ดังที่ได้กล่าวไปแล้ว เมื่อมีการสร้างเพจ WordPress จะสร้างเมนูให้อัตโนมัติ แต่ลำดับเมนูหลักที่อยู่ด้านบนอาจไม่ตรงกับที่ต้องการ หรืออาจต้องการสร้างเมนูพิเศษเพื่อแสดงยังส่วนต่าง ๆ ของเว็บไซต์ เช่น เมนูด้านข้าง (Sidebar Menu) หรือเมนูส่วนล่าง (Footer Menu) ด้วยเหตุผลดังกล่าว WordPress จึงอนุญาตให้สามารถสร้างเมนูส่วนตัวเพิ่มขึ้นมาใช้งานเองได้</p>
+                        <p style="text-indent: 2em;">ในตัวอย่างหลังจากสร้างเมนูและกำหนดให้เป็นเมนูหลักของเว็บไซต์แล้ว (Top Primary Menu) เมนูจะปรากฏที่ด้านบนของเพจตามต้องการ</p>
+                        <p style="text-indent: 2em;">การใช้งานเมนูจะเกี่ยวข้องกับธีม (Theme) ที่ WordPress ใช้งานอยู่ในขณะนั้น เช่น บางธีมสามารถกำหนดเมนูได้หลายเมนู เช่น เมนูหลัก (Main Navigation), เมนูที่ส่วนล่างของเว็บเพจ (Footer Menu) ตลอดจนสามารถสร้างเมนูที่ด้านข้าง (Sidebar)</p>
+
+                        <h2>แก้ไขปรับแต่งเมนู</h2>
+                        <p style="text-indent: 2em;">WordPress สามารถสร้างเมนูได้หลายชุด หากต้องการปรับแต่งแก้ไขเมนูใด ให้เลือกขึ้นมาปรับแต่งได้ ส่วนกรณีเมนูชุดใดไม่ได้ใช้งานแล้ว สามารถลบทิ้งออกไปได้เช่นเดียวกัน</p>
+
+                        <h2>เปลี่ยนข้อความบนเมนู</h2>
+                        <p style="text-indent: 2em;">จากที่ผ่านมา จะใช้ชื่อเพจหรือชื่อหมวดหมู่มาแสดงบนเมนู แต่หากต้องการแก้ไขชื่อเมนู สามารถเข้าไปยังเมนูที่ต้องการเปลี่ยนและแก้ไขชื่อได้ตามต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG10.jpg" alt="การเปลี่ยนข้อความบนเมนู" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ลบเมนู</h2>
+                        <p style="text-indent: 2em;">หากสร้างเมนูไปแล้วและต้องการลบเมนูเหล่านั้น สามารถเลือกลบเฉพาะบางเมนูหรือลบเมนูทั้งชุดทิ้งไปได้ สิ่งที่ต้องทราบคือ การลบเมนูเป็นเพียงการลบเมนูที่ปรากฏบนหน้าจอ ไม่ใช่การลบเพจ หรือลบหมวดหมู่ หรือลบลิงก์ที่แสดงในเมนูนั้นออกจาก WordPress</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG11.jpg" alt="การลบเมนู" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>กรณีแรก - เลือกลบเฉพาะบางเมนู</h3>
+                        <p style="text-indent: 2em;">เริ่มแรกจะต้องเลือกเสียก่อนว่าจะเข้าไปแก้ไขเมนูชุดใด จากนั้นจึงค่อยเลือกลบเมนูย่อย ๆ ที่ไม่ต้องการทิ้งไป</p>
+
+                        <h3>กรณีสอง - ลบเมนูทั้งชุดทิ้งไป</h3>
+                        <p style="text-indent: 2em;">หากต้องการลบเมนูทั้งชุดทิ้งไป จะต้องเลือกเมนูชุดที่จะลบก่อน จากนั้นจึงค่อยสั่งลบเมนู รายการเมนูทั้งหมดที่อยู่ในชุดนั้นจะถูกลบไปพร้อมกัน</p>
+
+                        <h2>เกี่ยวกับลิงก์ถาวร</h2>
+                        <p style="text-indent: 2em;">ดังที่ได้กล่าวไปแล้ว WordPress มีข้อมูลอยู่ 2 ประเภทหลัก คือ โพสต์ (เรื่อง) และเพจ (หน้า) จะใช้โพสต์สำหรับเขียนเรื่องราวต่าง ๆ ส่วนเพจ คือหน้าเว็บเพจที่ใช้แสดงข้อมูลต่าง ๆ</p>
+                        <p style="text-indent: 2em;">การไปยังเพจหรือโพสต์ที่ต้องการนั้น จะต้องกำหนดลิงก์หรือสร้างเมนู เพื่อให้ผู้เยี่ยมชมเว็บไซต์สามารถคลิกได้สะดวก ซึ่ง WordPress จะสร้างลิงก์มาให้อัตโนมัติอยู่แล้ว โดยจะขึ้นต้นด้วยชื่อโฮสต์ตามด้วยเครื่องหมาย ? และตามด้วยหมายเลขของลิงก์</p>
+                        <p style="text-indent: 2em;">เพื่อความสะดวกต่อผู้ใช้ สามารถเปลี่ยนรูปแบบของลิงก์ใหม่ จุดประสงค์คือ เพื่อให้ผู้เยี่ยมชมเว็บไซต์สามารถสื่อสารได้ง่ายกว่าเดิม เช่น แสดงลิงก์ตามชื่อ ตามวันที่ ตามเดือน</p>
+                        <p style="text-indent: 2em;">หลังจากแก้ไขลิงก์แล้ว ให้กลับไปดูผลลัพธ์ว่า เมื่อคลิกที่เมนู URL ที่ด้านบนจะมีค่าเปลี่ยนแปลงไปอย่างไร</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter6/IMG12.jpg" alt="การเปลี่ยนรูปแบบลิงก์ถาวร" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แก้ปัญหาจากการเปลี่ยนลิงก์ถาวร</h2>
+                        <p style="text-indent: 2em;">ในบางครั้งหลังจากเปลี่ยนแก้ไขลิงก์ถาวรไปแล้ว อาจไม่สามารถเปิดหน้าเพจหรือเปิดโพสต์ได้ ซึ่งปัญหาอาจเกิดจากเว็บเซิร์ฟเวอร์ไม่อนุญาตให้แก้ไขไฟล์ใน WordPress หรืออาจเกิดจากเว็บเซิร์ฟเวอร์ถูกตั้งค่าไม่ให้เปลี่ยนลิงก์ถาวร</p>
+
+                        <h3>กรณีที่ 1 - เว็บเซิร์ฟเวอร์ไม่อนุญาตให้แก้ไขไฟล์</h3>
+                        <p style="text-indent: 2em;">ทุกครั้งที่เปลี่ยนรูปแบบของลิงก์ถาวร WordPress จะเข้าไปแก้ไขข้อมูลในไฟล์ <code>.htaccess</code> หากระบบกำหนดว่าผู้ใช้ไม่สามารถแก้ไขไฟล์ .htaccess ได้ การเปลี่ยนลิงก์ถาวรจึงทำไม่ได้</p>
+                        <p style="text-indent: 2em;"><strong>วิธีแก้ไขปัญหา:</strong> ให้แก้ไขสิทธิ์ในการเข้าแก้ไขไฟล์ (File Permission) ให้เหมาะสม เช่นไฟล์ .htaccess ควรกำหนดเป็น 666 รายละเอียดวิธีเปลี่ยนสิทธิ์ในการใช้งานไฟล์ สามารถดูได้ในบทที่ 11</p>
+
+                        <h3>กรณีที่ 2 - เซิร์ฟเวอร์ถูกตั้งค่าไม่ให้เปลี่ยนลิงก์ถาวร</h3>
+                        <p style="text-indent: 2em;">ทำให้ไม่สามารถเปิดเข้าไปดูเพจหรือโพสต์ได้</p>
+                        <p style="text-indent: 2em;"><strong>วิธีแก้ปัญหา:</strong> ให้แก้ไขการตั้งค่าของเว็บเซิร์ฟเวอร์ เช่น กรณีใช้ Apache เป็นเว็บเซิร์ฟเวอร์ จะต้องเข้าไปแก้ไขค่าที่ไฟล์ <code>httpd.conf</code></p>
+
+                        <h2>ตัวอย่างการแก้ไฟล์ httpd.conf</h2>
+                        <p style="text-indent: 2em;">สำหรับผู้อ่านที่ได้ติดตั้ง XAMPP เพื่อจำลองเครื่องคอมพิวเตอร์เป็นเว็บเซิร์ฟเวอร์นั้น หากแก้ไขลิงก์ถาวรแล้วเข้าไปยังเพจหรือโพสต์ไม่ได้ แนะนำแก้ไขไฟล์ httpd.conf</p>
+                        <p style="text-indent: 2em;">ภายในไฟล์ httpd.conf จะมีโค้ดควบคุมการทำงานของเว็บเซิร์ฟเวอร์ ซึ่งจะแก้ไขโค้ดที่เกี่ยวข้องกับลิงก์ถาวร โดยเปลี่ยนโค้ดจาก <code>AllowOverride None</code> เปลี่ยนเป็น <code>AllowOverride All</code></p>
+                        <p style="text-indent: 2em;">เนื่องจากมีโค้ดภายในไฟล์ httpd.conf จำนวนมาก การไล่โค้ดทีละบรรทัดอาจไม่สะดวก แนะนำให้ใช้คำสั่ง Search เพื่อหาโค้ด AllowOverride ที่อยู่ในไฟล์ httpd.conf</p>
+                        <p style="text-indent: 2em;">หลังจากแก้ไขไฟล์ httpd.conf ไปเรียบร้อยแล้ว จะต้องรีสตาร์ทเว็บเซิร์ฟเวอร์ ซึ่งในกรณีนี้ ให้เปิดปิดการทำงาน Apache ใหม่</p>
+
+                        <h2>แก้ไขลิงก์ถาวรด้วยตนเอง</h2>
+                        <p style="text-indent: 2em;">โดยปกติเมื่อเราเขียนโพสต์ หรือสร้างเพจขึ้นมาใหม่ ทาง WordPress จะสร้างลิงก์มาให้เราอัตโนมัติ ซึ่งการแก้ไขลิงก์ก็สามารถทำได้ แต่มีข้อแม้ว่า การตั้งชื่อลิงก์จะต้องไม่ซ้ำกับชื่อลิงก์เดิมที่มีอยู่ก่อน ซึ่งถ้าเราพยายามตั้งชื่อซ้ำ ทาง WordPress ก็จะใส่ตัวเลขต่อท้ายมาให้อัตโนมัติ</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter5.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter7.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 6 > 1) {
+                window.location.href = 'chapter' + (6 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 6 < 10) {
+                window.location.href = 'chapter' + (6 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

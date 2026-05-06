@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 10: Chapter 10</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 10</h1>
+                        <span class="text-muted small">บทเรียนที่ 10 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">อัพโหลดและแบ็กอัพเว็บไซต์</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p style="text-indent: 2em;">หลังจากที่ได้จัดทำเว็บไซต์ด้วย <code>WordPress</code> เป็นที่เรียบร้อยแล้ว หากต้องการนำเว็บไซต์ไปออนไลน์จริง ต้องอัพโหลดไฟล์ทั้งหมดและฐานข้อมูลของ <code>WordPress</code> ไปยังเว็บเซิร์ฟเวอร์ (Web Server) ของเว็บโฮสติ้ง (Web Hosting) ที่ได้ทำการซื้อเว็บโฮสติ้งไว้แล้ว ในบทนี้จะแนะนำวิธีการใช้ปลั๊กอิน <code>Duplicator</code> ซึ่งทำให้การอัพโหลดเว็บไซต์ไปยังเว็บโฮสติ้งได้สะดวกมากขึ้น นอกจากนี้ ยังมีการแนะนำการสำรองข้อมูล (Backup) เว็บไซต์เพื่อความปลอดภัยอีกด้วย</p>
+
+            <h2>ย้าย WordPress จาก Localhost ไปออนไลน์จริง</h2>
+            <p style="text-indent: 2em;">จากเนื้อหาที่ผ่านมา ได้ทดสอบการทำงานของ <code>WordPress</code> โดยการจำลองเครื่องคอมพิวเตอร์เป็นเว็บเซิร์ฟเวอร์ด้วยการติดตั้ง <code>XAMPP</code> และนำ <code>WordPress</code> มาติดตั้งในเครื่องคอมพิวเตอร์ เพื่อใช้ในการทดสอบการสร้างเว็บไซต์ แต่เมื่อต้องการนำเว็บไซต์ <code>WordPress</code> ออกไปใช้งานจริง จำเป็นที่จะต้องซื้อเว็บโฮสติ้งที่มีให้บริการในประเทศไทย หรือต่างประเทศก็ได้ เพื่อนำเว็บไซต์ที่ได้จัดทำไว้แล้วไปอัพโหลดไปยังเว็บโฮสติ้ง ซึ่งต้องมีการคัดลอกไฟล์ต่างที่อยู่ในโฟลเดอร์ <code>htdocs</code> และฐานข้อมูล (Database) ในเครื่อง (Localhost) นำไปอัพโหลดไปยังเว็บโฮสติ้ง หากทำการคัดลอกไฟล์ทีละไฟล์ไปวางลงในเว็บเซิร์ฟเวอร์ของเว็บโฮสติ้ง อาจเป็นเรื่องที่ยุ่งยากในการนำไฟล์ทั้งหมดที่มีจำนวนมากอัพโหลดไปทีละไฟล์ บวกกับต้องนำฐานข้อมูลไปสร้างในเว็บโฮสติ้ง แล้วไปปรับแก้ไขไฟล์ตั้งค่าฐานข้อมูล (<code>wp-config.php</code>) ด้วย ทำให้ยุ่งยาก และการย้ายเว็บไซต์ <code>WordPress</code> จะมีการเก็บข้อมูลในฐานข้อมูล เช่น ข้อมูลโพสต์ ข้อมูลหน้าเพจ รวมไปถึงลิงก์ (Link) ของเว็บไซต์ จะอ้างอิงไปที่ <code>http://localhost/&lt;ชื่อโปรเจ็กต์&gt;</code> ด้วย เมื่อย้ายเว็บไซต์ไปอยู่ในเว็บเซิร์ฟเวอร์ของเว็บโฮสติ้งแล้ว จะต้องทำการแก้ไขข้อมูลในฐานข้อมูลให้ลิงก์อ้างอิงไปที่เว็บไซต์ด้วย</p>
+
+            <p style="text-indent: 2em;">การใช้งานปลั๊กอิน <code>Duplicator</code> จึงได้ถูกพัฒนาขึ้นมา เพื่อให้การย้ายเว็บไซต์ <code>WordPress</code> จาก Localhost ออกไปเป็นเว็บไซต์จริง หรือเรียกว่า เว็บไซต์ Production ทำได้สะดวกมากยิ่งขึ้น โดยสามารถติดตั้งปลั๊กอินนี้ได้ในเว็บไซต์ <code>WordPress</code> ที่อยู่ใน Localhost แล้วทำการคัดลอกเว็บไซต์ออกมาเป็นแพ็กเกจไฟล์ (Package File) และสามารถนำไปติดตั้งยังเว็บเซิร์ฟเวอร์ของเว็บโฮสติ้งได้อย่างสะดวก</p>
+
+            <h2>ขั้นตอนที่ 1 สร้างแพ็กเกจด้วยปลั๊กอิน Duplicator</h2>
+            <p style="text-indent: 2em;">การคัดลอกเว็บไซต์จาก Localhost ไปติดตั้งยังเว็บเซิร์ฟเวอร์ของเว็บโฮสติ้ง สามารถทำได้ตามขั้นตอนต่อไปนี้</p>
+
+            <h3>1. ติดตั้งปลั๊กอิน Duplicator</h3>
+            <p style="text-indent: 2em;">เลือกเมนู <code>Plugins &gt; Add New Plugin</code> แล้วค้นหาคำว่า <code>Duplicator</code> เลือกติดตั้ง (Install Now) และ Activate ปลั๊กอินดังกล่าว</p>
+
+            <h3>2. สร้างแพ็กเกจ</h3>
+            <p style="text-indent: 2em;">เลือกเมนู <code>Duplicator &gt; Packages</code> แล้วคลิกที่ปุ่ม <code>Create New</code> ในหน้า Setup ให้กำหนดชื่อแพ็กเกจ (Name) ที่ต้องการ แล้วคลิก <code>Next</code></p>
+
+            <h3>3. ตรวจสอบและสร้างแพ็กเกจ</h3>
+            <p style="text-indent: 2em;">ในหน้า Scan ระบบจะทำการตรวจสอบเว็บไซต์และแสดงผลการตรวจสอบ หากไม่มีปัญหา ให้คลิกที่ปุ่ม <code>Build</code> เพื่อสร้างแพ็กเกจ รอจนกว่าการสร้างแพ็กเกจจะเสร็จสมบูรณ์</p>
+
+            <h3>4. ดาวน์โหลดแพ็กเกจ</h3>
+            <p style="text-indent: 2em;">เมื่อสร้างแพ็กเกจเสร็จ จะมีไฟล์ 2 ไฟล์ที่สำคัญคือ</p>
+            <ul>
+                <li>ไฟล์ Installer (<code>installer.php</code>) – ใช้สำหรับติดตั้งเว็บไซต์ในเว็บโฮสติ้ง</li>
+                <li>ไฟล์ Archive (<code>.zip</code>) – ไฟล์บีบอัดที่มีไฟล์และฐานข้อมูลทั้งหมดของเว็บไซต์</li>
+            </ul>
+            <p style="text-indent: 2em;">ให้ดาวน์โหลดทั้งสองไฟล์นี้มาเก็บไว้ที่เครื่องคอมพิวเตอร์</p>
+
+            <h2>ขั้นตอนที่ 2 อัพโหลดไฟล์ไปยังเว็บโฮสติ้ง</h2>
+            <p style="text-indent: 2em;">เมื่อได้แพ็กเกจไฟล์มาแล้ว ขั้นตอนต่อไปคือการอัพโหลดไฟล์ทั้งสองไปยังเว็บโฮสติ้ง โดยมีวิธีการอัพโหลดได้ 2 วิธีคือ</p>
+
+            <h3>วิธีที่ 1 ใช้ FTP Client (เช่น FileZilla)</h3>
+            <ol>
+                <li>ดาวน์โหลดและติดตั้งโปรแกรม <code>FileZilla Client</code> จาก https://filezilla-project.org/</li>
+                <li>เปิดโปรแกรม <code>FileZilla</code> แล้วเชื่อมต่อกับเว็บโฮสติ้งโดยใส่ข้อมูล FTP ที่ได้รับจากเว็บโฮสติ้ง (Host, Username, Password, Port)</li>
+                <li>หาโฟลเดอร์ HTML Root Folder ซึ่งมักจะชื่อว่า <code>public_html</code> หรือ <code>www</code></li>
+                <li>อัพโหลดไฟล์ <code>installer.php</code> และไฟล์ <code>.zip</code> ไปยังโฟลเดอร์นี้</li>
+            </ol>
+
+            <h3>วิธีที่ 2 ใช้ File Manager ในเว็บโฮสติ้ง</h3>
+            <ol>
+                <li>เข้าสู่ระบบ <code>cPanel</code> หรือ Control Panel ของเว็บโฮสติ้ง</li>
+                <li>เลือก <code>File Manager</code></li>
+                <li>ไปที่โฟลเดอร์ <code>public_html</code></li>
+                <li>ใช้ฟังก์ชัน Upload เพื่ออัพโหลดทั้งสองไฟล์</li>
+            </ol>
+
+            <h2>ขั้นตอนที่ 3 สร้างฐานข้อมูลในเว็บโฮสติ้ง</h2>
+            <p style="text-indent: 2em;">ก่อนติดตั้งเว็บไซต์ จำเป็นต้องสร้างฐานข้อมูลใหม่ในเว็บโฮสติ้งก่อน โดยทำตามขั้นตอนดังนี้</p>
+            <ol>
+                <li>เข้าสู่ระบบ <code>cPanel</code> ของเว็บโฮสติ้ง</li>
+                <li>เลือก <code>MySQL Databases</code> หรือ <code>MySQL Database Wizard</code></li>
+                <li>สร้างฐานข้อมูลใหม่ (Create Database) โดยตั้งชื่อตามที่ต้องการ</li>
+                <li>สร้างผู้ใช้ฐานข้อมูล (Create User) โดยกำหนด Username และ Password</li>
+                <li>เชื่อมโยงผู้ใช้กับฐานข้อมูล (Add User to Database) และกำหนดสิทธิ์ ALL PRIVILEGES</li>
+                <li>จดบันทึกข้อมูลฐานข้อมูลดังนี้
+                    <ul>
+                        <li>ชื่อฐานข้อมูล (Database Name)</li>
+                        <li>ชื่อผู้ใช้ (Database User)</li>
+                        <li>รหัสผ่าน (Database Password)</li>
+                        <li>โฮสต์ (Database Host) มักจะเป็น <code>localhost</code></li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h2>ขั้นตอนที่ 4 ติดตั้งเว็บไซต์ด้วย Duplicator Installer</h2>
+            <ol>
+                <li>เปิดเว็บเบราว์เซอร์ แล้วเข้าไปที่ URL <code>http://&lt;ชื่อโดเมน&gt;/installer.php</code></li>
+                <li>ในหน้า Setup อ่านและยอมรับข้อตกลง (Terms & Notices) แล้วคลิก <code>Next</code></li>
+                <li>ในหน้า Install Database ให้ใส่ข้อมูลฐานข้อมูลที่สร้างไว้ในขั้นตอนที่ 3
+                    <ul>
+                        <li>Host (มักเป็น <code>localhost</code>)</li>
+                        <li>Database Name</li>
+                        <li>Database User</li>
+                        <li>Database Password</li>
+                    </ul>
+                </li>
+                <li>คลิกที่ปุ่ม <code>Test Database</code> เพื่อทดสอบการเชื่อมต่อ หากผ่าน ให้คลิก <code>Next</code></li>
+                <li>ระบบจะทำการติดตั้งและอัพเดท URL ของเว็บไซต์ให้อัตโนมัติ</li>
+                <li>เมื่อติดตั้งเสร็จ คลิก <code>Admin Login</code> เพื่อเข้าสู่ระบบผู้ดูแล <code>WordPress</code></li>
+            </ol>
+
+            <h2>ขั้นตอนที่ 5 ตั้งค่า Permission ให้ถูกต้อง</h2>
+            <p style="text-indent: 2em;">หลังจากติดตั้งเว็บไซต์แล้ว ควรตั้งค่า <code>Permission</code> (สิทธิ์การเข้าถึงไฟล์) ให้เหมาะสม โดยทั่วไปควรตั้งค่าดังนี้</p>
+            <ul>
+                <li>โฟลเดอร์ (Folders) = <code>755</code></li>
+                <li>ไฟล์ (Files) = <code>644</code></li>
+            </ul>
+            <p style="text-indent: 2em;">การตั้งค่า Permission สามารถทำได้โดยใช้คำสั่ง <code>chmod</code> ผ่าน SSH หรือใช้ File Manager ในเว็บโฮสติ้ง</p>
+
+            <h3>ความหมายของตัวเลข Permission (0-7)</h3>
+            <p style="text-indent: 2em;">ในระบบ Unix/Linux การกำหนดสิทธิ์การเข้าถึงไฟล์และโฟลเดอร์ใช้ตัวเลข 3 หลัก เช่น <code>755</code> หรือ <code>644</code> โดยแต่ละหลักแทนสิทธิ์ของผู้ใช้ต่าง ๆ ดังนี้</p>
+            <ul>
+                <li>หลักแรก = สิทธิ์ของเจ้าของไฟล์ (Owner)</li>
+                <li>หลักที่สอง = สิทธิ์ของกลุ่มผู้ใช้ (Group)</li>
+                <li>หลักที่สาม = สิทธิ์ของผู้ใช้อื่น ๆ (Others)</li>
+            </ul>
+
+            <p style="text-indent: 2em;">แต่ละหลักมีค่าตัวเลขตั้งแต่ 0-7 ซึ่งมีความหมายดังนี้</p>
+            <ul>
+                <li><code>0</code> = ไม่มีสิทธิ์ใด ๆ (<code>---</code>)</li>
+                <li><code>1</code> = สิทธิ์ในการรันไฟล์ (Execute – <code>x</code>)</li>
+                <li><code>2</code> = สิทธิ์ในการเขียน/แก้ไข (Write – <code>w</code>)</li>
+                <li><code>3</code> = สิทธิ์เขียน + รัน (<code>2+1 = wx</code>)</li>
+                <li><code>4</code> = สิทธิ์ในการอ่าน (Read – <code>r</code>)</li>
+                <li><code>5</code> = สิทธิ์อ่าน + รัน (<code>4+1 = r-x</code>)</li>
+                <li><code>6</code> = สิทธิ์อ่าน + เขียน (<code>4+2 = rw-</code>)</li>
+                <li><code>7</code> = สิทธิ์ทั้งหมด อ่าน + เขียน + รัน (<code>4+2+1 = rwx</code>)</li>
+            </ul>
+
+            <h3>ตัวอย่างการตั้งค่า Permission</h3>
+            <ul>
+                <li><code>755</code> = เจ้าของมีสิทธิ์ทั้งหมด (7) กลุ่มและผู้อื่นมีสิทธิ์อ่านและรัน (5) เหมาะสำหรับโฟลเดอร์ทั่วไป</li>
+                <li><code>644</code> = เจ้าของมีสิทธิ์อ่านและเขียน (6) กลุ่มและผู้อื่นมีสิทธิ์แค่อ่าน (4) เหมาะสำหรับไฟล์ทั่วไป</li>
+                <li><code>777</code> = ทุกคนมีสิทธิ์ทั้งหมด (ไม่แนะนำ เนื่องจากไม่ปลอดภัย) ใช้เฉพาะกรณีจำเป็น เช่น เมื่อติดตั้งหรืออัพเดทปลั๊กอิน</li>
+            </ul>
+
+            <h2>แบ็กอัพฐานข้อมูล WordPress</h2>
+            <p style="text-indent: 2em;">การแบ็กอัพฐานข้อมูล <code>WordPress</code> เป็นสิ่งสำคัญเพื่อป้องกันการสูญหายของข้อมูล โดยสามารถทำได้หลายวิธีดังนี้</p>
+
+            <h3>วิธีที่ 1 ใช้ phpMyAdmin</h3>
+            <ol>
+                <li>เข้าสู่ระบบ <code>cPanel</code> แล้วเลือก <code>phpMyAdmin</code></li>
+                <li>เลือกฐานข้อมูล <code>WordPress</code> ที่ต้องการแบ็กอัพ</li>
+                <li>คลิกที่แท็บ <code>Export</code></li>
+                <li>เลือก Quick หรือ Custom (สำหรับตัวเลือกเพิ่มเติม)</li>
+                <li>เลือกรูปแบบเป็น <code>SQL</code></li>
+                <li>คลิกปุ่ม <code>Export</code> แล้วบันทึกไฟล์ <code>.sql</code> ลงเครื่อง</li>
+            </ol>
+
+            <h3>วิธีที่ 2 ใช้ปลั๊กอิน Duplicator</h3>
+            <p style="text-indent: 2em;">การสร้างแพ็กเกจด้วย <code>Duplicator</code> ตามที่อธิบายไว้ก่อนหน้านี้ จะรวมทั้งไฟล์และฐานข้อมูลไว้ในไฟล์ <code>.zip</code> เดียว ทำให้สะดวกในการสำรองข้อมูลและกู้คืน</p>
+
+            <h2>การกู้คืนฐานข้อมูล</h2>
+            <p style="text-indent: 2em;">หากต้องการกู้คืนฐานข้อมูลจากไฟล์แบ็กอัพ สามารถทำได้โดย</p>
+            <ol>
+                <li>เข้าสู่ระบบ <code>phpMyAdmin</code></li>
+                <li>เลือกฐานข้อมูลที่ต้องการกู้คืน</li>
+                <li>คลิกที่แท็บ <code>Import</code></li>
+                <li>คลิก <code>Choose File</code> แล้วเลือกไฟล์ <code>.sql</code> ที่แบ็กอัพไว้</li>
+                <li>คลิกปุ่ม <code>Import</code> เพื่อนำเข้าข้อมูล</li>
+            </ol>
+
+            <h2>สรุป</h2>
+            <p style="text-indent: 2em;">ในบทนี้ ได้เรียนรู้วิธีการย้ายเว็บไซต์ <code>WordPress</code> จาก Localhost ไปสู่เว็บโฮสติ้งจริงโดยใช้ปลั๊กอิน <code>Duplicator</code> ซึ่งช่วยให้การย้ายเว็บไซต์ทำได้สะดวกและรวดเร็ว รวมถึงได้เรียนรู้เกี่ยวกับการตั้งค่า <code>Permission</code> ที่ถูกต้อง การสำรองข้อมูลและกู้คืนฐานข้อมูล การทำความเข้าใจขั้นตอนเหล่านี้จะช่วยให้สามารถจัดการเว็บไซต์ <code>WordPress</code> ได้อย่างมั่นใจและปลอดภัย</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter9.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <button class="btn btn-outline-secondary" disabled>
+            ไม่มีบทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 10 > 1) {
+                window.location.href = 'chapter' + (10 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 10 < 10) {
+                window.location.href = 'chapter' + (10 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 4: Chapter 4 </title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 4</h1>
+                        <span class="text-muted small">บทเรียนที่ 4 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">เขียนเนื้อหา มีเดีย และลิงก์</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p class="lead mb-4" style="text-indent: 2em;">โดยทั่วไปเว็บไซต์ที่เกี่ยวกับข่าวสารและเทคโนโลยี จะมีการเปลี่ยนแปลงเนื้อหาเพื่อให้ทันต่อเหตุการณ์ สำหรับการเพิ่มเนื้อหาในเว็บไซต์ WordPress จะดำเนินการผ่านการสร้างโพสต์ใหม่</p>
+
+                        <h2>สร้างโพสต์ขึ้นใหม่</h2>
+                        <p style="text-indent: 2em;">สำหรับการสร้างโพสต์ใน WordPress มีหลายวิธี ซึ่งแต่ละวิธีเหมาะกับการใช้งานในสถานการณ์ที่แตกต่างกัน</p>
+
+                        <h3>วิธีแรก</h3>
+                        <p style="text-indent: 2em;">วิธีแรกตามขั้นตอนข้างบนนั้น เป็นการเขียนเนื้อหาลงใน WordPress โดยตรง เหมาะสำหรับการสร้างโพสต์ใหม่ตั้งแต่ต้น</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img1.jpg" alt="การเขียนโพสต์ใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>วิธีที่สอง</h3>
+                        <p style="text-indent: 2em;">สามารถคัดลอกข้อความจากโปรแกรมอื่น เช่น Microsoft Word หรือ Google Docs แล้วนำมาวางใน WordPress ได้โดยตรง</p>
+
+                        <h3>วิธีที่สาม</h3>
+                        <p style="text-indent: 2em;">การนำเข้าเนื้อหาจากไฟล์ภายนอก หรือการใช้เครื่องมือนำเข้าข้อมูลที่ WordPress จัดเตรียมไว้ให้</p>
+
+                        <h2>นำเอาฉบับร่างมาแก้ไข</h2>
+                        <p style="text-indent: 2em;">กรณีที่บันทึกเรื่องราวเป็นฉบับร่างไว้ เนื้อหาในส่วนนี้จะยังไม่ถูกเผยแพร่ในอินเทอร์เน็ต ภายหลังหากต้องการแก้ไขเนื้อหาในส่วนนี้ สามารถทำได้ทุกเมื่อ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img2.jpg" alt="การแก้ไขฉบับร่าง" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ตรวจดูโพสต์ทั้งหมดใน WordPress</h2>
+                        <p style="text-indent: 2em;">เมื่อเขียนโพสต์ไว้แล้ว รายชื่อโพสต์ทั้งที่เผยแพร่และฉบับร่างจะถูกรวบรวมไว้ หากต้องการแก้ไขหรือลบโพสต์ใด สามารถจัดการได้ทันที</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img3.jpg" alt="การตรวจดูโพสต์ทั้งหมด" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ลบโพสต์ที่ไม่ต้องการ</h2>
+                        <p style="text-indent: 2em;">สำหรับโพสต์ที่ล้าสมัยหรือไม่ต้องการแล้ว สามารถลบออกจากเว็บไซต์ได้โดยนำโพสต์ไปทิ้งยังถังขยะ (Trash)</p>
+                        <p style="text-indent: 2em;">ในกรณีที่ต้องการกู้โพสต์ออกจากถังขยะ ให้เปิดถังขยะขึ้นมาแล้วเลือกเรื่องราวที่ต้องการกู้คืน หรือหากต้องการล้างถังขยะทิ้งไป สามารถทำได้เช่นกัน</p>
+                        <p style="text-indent: 2em;">ผู้ดูแลเว็บไซต์บางส่วนไม่นิยมลบโพสต์ทิ้งลงถังขยะ แต่จะกำหนดสถานะเป็นฉบับร่าง (Draft) แทน เพื่อเก็บไว้อ้างอิงในภายหลัง</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img4.jpg" alt="การจัดการโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ปรับแต่งตัวเลือกขณะกรอกเนื้อหา</h2>
+                        <p style="text-indent: 2em;">ใน WordPress มีตัวเลือกต่าง ๆ มากมายที่ช่วยในการปรับแต่งโพสต์ให้เหมาะสมกับความต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img5.jpg" alt="ตัวเลือกการปรับแต่งโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เครื่องมือสำหรับตกแต่งเนื้อหาใน WordPress 5</h2>
+                        <p style="text-indent: 2em;">การแก้ไขเนื้อหาในโพสต์หรือในเพจ WordPress 5 มีการใช้งานตัวแก้ไขแบบใหม่ที่เรียกว่า Gutenberg Block Editor ซึ่งทำให้การจัดการเนื้อหาเป็นเรื่องง่ายและยืดหยุ่นมากขึ้น</p>
+                        <p style="text-indent: 2em;">แต่สำหรับผู้ใช้ที่เคยใช้ Classic Editor มาก่อน ยังสามารถติดตั้งปลั๊กอิน Classic Editor เพื่อใช้งานต่อได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img6.jpg" alt="Gutenberg Block Editor" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เพิ่มย่อหน้าใหม่</h2>
+                        <p style="text-indent: 2em;">ข้อความในแต่ละย่อหน้า จะถือว่าเป็น 1 บล็อก ดังนั้นหากในเนื้อหามีข้อความจำนวน 3 ย่อหน้า ก็แสดงว่ามีบล็อกทั้งสิ้น 3 บล็อก ต่อไปนี้เป็นตัวอย่างการกำหนดย่อหน้าใหม่ลงไปในเนื้อหา</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img7.jpg" alt="การเพิ่มย่อหน้าใหม่" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เปลี่ยนขนาดตัวอักษร</h2>
+                        <p style="text-indent: 2em;">ในแต่ละบล็อกสามารถกำหนดขนาดอักษร เปลี่ยนสีตัวอักษร สิ่งที่ต้องทราบคือ การเปลี่ยนขนาดและสีตัวอักษร จะมีผลต่อทั้งบล็อก ไม่สามารถแก้ไขเฉพาะบางส่วนของบล็อกได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img8.jpg" alt="การเปลี่ยนขนาดตัวอักษร" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เปลี่ยนสีบล็อก</h2>
+                        <p style="text-indent: 2em;">ในแต่ละบล็อกสามารถเปลี่ยนสีพื้นหลัง และสีของตัวอักษรได้ โดยการเปลี่ยนสีนี้จะมีผลทั้งบล็อก</p>
+
+                        <h2>วิธีจัดเรียงบล็อก</h2>
+                        <p style="text-indent: 2em;">เนื่องจากเนื้อหาที่แสดงในโพสต์หรือในเพจมีลักษณะเป็นบล็อกที่เป็นอิสระต่อกัน จึงสามารถใช้วิธีลากเมาส์เพื่อสลับเนื้อหาได้ตามต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img9.jpg" alt="การจัดเรียงบล็อก" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ลบบล็อกที่ไม่ต้องการ</h2>
+                        <p style="text-indent: 2em;">หากเนื้อหาในบล็อกใดไม่ได้ใช้งานแล้ว สามารถลบทิ้งออกไปทั้งบล็อกได้ทันที</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img10.jpg" alt="การลบบล็อกที่ไม่ต้องการ" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ประเภทของบล็อกใน WordPress 5</h2>
+                        <p style="text-indent: 2em;">เนื่องจากเนื้อหาที่เราจะแทรกลงไปในโพสต์หรือในเพจมีหลายรูปแบบ เช่น ข้อความ รูปภาพ วิดีโอ รวมถึงเนื้อหาที่มาจากเว็บไซต์ภายนอกอย่าง YouTube หรือ Twitter</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img11.jpg" alt="ประเภทของบล็อกใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p style="text-indent: 2em;">บล็อกต่าง ๆ ใน WordPress แบ่งออกเป็นหมวดหมู่ ดังนี้</p>
+                        <ul>
+                            <li><strong>Most Used</strong> - บล็อกที่ใช้งานบ่อยที่สุด</li>
+                            <li><strong>Inline Elements</strong> - องค์ประกอบที่แสดงในบรรทัดเดียวกัน</li>
+                            <li><strong>Common Block</strong> - บล็อกทั่วไปที่ใช้บ่อย</li>
+                            <li><strong>Formatting</strong> - เครื่องมือจัดรูปแบบ</li>
+                            <li><strong>Layout Elements</strong> - องค์ประกอบการจัดวาง</li>
+                            <li><strong>Widgets</strong> - วิดเจ็ตต่าง ๆ</li>
+                            <li><strong>Embeds</strong> - การฝังเนื้อหาจากภายนอก</li>
+                            <li><strong>Reusable</strong> - บล็อกที่สามารถนำกลับมาใช้ซ้ำได้</li>
+                        </ul>
+
+                        <p style="text-indent: 2em;">เมื่อต้องการใช้งานรูปแบบใดสามารถเลือกประเภทของบล็อกที่จะใช้งาน หรือใช้วิธีพิมพ์ข้อความค้นหาได้</p>
+
+                        <h2>แบ่งเนื้อหาออกเป็นหลายคอลัมน์</h2>
+                        <p style="text-indent: 2em;">การแบ่งเนื้อหาออกเป็นบล็อกย่อยช่วยให้สามารถจัดรูปแบบการแสดงผลได้ง่าย โดยเฉพาะหากต้องการแบ่งเนื้อหาออกเป็นหลายคอลัมน์ สามารถทำได้ด้วยการใช้บล็อก Columns</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img12.jpg" alt="การแบ่งเนื้อหาเป็นหลายคอลัมน์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img13.jpg" alt="การแทรก YouTube ลงในโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แทรก YouTube ลงในโพสต์</h2>
+                        <p style="text-indent: 2em;">สามารถนำวิดีโอจาก YouTube มาฝังลงในโพสต์ได้ เพียงเลือกบล็อก YouTube แล้วใส่ URL ของวิดีโอที่ต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img14.jpg" alt="การแทรก YouTube ลงในโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ตกแต่งเนื้อหาด้วย Classic Editor</h2>
+                        <p style="text-indent: 2em;">หากต้องการปรับแต่งข้อความโดยละเอียด การตกแต่งโดยใช้ Classic Editor อาจจะเป็นทางเลือกที่ดีสำหรับผู้ที่คุ้นเคยกับเครื่องมือแบบเดิม</p>
+                        <p style="text-indent: 2em;">สำหรับผู้อ่านที่คุ้นเคยกับ Microsoft Word หรือโปรแกรมจัดการเอกสารทั่วไป จะพบว่า Classic Editor มีความคล้ายคลึงกัน</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter4/img15.jpg" alt="Classic Editor" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>ความหมายของแต่ละปุ่มที่อยู่บนเครื่องมือ Classic Editor</h3>
+                        <ul>
+                            <li><strong>Paragraph</strong> - กำหนดรูปแบบย่อหน้า โดยสามารถกำหนดหัวข้อหลัก หรือเป็นข้อความทั่วไป</li>
+                            <li><strong>B</strong> - ทำตัวอักษรหนา (Bold)</li>
+                            <li><strong>I</strong> - ทำตัวอักษรเอียง (Italic)</li>
+                            <li>แสดงเครื่องหมายหน้าหัวข้อ (Bullet List)</li>
+                            <li>แสดงลำดับ (Numbered List)</li>
+                            <li><strong>""</strong> - สร้างข้อความแบบ Blockquote</li>
+                            <li>ชิดซ้าย (Align Left)</li>
+                            <li>กึ่งกลาง (Align Center)</li>
+                            <li>ชิดขวา (Align Right)</li>
+                            <li>เพิ่มลิงก์ (Insert Link)</li>
+                            <li>ยกเลิกลิงก์ (Remove Link)</li>
+                            <li>กำหนดตำแหน่งของเคอร์เซอร์</li>
+                            <li>แทรกมีเดียต่าง ๆ เช่น รูปภาพ วิดีโอ ไฟล์เสียง</li>
+                            <li>แสดงเครื่องมือเพิ่มเติม</li>
+                        </ul>
+
+                        <p style="text-indent: 2em;">ในภายหลัง หากต้องการเปลี่ยนจากการแก้ไขในโหมด Classic Editor กลับไปใช้ Block Editor สามารถทำได้</p>
+
+                        <hr class="my-5">
+
+                        <!-- เนื้อหาจากบทที่ 5: มีเดียและลิงก์ -->
+                        <h2>มีเดียและลิงก์</h2>
+                        <p class="lead mb-4" style="text-indent: 2em;">สิ่งหนึ่งที่ช่วยให้เว็บไซต์เป็นที่ประทับใจของผู้เข้ามาเยี่ยมชม คือความสวยงามและมีสไตล์ แม้ว่าการทำให้เว็บไซต์เป็นที่ประทับใจนั้นประกอบด้วยหลายปัจจัย แต่ปัจจัยหนึ่งที่ทำให้เว็บมีความน่าสนใจได้คือ การนำภาพและมัลติมีเดียประเภทต่าง ๆ มาใช้ในเว็บไซต์ ไม่ว่าจะเป็นภาพถ่าย สไลด์ วิดีโอ หรือภาพเคลื่อนไหวแบบอื่น ซึ่ง WordPress มีเครื่องมือที่ช่วยให้สามารถจัดการกับไฟล์มีเดียเหล่านี้ได้อย่างง่ายดาย ดังที่จะกล่าวโดยละเอียดในบทนี้</p>
+
+                        <h2>ตำแหน่งที่ใช้เก็บไฟล์อัพโหลด</h2>
+                        <p style="text-indent: 2em;">เมื่อมีการอัพโหลดไฟล์ภาพไปยัง WordPress จะมีการแยกเก็บตามปีและเดือนที่อัพโหลด โดย WordPress จะเก็บไฟล์ที่อัพโหลดไว้ที่โฟลเดอร์ <code>wp-content/uploads</code> โดยจะมีโฟลเดอร์ย่อยที่แสดงว่า ไฟล์ที่อัพโหลดนั้นอยู่ในปีและเดือนใด</p>
+
+                        <h2>โพสต์รูปภาพลงใน WordPress อย่างรวดเร็ว</h2>
+                        <p style="text-indent: 2em;">หากมีรูปภาพที่ต้องการแสดงในเว็บไซต์ สามารถโพสต์รูปภาพลงไปได้อย่างรวดเร็ว โดยใช้ฟีเจอร์ที่ WordPress จัดเตรียมไว้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img17.jpg" alt="โพสต์รูปภาพลงใน WordPress อย่างรวดเร็ว" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แทรกรูปลงในตำแหน่งที่ต้องการ</h2>
+                        <p style="text-indent: 2em;">วิธีที่ทำให้เนื้อเรื่องมีความน่าสนใจยิ่งขึ้นคือ การแทรกรูปภาพลงไปในโพสต์ หรือใช้รูปเพื่อตกแต่งเพจ นอกจากนั้นรูปภาพยังสามารถนำมาใช้เป็นลิงก์ สำหรับเชื่อมไปยังหน้าเพจอื่น ๆ หรือลิงก์ไปยังเว็บไซต์ภายนอกได้</p>
+                        <p style="text-indent: 2em;">การแทรกรูปภาพ จะเริ่มจากกำหนดว่าบล็อกที่จะแสดงข้อมูลจะมีกี่คอลัมน์ จากนั้นจึงค่อยนำเอารูปภาพมาแสดงยังคอลัมน์ที่ต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img2.jpg" alt="แทรกรูปลงในตำแหน่งที่ต้องการ" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เพิ่มรูปภาพไปเก็บไว้ยังคลังรูปภาพ</h2>
+                        <p style="text-indent: 2em;">จากที่ผ่านมา เวลาต้องการนำรูปภาพมาแสดงในโพสต์ สามารถอัพโหลดรูปภาพใหม่ หรือเลือกจากไฟล์ภาพที่อยู่ในคลังรูปภาพ แต่ในทางปฏิบัติแล้ว นิยมอัพโหลดไฟล์ไปเก็บไว้ที่คลังรูปภาพก่อน ซึ่ง WordPress อนุญาตให้อัพโหลดรูปภาพได้หลายภาพพร้อมกัน ส่วนขนาดไฟล์สูงสุดที่สามารถอัพโหลดไปยังเซิร์ฟเวอร์ จะขึ้นกับการตั้งค่าของเซิร์ฟเวอร์ที่ใช้งานอยู่</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img3.jpg" alt="เพิ่มรูปภาพไปเก็บไว้ยังคลังรูปภาพ" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img4.jpg" alt="การจัดการรูปภาพในคลัง" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>การตัดรูปภาพ</h2>
+                        <p style="text-indent: 2em;">หากต้องการเพียงบางส่วนของรูปภาพ สามารถใช้เครื่องมือที่เรียกว่า Crop Tool เพื่อตัดรูปให้เลือกเฉพาะส่วนที่ต้องการได้</p>
+                        <p style="text-indent: 2em;">นอกเหนือจากคำสั่งตัดรูปภาพ (Crop) แล้ว ยังสามารถแก้ไขรูปภาพในแบบอื่น ๆ ได้เมื่อคลิกปุ่ม Edit Original (แก้ไขภาพต้นฉบับ) เช่น การหมุนรูป ปรับขนาดรูป รวมถึงการพลิกรูป</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img5.jpg" alt="การตัดรูปภาพ" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แสดงภาพในแบบแกลเลอรี</h2>
+                        <p style="text-indent: 2em;">นอกจากจะสามารถนำรูปภาพมาแทรกในเนื้อหาของเว็บเพจแล้ว ยังสามารถแสดงรูปภาพเป็นชุดสไตล์แกลเลอรีได้ ดังตัวอย่างจะสร้างโพสต์ใหม่และนำภาพต่าง ๆ แสดงเป็นแกลเลอรีภาพ</p>
+                        <p style="text-indent: 2em;">เมื่อเพิ่มแกลเลอรีไปยังโพสต์ สามารถปรับแต่งคุณสมบัติของแกลเลอรีได้ เช่น จำนวนคอลัมน์ที่จะแสดง ขนาดของภาพ และการจัดเรียง</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img6.jpg" alt="แสดงภาพในแบบแกลเลอรี" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img7.jpg" alt="การตั้งค่าแกลเลอรี" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img8.jpg" alt="ตัวอย่างแกลเลอรีในโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>สร้างลิงก์ไปยังเว็บไซต์ภายนอก</h2>
+                        <p style="text-indent: 2em;">ลิงก์ (Link) ในเว็บเพจถือเป็นหัวใจสำคัญของเว็บไซต์ เพราะช่วยให้สามารถเชื่อมโยงเนื้อหาในแต่ละเว็บเพจเข้าด้วยกันได้ สามารถสร้างลิงก์เพื่อเชื่อมโยงระหว่างเว็บเพจ ระหว่างเว็บไซต์ หรือเชื่อมโยงข้อความที่อยู่ในหน้าเว็บเพจเดียวกัน</p>
+                        <p style="text-indent: 2em;">สามารถกำหนดให้ข้อความ (Text) หรือรูปภาพ (Image) เป็นลิงก์ได้ ซึ่งวิธีการสร้างลิงก์ทำได้ง่ายดายใน WordPress</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img9.jpg" alt="การสร้างลิงก์ใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img10.jpg" alt="ตัวอย่างการสร้างลิงก์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ยกเลิกลิงก์</h2>
+                        <p style="text-indent: 2em;">หลังจากกำหนดลิงก์ไปแล้ว หากต้องการนำลิงก์ออก สามารถทำได้โดยเลือกข้อความหรือรูปภาพที่มีลิงก์ แล้วคลิกปุ่ม Unlink</p>
+
+                        <h3>ขั้นตอนที่ 2 - นำ URL มาใส่ในลิงก์</h3>
+                        <p style="text-indent: 2em;">นำ URL ของไฟล์ไปใส่ในลิงก์ เมื่อมีการคลิกที่ลิงก์ จะเป็นการดาวน์โหลดไฟล์นั้น ๆ โดยอัตโนมัติทันที</p>
+                        <p style="text-indent: 2em;">เมื่อสร้างลิงก์เสร็จเรียบร้อย ให้ไปยังส่วนของ Frontend เพื่อดูผลลัพธ์การกำหนดลิงก์ โดยทดลองคลิกที่ลิงก์จะพบว่าเป็นการดาวน์โหลดไฟล์มายังเครื่องทันที</p>
+
+                        <h2>ตั้งค่าเกี่ยวกับไฟล์มีเดีย</h2>
+                        <p style="text-indent: 2em;">ใน WordPress สามารถอัพโหลดไฟล์มีเดียต่าง ๆ ไม่ว่าจะเป็นภาพ เพลง หรือวิดีโอ ไปเก็บไว้ใน Media Library ซึ่งในการอัพโหลดไฟล์ไปเก็บไว้นั้น สามารถตั้งค่าขนาดไฟล์ภาพที่นำไปแสดงบนเว็บไซต์ได้</p>
+                        <p style="text-indent: 2em;">ทันทีที่อัพโหลดไฟล์ภาพไปยัง WordPress จะมีการคัดลอกไฟล์ภาพออกเป็น 3 ขนาดได้แก่ ภาพขนาดเล็ก (Thumbnail), ภาพขนาดกลาง (Medium) และภาพขนาดใหญ่ (Large) โดยผู้ใช้สามารถระบุรายละเอียดของภาพแต่ละขนาดได้ที่ Settings > Media</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter5/img12.jpg" alt="ตั้งค่าขนาดไฟล์มีเดีย" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เลือกขนาดรูปภาพให้เหมาะสม</h2>
+                        <p style="text-indent: 2em;">เมื่อเข้าดูไฟล์ WordPress ทั้งหมด เราจะพบโฟลเดอร์หลักอยู่ 3 โฟลเดอร์ ได้แก่:</p>
+                        <ul>
+                            <li><strong>โฟลเดอร์ wp-admin</strong> - เก็บข้อมูลเกี่ยวกับระบบการทำงานหลักของ WordPress</li>
+                            <li><strong>โฟลเดอร์ wp-includes</strong> - เก็บข้อมูลที่ถูกอ้างอิงและใช้งานโดยระบบ</li>
+                            <li><strong>โฟลเดอร์ wp-content</strong> - เก็บเนื้อหาของเว็บไซต์ ตัวอย่างเช่น เมื่อเราอัพโหลดไฟล์รูปภาพไปยัง WordPress ก็จะถูกนำไปเก็บไว้ในโฟลเดอร์ uploads ซึ่งอยู่ภายในโฟลเดอร์ wp-content</li>
+                        </ul>
+
+                        <p style="text-indent: 2em;">โดยปกติ เมื่ออัพโหลดไฟล์ภาพเข้าไปยัง WordPress ระบบจะสร้างไฟล์ภาพขนาดอื่น ๆ มาเก็บไว้ด้วย เช่น เมื่ออัพโหลดไฟล์ภาพขนาด 1024x1024 WordPress จะสร้างไฟล์ขนาดเล็ก เช่น 300x300, 150x150 มาให้โดยอัตโนมัติ</p>
+                        <p style="text-indent: 2em;">ดังนั้นเมื่อเข้าไปดูโฟลเดอร์ uploads ซึ่งอยู่ในโฟลเดอร์ wp-content จะพบไฟล์ภาพที่มีหลายขนาด</p>
+                        <p style="text-indent: 2em;">จากข้างต้น จึงสามารถเลือกไฟล์ภาพที่อัพโหลดไว้แล้วในขนาดใหญ่หรือเล็กมาใช้กับเว็บไซต์ได้ ซึ่งการเลือกขนาดที่เหมาะสมจะช่วยให้เว็บไซต์โหลดเร็วขึ้น</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter3.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter5.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 4 > 1) {
+                window.location.href = 'chapter' + (4 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 4 < 10) {
+                window.location.href = 'chapter' + (4 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

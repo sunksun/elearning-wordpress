@@ -1,0 +1,14 @@
+{
+    "name": "elearning/wordpress",
+    "description": "E-Learning system that converts Word documents to online lessons",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpword": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "ELearning\\": "src/"
+        }
+    }
+}

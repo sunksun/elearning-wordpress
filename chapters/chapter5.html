@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 5: Chapter 5</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 5</h1>
+                        <span class="text-muted small">บทเรียนที่ 5 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">ติดตั้งและใช้งานธีม</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p style="text-indent: 2em;">สิ่งหนึ่งที่ทำให้ WordPress เป็นที่นิยมอย่างแพร่หลาย คือการใช้งานธีม (Theme) ที่มีลักษณะคล้ายกับการตกแต่งรูปลักษณ์ให้กับเว็บไซต์ ธีมจะช่วยจัดรูปแบบหน้าตาให้กับเว็บไซต์ พร้อมกับเมนูนำทาง รูปแบบของเนื้อหา Sidebar และ Footer ซึ่งถือเป็นจุดเด่นของ WordPress ที่โดดเด่นเหนือระบบจัดการเนื้อหาอื่น
+
+                        <h2>ทดลองเปลี่ยนธีม</h2>
+                        <p style="text-indent: 2em;">เมื่อติดตั้ง WordPress จะมีธีม 4 ธีมให้เลือกใช้งาน ทั้ง 4 ธีมนี้ได้รับการตั้งชื่อตามชื่อปี จากนั้นมีการเพิ่มเข้ามาทุกปีจนในปัจจุบันมี 7 ธีมด้วยกัน ได้แก่ Twenty Thirteen, Twenty Fourteen, Twenty Fifteen, Twenty Sixteen, Twenty Seventeen, Twenty Eighteen, Twenty Nineteen</p>
+                        <p style="text-indent: 2em;">ธีมเหล่านี้สามารถนำมาใช้งานได้โดยไม่มีค่าใช้จ่าย การออกแบบของธีมเหล่านี้ ถือเป็นธีมตัวอย่างในแต่ละปี และมีการพัฒนาเพิ่มเติมอย่างต่อเนื่อง ธีม Twenty Thirteen ถือเป็นธีมที่ออกแบบตามรูปแบบเก่า ในขณะที่ธีม Twenty Nineteen ถือเป็นธีมที่ทันสมัยที่สุด ส่วน WordPress เองใช้ธีมที่ออกแบบตามรูปแบบของ Twenty Nineteen</p>
+                        <p style="text-indent: 2em;">จากหน้าแรกของ WordPress ให้คลิกไปที่เมนู Appearance →Themes หรือคลิกไปที่ปุ่มเปิดเมนูด้านซ้าย แล้วคลิกไปที่เมนู Appearance →Themes</p>
+                        <p style="text-indent: 2em;">ระบบจะเข้าไปยังหน้าธีม ซึ่งจะเห็นธีมที่ใช้งานอยู่ในปัจจุบัน และธีมอื่น สามารถทดลองเปิดดูได้ หากต้องการเปลี่ยนเป็นธีมใดในหน้านี้ ให้คลิกเลือกธีมนั้นก่อน จากนั้นคลิกปุ่ม Activate หากต้องการเปลี่ยนใช้งานธีมนั้น หรือคลิกปุ่ม Live Preview เพื่อทดลองก่อนว่าหากเปลี่ยนใช้งานธีมนี้แล้วรูปลักษณ์ของเว็บไซต์จะเป็นอย่างไร</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG1.jpg" alt="หน้าจัดการธีมใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG9.jpg" alt="ธีม WordPress 1" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG10.jpg" alt="ธีม WordPress 2" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG11.jpg" alt="ธีม WordPress 3" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG12.jpg" alt="ธีม WordPress 4" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG13.jpg" alt="ธีม WordPress 5" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG14.jpg" alt="ธีม WordPress 6" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG15.jpg" alt="ธีม WordPress 7" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG16.jpg" alt="ธีม WordPress 8" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG17.jpg" alt="ธีม WordPress 9" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG18.jpg" alt="ธีม WordPress 10" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG19.jpg" alt="ธีม WordPress 11" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG20.jpg" alt="ธีม WordPress 12" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG21.jpg" alt="ธีม WordPress 13" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG22.jpg" alt="ธีม WordPress 14" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ติดตั้งธีมฟรีจาก WordPress</h2>
+                        <p style="text-indent: 2em;">นอกจากธีม 7 ธีมที่ติดตั้งมาพร้อมกับ WordPress แล้ว ยังมีธีมฟรีให้ดาวน์โหลดไปใช้งานได้จาก WordPress.org อีกหลายพันธีม ส่วนใหญ่เป็นธีมที่ออกแบบอย่างดี และมีรูปลักษณ์สวยงาม</p>
+                        <p style="text-indent: 2em;">หากต้องการหาธีมฟรีเพื่อนำไปใช้งาน สามารถทำได้โดยคลิกปุ่ม Add New ที่ด้านบน</p>
+                        <p style="text-indent: 2em;">ระบบจะเข้าไปยังหน้า Add Themes ธีมแต่ละตัวสามารถคลิกเลือกเข้าไปดูตัวอย่างได้ ในปัจจุบันมีธีมฟรีให้เลือกใช้งานจำนวนมาก หากต้องการทดลองใช้งานธีมใด สามารถคลิกปุ่ม Install ที่ธีมนั้นได้</p>
+                        <p style="text-indent: 2em;">เมื่อคลิกปุ่ม Install ไปแล้ว ธีมนั้นก็จะถูกดาวน์โหลดมาจาก WordPress.org และติดตั้งลงไปที่เครื่องเว็บเซิร์ฟเวอร์</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG2.jpg" alt="การติดตั้งธีมฟรีจาก WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG3.jpg" alt="ตัวอย่างธีมฟรีที่หลากหลาย" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG4.jpg" alt="การค้นหาและเลือกธีม" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG5.jpg" alt="ตัวอย่างธีมที่เลือกได้" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG6.jpg" alt="รายละเอียดของธีม" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>อัพโหลดธีมใหม่ด้วยตนเอง</h2>
+                        <p style="text-indent: 2em;">นอกจากหาธีมฟรีจาก WordPress.org แล้ว ยังสามารถดาวน์โหลดธีมจากแหล่งอื่นมาใช้งานได้ด้วยตนเอง โดยดาวน์โหลดธีมจากแหล่งอื่นผ่านทาง Google หรือเว็บไซต์ที่แจกธีม WordPress ฟรีได้</p>
+                        <p style="text-indent: 2em;">โดยปกติธีมของ WordPress จะเป็นไฟล์ <code>.zip</code> ที่บีบอัดโฟลเดอร์ธีมเอาไว้ ธีมที่ดาวน์โหลดมาจากเว็บไซต์ WordPress.org หรือแหล่งอื่น สามารถนำมาอัพโหลดเพื่อนำขึ้นไปใช้งานบนเว็บเซิร์ฟเวอร์ได้</p>
+                        <p style="text-indent: 2em;">ขั้นตอนแรกของการติดตั้งธีมด้วยตนเอง คือต้องหาธีมจาก WordPress.org หรือเว็บไซต์อื่น โดยดาวน์โหลดธีมมาเก็บไว้ที่เครื่องคอมพิวเตอร์ก่อน และจำไว้ว่าดาวน์โหลดเก็บไว้ที่ตำแหน่งใดในเครื่อง</p>
+                        <p style="text-indent: 2em;">จากนั้นกลับไปที่หน้าธีม คลิกไปที่ปุ่ม Add New แล้วคลิกไปที่ปุ่ม Upload Theme ที่ด้านบน</p>
+                        <p style="text-indent: 2em;">ระบบจะแสดงหน้าให้อัพโหลดไฟล์ธีมขึ้นไปยังเว็บเซิร์ฟเวอร์ โดยธีมที่จะอัพโหลดไปจะต้องเป็นไฟล์ <code>.zip</code> เท่านั้น เมื่ออัพโหลดเสร็จแล้ว ธีมนั้นจะติดตั้งลงใน WordPress และปรากฏในหน้า Themes</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG7.jpg" alt="การอัพโหลดธีมใหม่" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แก้ไขเมนูให้เหมาะกับธีม</h2>
+                        <p style="text-indent: 2em;">ธีมแต่ละตัวมีส่วนสำหรับแสดงเมนูที่แตกต่างกัน บางธีมมีเมนูอยู่ด้านบน บางธีมมีเมนูอยู่ด้านข้าง บางธีมมีเมนูแบบ Nav Menu ที่เปิดออกมา และบางธีมมีเมนูด้านล่าง (Footer Menu) ดังนั้นเมื่อติดตั้งธีมใหม่เสร็จแล้ว จะต้องเข้าไปดูว่าธีมนั้นมีส่วนสำหรับเมนูบริเวณใดบ้าง เพื่อจัดส่วนเมนูของเว็บไซต์ใหม่ให้สอดคล้องกับธีมนั้น</p>
+
+                        <h2>ธีมต่างกัน ตัวปรับแต่งก็ต่างกัน</h2>
+                        <p style="text-indent: 2em;">ธีมบางตัวอาจจะต้องติดตั้ง Plugin เสริมด้วย และเมนูของ Plugin จะปรากฏอยู่ในส่วนตัวปรับแต่งของธีม (Customizer) ทำให้แต่ละธีมมีรายการตัวปรับแต่งที่แตกต่างกัน ตัวอย่างเช่น ธีม Avada ที่เป็นธีมพรีเมี่ยม เป็นธีมที่ขายดีในเว็บไซต์ที่ขายธีมแบบมีค่าใช้จ่าย ธีมนี้มีฟีเจอร์เพิ่มเติมเนื่องจากมีตัวปรับแต่งเฉพาะมาด้วย ดังนั้นในเมนูหลักของ WordPress จะเห็นว่ามีเมนู Avada เพิ่มเข้ามา ซึ่งเป็นเมนูสำหรับปรับแต่งธีมในรูปแบบต่าง
+
+                        <h2>วิธีลบธีม</h2>
+                        <p style="text-indent: 2em;">ในกรณีที่ติดตั้งธีมหลายตัวเข้าไปในระบบ แต่ไม่ได้ใช้งานธีมเหล่านั้น หากต้องการลบธีมออกจาก WordPress สามารถทำได้โดยเข้าไปที่ส่วนของธีมก่อน</p>
+                        <p style="text-indent: 2em;">จากนั้นนำเมาส์ไปวางบนธีมที่ไม่ได้ใช้งาน จะมีปุ่ม Theme Details ปรากฏขึ้นมา ให้คลิกปุ่มดังกล่าว</p>
+                        <p style="text-indent: 2em;">ระบบจะแสดงหน้ารายละเอียดของธีมนั้น และที่มุมด้านล่างขวาจะมีปุ่ม Delete ให้คลิกเพื่อลบธีมออกจาก WordPress</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG8.jpg" alt="การลบธีม" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>โครงสร้างบล็อกบนธีม</h2>
+                        <p style="text-indent: 2em;">โครงสร้างของธีมใน WordPress เปรียบเทียบได้กับร่างกายของมนุษย์ ที่มีส่วนต่าง ๆ ซึ่งในธีมของ WordPress มี 4 ส่วนหลักใหญ่ ๆ ดังนี้</p>
+
+                        <h3>1. ส่วนบนสุดเรียกว่า Header มี 3 ส่วนย่อย คือ</h3>
+                        <ul>
+                            <li><strong>1.1 Header Top</strong> - ตรงตำแหน่งส่วนบนสุดของเว็บ จะเป็นสีดำ อาจใช้สำหรับแสดงข้อความสั้น หรือใช้สำหรับแสดงเมนูที่เป็นลิงก์ไปยังหน้าอื่น (อาจมีหรือไม่มีก็ได้)</li>
+                            <li><strong>1.2 Header</strong> - ตรงตำแหน่งถัดลงมา จะเป็นบริเวณแสดงชื่อเว็บไซต์ หรือโลโก้ของเว็บไซต์</li>
+                            <li><strong>1.3 Header Menu</strong> - ตรงตำแหน่งถัดมาจะเป็นบริเวณเมนู เมื่อผู้เข้าเว็บไซต์คลิกที่เมนู จะเปิดไปยังหน้าต่างของเว็บไซต์</li>
+                        </ul>
+
+                        <h3>2. Sidebar หรือแถบด้านข้าง</h3>
+                        <p style="text-indent: 2em;">ในส่วนของแถบด้านข้างนี้ อาจใช้สำหรับแสดงเมนู, แสดงรูปภาพ, แสดงข้อความ หรือแสดงโฆษณาได้ (อาจมีหรือไม่มีก็ได้)</p>
+
+                        <h3>3. Body หรือเนื้อหาหลักของเว็บไซต์</h3>
+                        <p style="text-indent: 2em;">ตรงส่วนนี้จะเป็นส่วนที่ใหญ่ที่สุดของเว็บไซต์</p>
+
+                        <h3>4. Footer</h3>
+                        <p style="text-indent: 2em;">ตรงส่วนด้านล่างสุดของเว็บไซต์ บริเวณนี้จะแสดงข้อความ หรือแสดงเมนูก็ได้ ขึ้นอยู่กับว่าธีมนั้นออกแบบให้แสดงอะไร</p>
+
+                        <h2>เทมเพลต (Template) ที่มาพร้อมกันธีม</h2>
+                        <p style="text-indent: 2em;">เทมเพลต คือรูปแบบของเนื้อหาที่แตกต่างกัน ตัวอย่างเช่น หากเว็บไซต์ต้องการสร้างเพจสำหรับแสดงข้อมูลหน้าหลัก โดยไม่ต้องการให้มีแถบด้านข้าง (Sidebar) ปรากฏบนเพจนั้น เพื่อแสดงเนื้อหากว้างเต็มหน้าจอ ในกรณีนี้ควรใช้เทมเพลต 100% Full Width (ความกว้าง 100%) ซึ่งเทมเพลตนี้จะแสดงเฉพาะเนื้อหา โดยไม่มี Sidebar ด้านข้างปรากฏให้เห็น ธีมแต่ละตัวมีเทมเพลตที่แตกต่างกัน จึงไม่สามารถแสดงตัวอย่างของทุกธีมได้ แต่จะแสดงตัวอย่างเทมเพลตของธีม Customizr ซึ่งมีเทมเพลต 4 แบบ ได้แก่</p>
+                        <ol>
+                            <li><strong>100% Full Width</strong> - เป็นเทมเพลตสำหรับแสดงเนื้อหากว้างเต็มหน้าจอ โดยไม่มี Sidebar ที่อยู่ด้านข้าง</li>
+                            <li><strong>Right Sidebar</strong> - เป็นเทมเพลตที่มี Sidebar อยู่ทางด้านขวา</li>
+                            <li><strong>Left Sidebar</strong> - เป็นเทมเพลตที่มี Sidebar อยู่ทางด้านซ้าย</li>
+                            <li><strong>Portfolio</strong> - เป็นเทมเพลตสำหรับใช้กับเพจ Portfolio ซึ่งเหมาะสำหรับใช้แสดงเว็บไซต์ หรือผลงานของเรา</li>
+                        </ol>
+
+                        <h2>Custom Post Type</h2>
+                        <p style="text-indent: 2em;">โพสต์ของ WordPress มี 2 ประเภทหลัก คือประเภทโพสต์ และประเภทเพจ โพสต์จะใช้สำหรับสร้างเนื้อหาที่เปลี่ยนแปลงอยู่เสมอ ส่วนเพจจะใช้สำหรับสร้างเนื้อหาที่ไม่ค่อยเปลี่ยนแปลง</p>
+                        <p style="text-indent: 2em;">บางธีมอาจสร้างเทมเพลตเพิ่มเติมด้วยตนเอง ธีมเหล่านี้เรียกว่า Custom Post Types ซึ่งเทมเพลตที่เพิ่มขึ้นมาใหม่ จะเป็นรูปแบบเทมเพลตที่เหมาะสำหรับแสดงข้อมูลในรูปแบบนั้น หรือบางธีมอาจไม่มีเมนูด้านข้างเลย</p>
+
+                        <h2>แก้ปัญหาใช้งานธีมไม่ได้</h2>
+                        <p style="text-indent: 2em;">ธีมบางธีมอาจต้องใช้งานร่วมกับปลั๊กอิน (Plugin) บางตัวด้วย ในกรณีที่ติดตั้งธีมแล้วไม่สามารถใช้งานได้ ควรตรวจสอบว่าธีมนั้นจำเป็นต้องติดตั้งปลั๊กอินใดบ้าง จากนั้นทำการติดตั้งเพิ่มเติม</p>
+                        <p style="text-indent: 2em;">บางธีมอาจไม่สนับสนุนเวอร์ชันของ WordPress บางเวอร์ชัน เช่น หาก WordPress เวอร์ชันเป็น 5.0.2 แต่ธีมที่ดาวน์โหลดมาเป็นธีมที่ถูกพัฒนามาตั้งแต่สมัยที่ WordPress เป็นเวอร์ชัน 3 การติดตั้งธีมเก่าอาจทำให้เว็บไซต์แสดงผลผิดพลาดได้ ในกรณีนี้ ต้องหาธีมที่เหมาะสมกับเวอร์ชันของ WordPress ที่ติดตั้งอยู่</p>
+
+                        <h2>เลือกใช้ธีมที่สนับสนุนการแสดงผลแบบ Responsive</h2>
+                        <p style="text-indent: 2em;">ในปัจจุบันเว็บไซต์ส่วนใหญ่จะให้ความสำคัญกับเว็บไซต์ที่สามารถแสดงผลได้ดีบนทุกอุปกรณ์ ไม่ว่าจะเป็นคอมพิวเตอร์ พีซี, แท็บเล็ต หรืออุปกรณ์มือถือ (Mobile) การแสดงผลบนหน้าจอหลายขนาดแบบนี้ เรียกว่า การออกแบบเว็บไซต์แบบ Responsive</p>
+                        <p style="text-indent: 2em;">สำหรับธีม WordPress แนะนำให้เลือกใช้ธีมที่สนับสนุนการแสดงผลแบบ Responsive ซึ่งในปัจจุบันธีมทุกตัวในเว็บไซต์ WordPress.org สามารถแสดงผลแบบ Responsive ได้ทั้งหมด</p>
+
+                        <h2>ตัวอย่างธีมที่ออกแบบมาสำหรับ WordPress</h2>
+                        <p style="text-indent: 2em;">หากต้องการเลือกหาธีมสำหรับใช้งานบนเว็บไซต์ แนะนำให้ค้นหาโดยใช้ Google โดยใช้คีย์เวิร์ด WordPress Theme จะพบหลายเว็บไซต์ที่ให้บริการธีมสำหรับ WordPress ทั้งแบบฟรี และแบบเสียค่าใช้จ่าย</p>
+                        <p style="text-indent: 2em;">เว็บไซต์ที่แจกหรือขายธีม WordPress บางเว็บไซต์ที่ได้รับความนิยมอยู่ในปัจจุบัน ได้แก่</p>
+                        <ul>
+                            <li><strong>https://wordpress.org/themes/</strong> - แหล่งรวมธีมฟรีอย่างเป็นทางการจาก WordPress มีธีมให้เลือกหลายพันธีม</li>
+                            <li><strong>https://themeforest.net/</strong> - ตลาดซื้อขายธีมที่ใหญ่ที่สุด มีธีมพรีเมี่ยมคุณภาพสูง ราคาเริ่มต้นประมาณ $30-$60</li>
+                            <li><strong>https://www.elegantthemes.com/</strong> - เจ้าของ Divi Theme ที่มีชื่อเสียง ใช้ระบบ Drag & Drop สะดวก</li>
+                            <li><strong>https://elementor.com/</strong> - มี Elementor Pro และธีมที่ออกแบบมาใช้ร่วมกับ Page Builder</li>
+                            <li><strong>https://www.studiopress.com/</strong> - ธีมที่ใช้ Genesis Framework มีความเร็วและ SEO ที่ดี</li>
+                            <li><strong>https://www.wpzoom.com/</strong> - ธีมสำหรับธุรกิจและบล็อก มีการออกแบบที่สวยงาม</li>
+                            <li><strong>https://astratheme.com/</strong> - ธีมฟรีที่เบาและรวดเร็ว เหมาะกับ Page Builder ทุกตัว</li>
+                            <li><strong>https://generatepress.com/</strong> - ธีมที่มีประสิทธิภาพสูง น้ำหนักเบา และปรับแต่งได้ง่าย</li>
+                            <li><strong>https://www.templatemonster.com/</strong> - แหล่งรวมธีมและเทมเพลตสำหรับ CMS ต่าง ๆ</li>
+                            <li><strong>https://themify.me/</strong> - ธีมที่มี Drag & Drop Builder ในตัว</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter4.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter6.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 5 > 1) {
+                window.location.href = 'chapter' + (5 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 5 < 10) {
+                window.location.href = 'chapter' + (5 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

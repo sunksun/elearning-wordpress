@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 7: Chapter 7</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 7</h1>
+                        <span class="text-muted small">บทเรียนที่ 7 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">เพิ่มคุณสมบัติใหม่ ๆ ด้วยปลั๊กอิน</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p style="text-indent: 2em;">คุณสมบัติประการหนึ่งที่ทำให้ WordPress เป็นที่แพร่หลาย คือ สามารถเพิ่มความสามารถใหม่ให้กับ WordPress ได้อย่างไม่จำกัดด้วยการติดตั้งปลั๊กอิน (Plug-in) เพิ่มเข้าไปยัง WordPress ซึ่งทาง WordPress ได้เตรียมปลั๊กอินฟรีมาให้เลือกใช้มากมาย ตัวอย่างเช่น ปลั๊กอินเพื่อให้สามารถจองห้องพักในแบบออนไลน์ ปลั๊กอินเพื่อให้มีเว็บบอร์ดสำหรับแลกเปลี่ยนสนทนา หรือปลั๊กอินเพื่อให้ชำระเงินผ่านระบบ PayPal</p>
+
+                        <h2>ติดตั้งปลั๊กอินฟรีจาก WordPress</h2>
+                        <p style="text-indent: 2em;">สำหรับตัวอย่างแรกนี้เป็นการติดตั้งปลั๊กอินเพื่อตรวจสอบผู้ที่ล็อกอินว่าเป็นมนุษย์จริงหรือไม่ โดยใช้วิธีแสดงอักขระภาพบนหน้าจอ (เรียกว่า captcha) ซึ่งทุกครั้งที่ล็อกอินจะต้องกรอกรหัสหรือเงื่อนไขให้ตรงกับที่กำหนด หากไม่ตรงจะไม่อนุญาตให้ล็อกอินเข้าระบบ</p>
+                        <p style="text-indent: 2em;">วิธีติดตั้งปลั๊กอินที่เกี่ยวกับ Captcha ลงใน WordPress มีขั้นตอนดังต่อไปนี้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter8/IMG1.jpg" alt="การติดตั้งปลั๊กอิน Captcha" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ปรับแต่งปลั๊กอิน Captcha</h2>
+                        <p style="text-indent: 2em;">หลังจากติดตั้งปลั๊กอินไปเรียบร้อยแล้ว เราต้องปรับแต่งปลั๊กอินอีกเล็กน้อยตามความเหมาะสมซึ่งในตัวอย่าง จะต้องเลือกว่าจะใช้ Captcha ในแบบใด และมีผลใช้งานในหน้าเพจใดบ้าง</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter8/IMG2.jpg" alt="การตั้งค่าปลั๊กอิน Captcha" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter8/IMG3.jpg" alt="ตัวอย่างการใช้งาน Captcha" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter8/IMG4.jpg" alt="การอัพโหลดปลั๊กอิน" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>อัพโหลดปลั๊กอินใหม่ ๆ ด้วยตนเอง</h2>
+                        <p style="text-indent: 2em;">นอกจากการดาวน์โหลดปลั๊กอินผ่านจาก WordPress แล้ว ยังสามารถติดตั้งปลั๊กอินได้อีกวิธีหนึ่ง คือดาวน์โหลดแล้วบันทึกไว้ที่เครื่อง จากนั้นทำการอัพโหลดปลั๊กอินดังกล่าวไปยัง WordPress ตัวอย่างเช่น การดาวน์โหลดปลั๊กอินชื่อ BP Social Connect มาติดตั้ง</p>
+                        <p style="text-indent: 2em;">หลังจากได้ไฟล์ปลั๊กอินที่มีนามสกุลเป็น <code>.zip</code> มาแล้ว ก็ให้ทำการอัพโหลดไปยัง WordPress โดยมีขั้นตอนดังนี้</p>
+
+                        <h2>PDF Embedder</h2>
+                        <p style="text-indent: 2em;">PDF Embedder เป็นปลั๊กอินที่ช่วยให้สามารถฝังไฟล์ PDF เข้าไปในเนื้อหาของเว็บไซต์ได้อย่างราบรื่น พร้อมรองรับการปรับแต่งและการปรับขนาดแบบ Responsive อัจฉริยะ โดยไม่ต้องพึ่งพาบริการจากภายนอกหรือการใช้งาน iframe</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG23.jpg" alt="PDF Embedder" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>เปิดหรือปิดปลั๊กอิน</h2>
+                        <p style="text-indent: 2em;">หากได้ทดลองใช้งานปลั๊กอินไปแล้ว และพบว่าคุณสมบัติของปลั๊กอินไม่เหมาะกับเว็บไซต์หรือใช้งานแล้วมีปัญหา สามารถยกเลิกปลั๊กอินนั้นไปก่อนได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG24.jpg" alt="เปิดหรือปิดปลั๊กอิน" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ลบปลั๊กอินออกจาก WordPress</h2>
+                        <p style="text-indent: 2em;">ปลั๊กอินใดที่ไม่ได้ใช้งานแล้ว ควรลบออกจาก WordPress ซึ่งวิธีลบปลั๊กอินมีหลักการพื้นฐานคือ ต้องปิดการใช้งานปลั๊กอินก่อน (Deactivate) จึงจะสามารถลบปลั๊กอินนั้นได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG25.jpg" alt="ลบปลั๊กอินออกจาก WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แก้ปัญหาที่เกิดจากปลั๊กอิน</h2>
+                        <p style="text-indent: 2em;">ปลั๊กอินฟรีบางตัว อาจไม่ได้อัพเดตมานานแล้ว หากติดตั้งปลั๊กอินดังกล่าว อาจทำให้เกิดปัญหากับ WordPress เช่น หน้าจอไม่ตอบสนอง คลิกเมาส์ไม่ได้ และในบางครั้งอาจเกิดข้อผิดพลาดรุนแรงจนไม่สามารถเข้าใช้งานในส่วน Backend ทำให้ไม่สามารถลบปลั๊กอินนั้นออกไปได้</p>
+                        <p style="text-indent: 2em;">หากพบปัญหานี้ ทางออกคือเข้าไปยังโฟลเดอร์ที่ใช้เก็บปลั๊กอินแล้วลบปลั๊กอินดังกล่าวทิ้งไป เมื่อ WordPress ไม่พบปลั๊กอินดังกล่าวจะยกเลิกไปเองโดยอัตโนมัติ</p>
+
+                        <h2>วิธีใช้งาน Shortcode</h2>
+                        <p style="text-indent: 2em;">Shortcode คือ โค้ดแบบย่อที่ใช้สำหรับแสดงเนื้อหาที่กำหนดขึ้นเอง การติดตั้งปลั๊กอินหรือธีม บางครั้งจะมี Shortcode ติดมากับปลั๊กอินหรือธีมเหล่านั้น เช่น หากติดตั้งปลั๊กอินที่ชื่อว่า Contact Form 7 (ใช้สร้างแบบฟอร์ม) จะเห็นว่าที่ด้านหลังแบบฟอร์มแต่ละชุดจะมี Shortcode ให้สามารถคัดลอกไปวางยังส่วนต่างของเนื้อหา เพื่อให้แสดงแบบฟอร์มในตำแหน่งที่ต้องการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG29.jpg" alt="วิธีใช้งาน Shortcode" class="img-fluid rounded shadow">
+                        </div>
+                        <p style="text-indent: 2em;">ต่อไปนี้เป็นตัวอย่างการใช้ Shortcode ที่ได้มาจากปลั๊กอิน Contact Form 7</p>
+                        <p style="text-indent: 2em;">การใช้ Shortcode จะแตกต่างกันขึ้นอยู่กับธีมและปลั๊กอินที่ใช้ในขณะนั้น Shortcode เดียวกันหากใช้ธีมต่างกันอาจใช้งานไม่ได้ ทั้งนี้อาจเป็นเพราะธีมได้เตรียม Shortcode ในลักษณะอื่นไว้ให้ใช้งานอยู่ก่อนแล้ว เช่น การแทรกปุ่มลงในเพจสามารถแสดงสีสันได้หลายแบบ ซึ่งหากใส่ Shortcode ตรงกับที่ทางธีมกำหนดไว้ จะได้ปุ่มที่สวยงามตามต้องการ</p>
+
+                        <h2>วิธีแทรก Shortcode ใน Classic Editor</h2>
+                        <p style="text-indent: 2em;">ใน WordPress เวอร์ชัน 5 ได้นำเสนอเครื่องมือแก้ไขเนื้อหาแบบใหม่ โดยแบ่งเนื้อหาออกเป็นบล็อก เนื้อหาที่มาจาก Shortcode จึงอยู่ภายใต้บล็อกเสมอ แต่สำหรับธีมบางตัวที่สนับสนุนการใช้งานตัวแก้ไขเนื้อหาแบบเก่า (Classic Editor) ต้องใช้วิธีแทรก Shortcode ด้วยวิธีต่อไปนี้แทน</p>
+
+                        <h2>ปลั๊กอินสำหรับบทเรียนออนไลน์ (E-Learning)</h2>
+                        <p style="text-indent: 2em;">สำหรับการสร้างเว็บไซต์บทเรียนออนไลน์หรือระบบ E-Learning บน WordPress มีปลั๊กอินที่น่าสนใจหลายตัวที่จะช่วยให้สามารถจัดการเนื้อหาบทเรียน สร้างแบบทดสอบ ตรวจสอบการเข้าชั้นเรียน และประเมินผลการเรียนได้อย่างมีประสิทธิภาพ ต่อไปนี้เป็นปลั๊กอินที่ได้รับความนิยมสูงสุดในปัจจุบัน</p>
+
+                        <p style="text-indent: 2em;">ปลั๊กอิน WordPress ที่เหมาะสมกับการใช้งานตามกิจกรรมในห้องเรียน และที่สำคัญคือมีเวอร์ชันฟรีให้ใช้งานได้ดี มีดังนี้</p>
+
+                        <h3>1. ระบบบทเรียนและคอร์สออนไลน์ (LMS)</h3>
+                        <p style="text-indent: 2em;">เนื่องจากต้องจัดการแผนการสอนที่มีโครงสร้างชัดเจน ปลั๊กอินกลุ่มนี้จะช่วยเปลี่ยนหน้า "บทเรียน" ในเมนูให้ใช้งานได้จริง</p>
+                        <ul>
+                            <li><strong>Tutor LMS (Free)</strong> — เป็นปลั๊กอินที่คุ้มค่าที่สุดในเวอร์ชันฟรี มีระบบสร้างบทเรียนที่เข้าใจง่าย เหมาะกับแผนการสอนที่มีหลายหน่วยการเรียนรู้ เช่น แผนการสอนเรื่อง "The Media" และ "Crime"</li>
+                            <li><strong>LearnPress (Free)</strong> — ปลั๊กอินยอดนิยมที่ให้ฟีเจอร์พื้นฐานครบถ้วนสำหรับการสร้างเนื้อหาบทเรียนและการทำแบบทดสอบเบื้องต้น</li>
+                        </ul>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG26.jpg" alt="ระบบบทเรียนและคอร์สออนไลน์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>2. กิจกรรมโต้ตอบและแบบทดสอบ (Interactive Content)</h3>
+                        <p style="text-indent: 2em;">เพื่อรองรับกิจกรรมอย่าง Kahoot, Bamboozle หรือการตอบคำถามจากนิทาน Wordwall ปลั๊กอินฟรีเหล่านี้ช่วยได้</p>
+                        <ul>
+                            <li><strong>H5P (Free)</strong> — แนะนำเป็นอย่างยิ่ง สามารถสร้างเกมเปิดแผ่นป้ายจับคู่ (แทน Bamboozle), แบบทดสอบเติมคำในช่องว่าง (แทนใบงานไวยากรณ์) และวิดีโอที่มีคำถามแทรก (แทนการเปิดวิดีโอจาก YouTube แล้วถามสด) ทั้งหมดนี้จบในปลั๊กอินเดียวและฟรี</li>
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG27.jpg" alt="กิจกรรมโต้ตอบและแบบทดสอบ" class="img-fluid rounded shadow">
+                        </div>
+                            <li><strong>Quiz and Survey Master (Free)</strong> — เหมาะสำหรับการสร้างแบบทดสอบหลังเรียนที่ต้องการความละเอียดสูง สามารถตั้งเกณฑ์การผ่านร้อยละ 80 ตามที่ระบุไว้ในแผนการสอนได้</li>
+                        </ul>
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG28.jpg" alt="การจัดการสื่อและใบงาน" class="img-fluid rounded shadow">
+                        </div>
+
+
+                        <h3>3. การจัดการสื่อและใบงาน (Media &amp; Downloads)</h3>
+                        <p style="text-indent: 2em;">ในแผนการสอนมีการใช้สื่อสไลด์จาก Goodnotes และใบงาน PDF ปลั๊กอินต่อไปนี้ช่วยจัดการสื่อเหล่านั้นได้</p>
+                        <ul>
+                            <li><strong>EmbedPress (Free)</strong> — ช่วยให้นำวิดีโอจาก YouTube หรือไฟล์เอกสารจาก Google Drive มาแสดงผลบนหน้าเว็บได้ทันทีโดยที่นักเรียนไม่ต้องกดออกจากเว็บไซต์</li>
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG30.jpg" alt="การจัดการสื่อและใบงาน" class="img-fluid rounded shadow">
+                        </div>
+
+                            <li><strong>PDF Viewer for WordPress (Free)</strong> — ช่วยให้นักเรียนสามารถอ่านใบความรู้ เช่น เรื่อง "The Busy Ants" หรือใบงาน "Fingerprints" ได้โดยตรงบนหน้าจอคอมพิวเตอร์หรือแท็บเล็ต</li>
+                        </ul>
+
+
+                        <h3>4. ระบบส่งงานและสื่อสาร (Forms &amp; Interaction)</h3>
+                        <ul>
+                            <li><strong>WPForms Lite (Free)</strong> — ใช้สำหรับสร้างฟอร์มให้นักเรียนอัปโหลดไฟล์งานหรือพิมพ์คำตอบส่งกลับมาให้ครูตรวจ แทนการเดินเก็บใบงานในห้องเรียน</li>
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG31.jpg" alt="ระบบส่งงานและสื่อสาร" class="img-fluid rounded shadow">
+                        </div>
+
+                            <li><strong>wpDiscuz (Free)</strong> — ปลั๊กอินระบบคอมเมนต์ที่ทันสมัย เหมาะสำหรับขั้น Wrap-up ที่ให้นักเรียน "พูดและเขียนแสดงความคิดเห็น" โดยให้นักเรียนพิมพ์สรุปสิ่งที่ได้เรียนรู้ลงในช่องคอมเมนต์ท้ายบทเรียน</li>
+                        </ul>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG32.jpg" alt="แสดงแกลเลอรีด้วยปลั๊กอิน Responsive Lightbox" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>แสดงแกลเลอรีด้วยปลั๊กอิน Responsive Lightbox</h2>
+                        <p style="text-indent: 2em;">WordPress สามารถนำรูปภาพมาสร้างเป็นแกลเลอรีได้ แต่รูปแบบการแสดงรูปภาพนั้นเป็นแบบธรรมดา ดูไม่น่าสนใจ แต่หากติดตั้งปลั๊กอินที่ชื่อว่า Responsive Lightbox การแสดงรูปภาพในแกลเลอรีจะสวยงามกว่า</p>
+                        <p style="text-indent: 2em;">สำหรับการติดตั้งและใช้งาน Responsive Lightbox มีขั้นตอนไม่ยุ่งยากเลย ดังนี้</p>
+                        <p style="text-indent: 2em;">เมื่อได้ติดตั้งปลั๊กอิน Responsive Lightbox เรียบร้อยแล้ว ให้ไปปรับแต่งการตั้งค่าอีกเล็กน้อย เช่น กำหนดรูปแบบในการเปลี่ยนรูปภาพ การกำหนดเอฟเฟกต์ต่าง</p>
+                        <p style="text-indent: 2em;">ปลั๊กอิน Responsive Lightbox จะช่วยให้การแสดงรูปภาพบนเว็บไซต์สวยงามยิ่งขึ้น เมื่อผู้เยี่ยมชมเว็บไซต์เข้ามาคลิกที่รูปภาพหรือดูแกลเลอรี จะเกิดเอฟเฟกต์ตามที่ได้ปรับแต่งเอาไว้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG33.jpg" alt="แสดงแกลเลอรีด้วยปลั๊กอิน Responsive Lightbox" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>ใช้งานฟอนต์ที่สวยงามด้วยปลั๊กอิน Easy Google Font</h2>
+                        <p style="text-indent: 2em;">Google Fonts เป็นบริการจาก Google ที่สามารถเลือกฟอนต์สวยงามมาใช้กับเว็บไซต์ได้เลย โดยไม่ต้องดาวน์โหลดฟอนต์มาติดตั้งที่เว็บเซิร์ฟเวอร์ (ใช้ฟรีเฉพาะกับเว็บไซต์ หากใช้ฟอนต์กับงานพิมพ์จะต้องเสียค่าลิขสิทธิ์)</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG34.jpg" alt="ใช้งานฟอนต์ที่สวยงามด้วยปลั๊กอิน Easy Google Font" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p style="text-indent: 2em;">ในปัจจุบัน Google Fonts มีฟอนต์ไทยให้เลือกใช้งานถึง 12 ฟอนต์ ได้แก่ Athiti (อธิติ), Chonburi (ชลบุรี), Itim (ไอติม), Kanit (คณิต), Maitree (ไมตรี), Mitr (มิตร), Pattaya (พัทยา), Pridi (ปรีดี), Prompt (พร้อม), Trirong (ไตรรงค์), Taviraj (ทวิราช) และ Sriracha (ศรีราชา)</p>
+                        <p style="text-indent: 2em;">หากต้องการนำ Google Fonts มาใช้กับ WordPress วิธีที่ง่ายที่สุดคือติดตั้งปลั๊กอิน Easy Google Font กับข้อความที่เป็นส่วนของเนื้อหา (Paragraph) และใช้ฟอนต์ Prompt กับข้อความในส่วนของหัวข้อ (Header)</p>
+                        <p style="text-indent: 2em;">เริ่มต้นด้วยการติดตั้งปลั๊กอิน Easy Google Font ลงใน WordPress เสียก่อน ซึ่งมีขั้นตอนเหมือนกับการติดตั้งปลั๊กอินอื่น ๆ ดังนี้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter7/IMG35.jpg" alt="การติดตั้งปลั๊กอิน Easy Google Font" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p style="text-indent: 2em;">หลังจากติดตั้งปลั๊กอิน Easy Google Font เรียบร้อยแล้ว ขั้นตอนต่อไป คือ กำหนด Google Font ให้กับส่วนต่างของ WordPress ซึ่งแบ่งเป็น 2 ขั้นตอน ขั้นตอนแรก เลือกส่วนที่ต้องการปรับแต่ง เช่น เลือกเฉพาะแท็ก <code>&lt;h1&gt;</code> กับ <code>&lt;h2&gt;</code> ส่วนขั้นตอนที่ 2 กำหนดฟอนต์ให้กับส่วนที่เลือกมาจากขั้นตอนที่ 1</p>
+
+                        <h3>ขั้นตอนที่ 1 เลือกส่วนที่ต้องการปรับแต่ง</h3>
+                        <p style="text-indent: 2em;">สามารถเลือกจากแท็กที่สนใจ เช่น แท็ก <code>&lt;p&gt;</code>, แท็ก <code>&lt;h1&gt;</code>, แท็ก <code>&lt;h2&gt;</code> โดยเลือกจาก class หรือเลือกจาก id ก็ได้ และจะต้องกำหนดชื่อให้กับส่วนที่เลือกมา (เรียกว่า Control Name) ดังตัวอย่างต่อไปนี้</p>
+                        <p style="text-indent: 2em;">CSS ย่อมาจากคำว่า Cascading Style Sheet ซึ่งจะใช้ CSS แก้ไขคุณสมบัติของเว็บเพจเปลี่ยนรูปร่างหน้าตาของเว็บเพจให้มีรูปแบบเป็นไปตามที่ต้องการ CSS มีลักษณะคล้ายหน้ากาก สำหรับเปลี่ยนรูปร่างหน้าตาของเว็บเพจให้มีรูปแบบที่ต่างออกไป เช่น การเปลี่ยนสีสัน การจัดวางข้อความ รูปแบบตัวอักษรที่ใช้ ตำแหน่งของรูปภาพ ระยะห่างของเว็บเพจ (margin) โดยสรุป เว็บเพจเดียวกัน หากมีการใช้ CSS ที่ต่างกัน รูปร่างหน้าตาจะมีผลลัพธ์ที่ต่างออกไป</p>
+                        <p style="text-indent: 2em;">CSS Selector จะใช้เลือกแท็กหรือเอลิเมนต์ (Element) ในเว็บเพจ เช่น เลือกแท็ก <code>&lt;p&gt;</code> มาทั้งหมด เลือกเฉพาะแท็ก <code>&lt;div&gt;</code> ลำดับแรก หรือเลือกแท็กที่มี id หรือ class ตามที่ต้องการ เมื่อเลือกเอลิเมนต์ที่ต้องการแล้ว จะใช้คำสั่ง CSS เพื่อปรับแต่งส่วนที่เลือกต่อไป ซึ่งหลักการพื้นฐานของ CSS Selector มีดังนี้</p>
+                        <ul>
+                            <li>เลือกแท็กในหน้าเว็บเพจ โดยระบุชื่อแท็ก เช่น หากต้องการแท็ก <code>&lt;p&gt;</code> ให้ใส่เป็น <code>p</code></li>
+                            <li>เลือก class จะขึ้นต้นด้วย <code>.</code> ตามด้วยชื่อ class เช่น <code>.myClass</code></li>
+                            <li>เลือก id จะต้องขึ้นต้นด้วย <code>#</code> แล้วตามด้วยชื่อ id เช่น <code>#myID</code></li>
+                        </ul>
+
+                        <h3>ขั้นตอนที่ 2 กำหนดฟอนต์ให้กับส่วนที่ได้เลือกไว้</h3>
+                        <p style="text-indent: 2em;">ในขั้นตอนที่ผ่านมาได้เลือกส่วนที่ต้องการปรับแต่ง พร้อมกับตั้งชื่อ (Control Name) ไปแล้ว ต่อไปจะกำหนดฟอนต์ไปยังส่วนที่ได้เลือกไว้ ซึ่งมีรายละเอียดดังนี้</p>
+                        <p style="text-indent: 2em;">เมื่อทดลองเปิดเพจ หรือโพสต์ จะพบว่า ข้อความในส่วนต่างของเว็บเพจดูสวยงามขึ้นโดยจะเปลี่ยนเป็นฟอนต์ที่กำหนด และมีขนาดตัวอักษรตามต้องการ ซึ่งในตัวอย่างหัวข้อใหญ่จะใช้ฟอนต์ Prompt ส่วนข้อความจะใช้ฟอนต์ Pridi ซึ่งฟอนต์ทั้งคู่เป็น Google Font</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter6.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter8.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 7 > 1) {
+                window.location.href = 'chapter' + (7 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 7 < 10) {
+                window.location.href = 'chapter' + (7 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

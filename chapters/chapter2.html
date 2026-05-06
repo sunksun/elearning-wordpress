@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 2: Chapter 2 </title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 2</h1>
+                        <span class="text-muted small">บทเรียนที่ 2 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">สรุปภาพรวมของ WordPress</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p>จากบทที่แล้ว หลังจากได้ติดตั้ง WordPress เรียบร้อยแล้ว ขั้นตอนต่อไปคือการเรียนรู้วิธีใช้งาน WordPress ในบทนี้จะเริ่มด้วยการอธิบายภาพรวม โดยเน้นเฉพาะพื้นฐานสำคัญของการใช้งาน WordPress หากต้องการทราบรายละเอียดในส่วนใดสามารถศึกษาได้ในบทที่เกี่ยวข้อง <u>เนื้อหาในบทนี้จึงกล่าวเฉพาะหัวใจสำคัญของ WordPress ได้แก่ การสร้างเนื้อหาด้วย Page (เพจ) และ Post (โพสต์)</u> ในเบื้องต้น การสร้างเมนู และการเปลี่ยนหน้าตาของเว็บไซต์ด้วยธีม</p>
+
+                        <h2>รู้จักกับ Frontend และ Backend</h2>
+
+                        <p>การทำงานของ WordPress จะถูกแบ่งเป็น 2 ส่วน คือ Frontend และ Backend ซึ่งทั้งสองส่วนมีความหมาย และความแตกต่างกัน ดังนี้</p>
+
+                        <ul>
+                            <li><strong>Frontend</strong> คือ ส่วนหน้าบ้านที่แสดงสู่สาธารณะ หรือหน้าตาของเว็บไซต์เมื่อออนไลน์อยู่บนอินเทอร์เน็ต เป็นส่วนที่ผู้เยี่ยมชมเว็บไซต์ทั่วไปสามารถเข้าถึงได้
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img1.jpg" alt="Frontend และ Backend ของ WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li><strong>Backend</strong> คือ ส่วนหลังบ้านที่ถูกจำกัดเฉพาะผู้ดูแลระบบหรือผู้ที่ได้รับอนุญาตเท่านั้น ใช้สำหรับจัดการและปรับแต่งเว็บไซต์ เช่น สร้างเนื้อหาที่จะแสดงบนเว็บไซต์ ปรับแต่งสีสัน จัดวางโครงสร้างและตำแหน่งของเนื้อหา
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img2.jpg" alt="Backend ของ WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                        </ul>
+
+                        <h2>การอ้างอิงเว็บไซต์ที่สร้างขึ้นด้วย localhost</h2>
+
+                        <p>อินเทอร์เน็ตคือ ระบบเครือข่ายขนาดใหญ่ที่โยงใยเครื่องคอมพิวเตอร์ทั่วโลกเข้าไว้ด้วยกัน การอ้างอิงเว็บไซต์ใด ๆ ในอินเทอร์เน็ต จะใช้ไอพีแอดเดรส (IP Address) เช่น 90.128.58.1 หรือ 216.58.216.206 เป็นต้น แต่ไอพีแอดเดรสเป็นชุดตัวเลขที่จดจำยาก จึงได้มีการคิดค้นชื่อโดเมนเนม (Domain Name) มาใช้งานแทน เช่น สามารถใช้ชื่อโดเมน www.google.com แทนการอ้างอิงไปยังไอพีแอดเดรส 216.58.216.206 เป็นต้น</p>
+
+                        <p>เนื่องจากการติดตั้งเว็บเซิร์ฟเวอร์ในเครื่องคอมพิวเตอร์นั้น เป็นเพียงการจำลองการทำงานของเว็บเซิร์ฟเวอร์ ไม่ได้เชื่อมต่อกับอินเทอร์เน็ตโดยตรง จึงไม่มีไอพีแอดเดรส และไม่มีชื่อโดเมนที่อ้างอิงผ่านอินเทอร์เน็ต แต่ยังสามารถอ้างอิงเว็บไซต์ที่จำลองขึ้นได้ด้วยการกรอก http://localhost</p>
+
+                        <h2>เข้าสู่ Backend เพื่อจัดการเนื้อหาในเว็บไซต์</h2>
+
+                        <p>วิธีเข้าไปยัง Backend ของ WordPress ทำได้โดยเพิ่ม /wp-admin ต่อท้ายชื่อเว็บไซต์ เช่น http://swift-tutor.com/wp-admin หรือ https://sunksun.lnb-elearning.go.th/wp-admin ในกรณีที่ยังไม่ได้อัปโหลดเว็บไซต์ แต่จำลองการทำงานของเว็บเซิร์ฟเวอร์ไว้ในเครื่องคอมพิวเตอร์ ผู้ที่สามารถเข้าไปยังระบบ Backend ได้คือผู้ใช้ที่เป็น Admin ซึ่งก็คือบัญชีผู้ใช้ที่กำหนดไว้ตั้งแต่ขั้นตอนการติดตั้ง WordPress</p>
+
+                        <h2>การใช้งาน VPS และการจดโดเมน</h2>
+
+                        <p>การอบรมการสร้างเว็บไซต์สื่อการเรียนการสอนด้วย WordPress สำหรับครูกลุ่มสาระภาษาต่างประเทศ โรงเรียนเครือข่าย สพม.เลย หนองบัวลำภู ได้จัดทำพื้นที่ VPS (Virtual Private Server) สำหรับเก็บข้อมูลเว็บของครูแต่ละคน และได้จดชื่อโดเมนเนม https://lnb-elearning.go.th/ โดยครูแต่ละคนจะได้รับ Subdomain เป็นของตนเอง เช่น https://sunksun.lnb-elearning.go.th/ ซึ่งช่วยให้ครูสามารถเผยแพร่เว็บไซต์สื่อการเรียนการสอนของตนเองบนอินเทอร์เน็ตได้อย่างเป็นทางการ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img3.jpg" alt="ตัวอย่าง VPS และ Subdomain" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>Dashboard ศูนย์กลางการปรับแต่ง</h2>
+
+                        <p>เมื่อเข้ามายังระบบหลังบ้าน หรือที่เรียกว่า Backend แล้ว หน้าจอแรกที่จะพบคือ Dashboard ซึ่งใช้เป็นศูนย์กลางของการปรับแต่งต่างๆ เป็นเสมือนกระดานที่แสดงภาพรวมของเว็บไซต์ หากไม่แน่ใจว่าจะทำอะไร สามารถกลับมายัง Dashboard ได้เสมอ</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img5.jpg" alt="Dashboard ของ WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p>ที่หน้าจอ Dashboard จะแสดงข้อมูลของเว็บไซต์ เช่น จำนวนหน้าเว็บเพจทั้งหมด จำนวนโพสต์ สถิติการใช้งาน และความคิดเห็นใหม่ๆ ที่เข้ามา</p>
+
+                        <h2>ความเหมือนและความต่างของเพจและโพสต์</h2>
+
+                        <p>เนื้อหาที่จะแสดงบน WordPress จะถูกแบ่งออกเป็น 2 แบบ คือเพจและโพสต์</p>
+
+                        <ul>
+                            <li><strong>โพสต์ (Post)</strong> คือ เรื่องราวที่โพสต์ลงบนเว็บไซต์ ซึ่ง WordPress จะแสดงให้ทราบว่าเรื่องราวเหล่านั้นโพสต์เมื่อไหร่ ใครเป็นคนโพสต์ โพสต์ไม่มีการกำหนดโครงสร้างที่เป็นลำดับชั้น แต่สามารถแบ่งหมวดหมู่ (Category) และสามารถแยกกลุ่มด้วยป้ายกำกับ (Tag)</li>
+                            <li><strong>เพจ (Page)</strong> คือ หน้าเว็บเพจที่ใช้แสดงเนื้อหาของเว็บไซต์ โดยในแต่ละหน้า อาจประกอบไปด้วยรูปภาพ ข้อความ วิดีโอ ลิงก์ และอื่น ๆ เพจสามารถกำหนดโครงสร้างให้มี่ลำดับชั้นได้ เช่น สามารถกำหนดเพจหลัก และสามารถกำหนดเพจย่อยให้อยู่ภายใต้เพจหลัก เป็นต้น</li>
+                        </ul>
+
+                        <p>เพื่อให้เข้าใจความแตกต่างระหว่างโพสต์และเพจได้ง่ายขึ้น สามารถพิจารณาจากเว็บหนังสือพิมพ์ โดยหน้าหลักของเว็บหนังสือพิมพ์จะประกอบด้วยข่าวสารมากมาย อาจมีการแบ่งหน้าเว็บเพจเป็นข่าวกีฬา ข่าวสังคม ข่าวต่างประเทศ ฯลฯ ซึ่งหน้าเว็บเพจเหล่านี้มักจะคงที่ แต่เนื้อหาภายในจะเปลี่ยนแปลงทุกวัน ข่าวใหม่เข้ามาแทนที่ข่าวเก่า ในกรณีนี้ หน้าเว็บเพจที่คงที่คือ เพจ ส่วนเนื้อหาข่าวที่มีการอัปเดตอย่างต่อเนื่องคือ โพสต์</p>
+
+                        <h3>ตัวอย่างเว็บไซต์ข่าวที่ใช้ WordPress</h3>
+
+                        <p>เว็บไซต์ข่าวทั่วโลกจำนวนมากเลือกใช้ WordPress เป็นโครงสร้างหลัก เนื่องจากมีความยืดหยุ่นสูงและมีระบบจัดการเนื้อหา (CMS) ที่รองรับปริมาณบทความจำนวนมากได้ดี โดยสามารถแบ่งกลุ่มตัวอย่างได้ดังนี้:</p>
+
+                        <h4>1. เว็บไซต์ข่าวระดับโลก</h4>
+                        <ul>
+                            <li><strong>The New York Times (Corporate):</strong> ส่วนที่เป็นบล็อกและหน้าองค์กรเลือกใช้ WordPress เพื่อความคล่องตัวในการอัปเดตข้อมูล</li>
+                            <li><strong>The Wall Street Journal (Law Blog):</strong> แม้เว็บไซต์หลักจะใช้ระบบปรับแต่งเอง แต่ในส่วนของบล็อกข่าวเฉพาะทางหลายส่วนเลือกใช้ระบบนี้</li>
+                            <li><strong>The Sun:</strong> สำนักข่าวชื่อดังจากอังกฤษที่เป็นหนึ่งในเว็บไซต์ข่าวที่มีทราฟฟิกสูงที่สุดในโลก</li>
+                        </ul>
+
+                        <h4>2. เว็บไซต์ข่าวไอทีและไลฟ์สไตล์</h4>
+                        <ul>
+                            <li><strong>TechCrunch:</strong> เว็บไซต์ข่าวสตาร์ทอัพและเทคโนโลยีระดับโลกที่ใช้ WordPress มาอย่างยาวนานและเป็นกรณีศึกษาที่โดดเด่นที่สุด</li>
+                            <li><strong>The Verge:</strong> สื่อออนไลน์ด้านเทคโนโลยีและวัฒนธรรมสมัยใหม่ (ส่วนหนึ่งของ Vox Media)</li>
+                            <li><strong>Vogue:</strong> นิตยสารแฟชั่นระดับโลกในเวอร์ชันออนไลน์ส่วนใหญ่ใช้โครงสร้างของ WordPress</li>
+                            <li><strong>Variety:</strong> เว็บไซต์ข่าวบันเทิงและภาพยนตร์ระดับแนวหน้าของสหรัฐอเมริกา</li>
+                        </ul>
+
+                        <h4>3. เว็บไซต์ข่าวและสื่อในประเทศไทย</h4>
+                        <ul>
+                            <li><strong>The Standard:</strong> สื่อออนไลน์ยอดนิยมของไทยที่เน้นงานออกแบบที่สวยงามและการนำเสนอข่าวที่หลากหลาย</li>
+                            <li><strong>Mission To The Moon:</strong> แพลตฟอร์มที่เน้นข่าวสารด้านธุรกิจ จิตวิทยา และการพัฒนาตนเอง</li>
+                            <li><strong>Beartai (แบไต๋):</strong> เว็บไซต์ข่าวไอทีและไลฟ์สไตล์ชั้นนำของไทย</li>
+                        </ul>
+
+                        <h4>จุดเด่นที่ทำให้เว็บไซต์ข่าวเลือกใช้ WordPress</h4>
+                        <ul>
+                            <li><strong>Scalability:</strong> รองรับการขยายตัวของข้อมูลและจำนวนผู้เข้าชมได้ดี</li>
+                            <li><strong>SEO Friendly:</strong> มีโครงสร้างที่เอื้อต่อการติดอันดับบน Google ได้ง่าย</li>
+                            <li><strong>Editorial Workflow:</strong> มีระบบจัดการสำหรับกองบรรณาธิการ แบ่งสิทธิ์ระหว่างนักเขียนและบรรณาธิการได้ชัดเจน</li>
+                            <li><strong>Mobile Ready:</strong> ปรับแต่งให้แสดงผลบนสมาร์ทโฟนได้รวดเร็ว (เช่น การใช้ AMP)</li>
+                        </ul>
+
+                        <h2>การสร้างเพจ</h2>
+
+                        <p>เว็บไซต์ที่ดีจะต้องมีโครงสร้างและมีการออกแบบล่วงหน้า เช่น ต้องกำหนดว่าในเว็บไซต์จะมีหน้าทั้งหมดกี่หน้า (Page) มีการจัดเรียงและลำดับชั้นเป็นอย่างไร (เรียกว่า Site Map) วิธีสร้างเพจใน WordPress มีดังนี้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img6.jpg" alt="การสร้างเพจใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h2>การโพสต์เนื้อหาลงใน WordPress</h2>
+
+                        <p>โพสต์ (Post) คือเรื่องราวที่ต้องการแสดงบนเว็บไซต์ เรื่องราวจะมีการกำหนดวันเวลา มีหมวดหมู่ และระบุผู้เขียน วิธีเขียนโพสต์ใน WordPress มีขั้นตอนดังนี้</p>
+
+                        <ol>
+                            <li><strong>เข้าสู่ระบบ Backend:</strong> เข้าสู่ระบบผู้ดูแลของ WordPress โดยพิมพ์ URL ตามด้วย /wp-admin เช่น https://sunksun.lnb-elearning.go.th/wp-admin</li>
+
+                            <li><strong>ไปที่เมนู Posts:</strong> ในแถบเมนูด้านซ้าย ให้คลิกที่เมนู <strong>Posts</strong> (โพสต์) แล้วเลือก <strong>Add New</strong> (เพิ่มใหม่) หรือคลิกที่ปุ่ม <strong>Add New Post</strong> ที่หน้า Dashboard
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img7.jpg" alt="เมนู Posts ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+
+                            <li><strong>การเขียนโพสต์ด้วย Block Editor:</strong> การเขียนโพสต์ (Post) บน WordPress เป็นกระบวนการที่ง่ายและยืดหยุ่นมาก โดยเฉพาะเมื่อใช้ระบบ <strong>Block Editor (Gutenberg)</strong> ในปัจจุบัน ซึ่งช่วยให้สามารถจัดวางเนื้อหาต่างๆ ได้เหมือนการต่อจิ๊กซอว์
+
+                            <p>เพื่อให้เห็นภาพชัดเจน บทเรียนนี้จะแบ่งตัวอย่างออกเป็น 2 ส่วน คือ <strong>โครงสร้างโพสต์ที่สมบูรณ์</strong> และ <strong>ตัวอย่างบทความจริงที่เขียนบน WordPress</strong></p>
+
+                            <h4>ส่วนที่ 1: โครงสร้างโพสต์ที่สมบูรณ์ (Anatomy of a WordPress Post)</h4>
+
+                            <p>ก่อนที่จะเขียนเนื้อหา สิ่งสำคัญคือต้องเข้าใจองค์ประกอบต่างๆ ที่ทำให้โพสต์มีรูปแบบที่ดีและเอื้อต่อ SEO</p>
+
+                            <ol type="1">
+                                <li><strong>Title (ชื่อบทความ):</strong> เป็นส่วนที่สำคัญที่สุดในการดึงดูดคนคลิก ควรมีความยาวประมาณ 50-60 ตัวอักษร</li>
+                                <li><strong>Permalinks/Slug (ลิงก์บทความ):</strong> ควรตั้งเป็นภาษาอังกฤษที่สื่อความหมาย และมี Keyword หลัก เช่น yoursite.com/how-to-write-wordpress-post</li>
+                                <li><strong>Featured Image (รูปภาพหน้าปก):</strong> รูปภาพหลักที่จะโชว์บนหน้าแรกของเว็บและเวลาแชร์ลง Social Media</li>
+                                <li><strong>Content Body (เนื้อหาบทความ):</strong> ส่วนที่ใช้ <strong>Blocks</strong> ต่างๆ ในการสร้างเนื้อหา</li>
+                                <li><strong>Categories (หมวดหมู่):</strong> ใช้แบ่งกลุ่มเนื้อหาหลักของเว็บ (เช่น ข่าวเทคโนโลยี, รีวิวแกดเจ็ต) โพสต์ต้องมีอย่างน้อย 1 หมวดหมู่</li>
+                                <li><strong>Tags (ป้ายกำกับ):</strong> ใช้ระบุคีย์เวิร์ดเฉพาะเจาะจงที่อยู่ในบทความ (เช่น iPhone 15, iOS 17) มีหรือไม่ก็ได้</li>
+                            </ol>
+
+                            <h4>ส่วนที่ 2: ตัวอย่างการเขียนบทความจริงโดยใช้ Block Editor</h4>
+
+                            <p>สมมติว่ากำลังเขียนบทความเรื่อง <strong>"5 ท่ายอดนิยมสำหรับการออกกำลังกายที่บ้าน"</strong> ต่อไปนี้คือภาพจำลองการจัดวางเนื้อหาภายในหน้าบรรณาธิการ (Editor) ของ WordPress:</p>
+
+                            <div class="table-responsive my-4">
+                                <table class="table table-bordered">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>ส่วนของ Block</th>
+                                            <th>การตั้งค่าและเนื้อหาภายใน Block</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>(1) Title Block</strong></td>
+                                            <td><strong>5 ท่ายอดนิยมสำหรับการออกกำลังกายที่บ้าน</strong><br>(ตรงนี้ระบบจะสร้าง Slug อัตโนมัติ: 5-home-workout-exercises)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(2) Paragraph Block</strong></td>
+                                            <td>(บทนำ) ในยุคที่เวลาเป็นสิ่งมีค่า การออกกำลังกายที่บ้านจึงเป็นทางเลือกที่ดีเยี่ยม บทความนี้จะนำเสนอ 5 ท่ายอดนิยมที่ทำได้ง่ายๆ โดยไม่ต้องมีอุปกรณ์...</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(3) Image Block</strong></td>
+                                            <td>(ใส่รูปภาพหน้าปกบทความ: รูปคนกำลังทำท่า Squat ในห้องนั่งเล่น)<br>อย่าลืมใส่ Alt Text: คนออกกำลังกายที่บ้านท่า Squat</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(4) Heading Block (H2)</strong></td>
+                                            <td><strong>ทำความรู้จักกับ 5 ท่ายอดนิยม</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(5) Heading Block (H3)</strong></td>
+                                            <td><strong>1. สควอท (Squat)</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(6) Media & Text Block</strong></td>
+                                            <td>(ซ้าย: รูปคนกำลัง Squat) (ขวา: ข้อความอธิบาย) ท่านี้ช่วยสร้างความแข็งแรงให้กับกล้ามเนื้อขาและก้น วิธีทำคือยืนแยกเท้า...</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(7) Heading Block (H3)</strong></td>
+                                            <td><strong>2. วิดพื้น (Push-Up)</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(8) List Block</strong></td>
+                                            <td>(Bullet Point)<br>• ช่วยกล้ามเนื้ออกและแขน<br>• วางมือให้กว้างกว่าช่วงไหล่เล็กน้อย<br>• เกร็งหน้าท้องตลอดเวลา</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(9) Button Block</strong></td>
+                                            <td>(ปุ่ม CTA) [ดูวิดีโอสอนทำท่า Squat และ Push-up ที่ถูกต้อง] (ลิงก์ไป YouTube)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(10) Heading Block (H2)</strong></td>
+                                            <td><strong>สรุป</strong></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>(11) Paragraph Block</strong></td>
+                                            <td>การออกกำลังกายที่บ้านอย่างสม่ำเสมอ เพียงวันละ 15-20 นาที ด้วยท่าเหล่านี้ จะช่วยให้สุขภาพดีขึ้น...</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img8.jpg" alt="ตัวอย่างการใช้งาน Block Editor" class="img-fluid rounded shadow">
+                            </div>
+
+                            <h4>คำแนะนำเพิ่มเติมสำหรับการเขียนโพสต์</h4>
+
+                            <ul>
+                                <li><strong>ใช้ Heading (H2, H3, H4) ให้เป็นประโยชน์:</strong> ช่วยให้ผู้อ่านอ่านง่ายและช่วยให้ Google เข้าใจโครงสร้างบทความ (SEO)</li>
+                                <li><strong>อย่าลืม Alt Text ของรูปภาพ:</strong> ใส่คำอธิบายสั้นๆ ว่ารูปคืออะไร เพื่อให้ผู้พิการทางสายตาเข้าใจ และช่วย SEO ภาพ</li>
+                                <li><strong>ใช้ปุ่ม (Buttons) เมื่อต้องการให้คนคลิก:</strong> เช่น "อ่านต่อ", "สมัครสมาชิก", "ดูรายละเอียดเพิ่มเติม"</li>
+                                <li><strong>ใช้ List (รายการ) แทนย่อหน้าที่ยาวเกินไป:</strong> จะช่วยให้เนื้อหาดูไม่น่าเบื่อ</li>
+                            </ul>
+
+                            <p>เมื่อเขียนและจัดวาง Blocks เสร็จแล้ว สามารถคลิก <strong>"Preview"</strong> เพื่อดูตัวอย่างจริง และคลิก <strong>"Publish"</strong> เพื่อเผยแพร่บทความได้</p>
+                            </li>
+
+                            <li><strong>กำหนด Categories (หมวดหมู่):</strong> ในแถบด้านขวา ให้เลือก <strong>Categories</strong> เพื่อจัดหมวดหมู่ให้กับโพสต์ เช่น ข่าวสาร บทความ หรือกิจกรรม หากยังไม่มีหมวดหมู่ที่ต้องการ สามารถสร้างใหม่ได้โดยคลิก <strong>Add New Category</strong>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img9.jpg" alt="การกำหนด Categories ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+
+                            <h5>วิธีการสร้างหมวดหมู่ใหม่ (Add New Category)</h5>
+
+                            <p>หากต้องการสร้างหมวดหมู่ใหม่สำหรับจัดระเบียบโพสต์ สามารถทำได้ 2 วิธี:</p>
+
+                            <p><strong>วิธีที่ 1: สร้างหมวดหมู่ขณะเขียนโพสต์</strong></p>
+                            <ol type="a">
+                                <li>ในหน้าแก้ไขโพสต์ ให้มองหาแผง <strong>Categories</strong> ทางด้านขวามือ</li>
+                                <li>คลิกที่ลิงก์ <strong>Add New Category</strong></li>
+                                <li>กรอกชื่อหมวดหมู่ใหม่ เช่น ตัวอย่างหมวดหมู่สำหรับเว็บไซต์สื่อการเรียนการสอนภาษาต่างประเทศ:
+                                    <ul>
+                                        <li>การฟังและการพูด (Listening & Speaking)</li>
+                                        <li>การอ่าน (Reading)</li>
+                                        <li>การเขียน (Writing)</li>
+                                        <li>ไวยากรณ์ (Grammar)</li>
+                                        <li>คำศัพท์ (Vocabulary)</li>
+                                    </ul>
+                                </li>
+                                <li>หากต้องการให้หมวดหมู่นี้อยู่ภายใต้หมวดหมู่หลัก สามารถเลือก <strong>Parent Category</strong> ได้</li>
+                                <li>คลิกปุ่ม <strong>Add New Category</strong> เพื่อสร้างหมวดหมู่ใหม่</li>
+                                <li>หมวดหมู่ที่สร้างใหม่จะถูกเลือกให้กับโพสต์อัตโนมัติ</li>
+                            </ol>
+
+                            <p><strong>วิธีที่ 2: สร้างหมวดหมู่ผ่านเมนู Posts → Categories</strong></p>
+                            <ol type="a">
+                                <li>ในแถบเมนูด้านซ้าย ให้คลิกที่ <strong>Posts</strong> แล้วเลือก <strong>Categories</strong></li>
+                                <li>ในหน้า Categories จะมีฟอร์มสำหรับเพิ่มหมวดหมู่ใหม่ทางด้านซ้าย</li>
+                                <li>กรอกข้อมูลดังนี้:
+                                    <ul>
+                                        <li><strong>Name:</strong> ชื่อหมวดหมู่ที่ต้องการ (เช่น "บทความ")</li>
+                                        <li><strong>Slug:</strong> ชื่อที่จะแสดงใน URL (ควรใช้ภาษาอังกฤษ เช่น "article")</li>
+                                        <li><strong>Parent Category:</strong> เลือกหมวดหมู่หลัก (ถ้ามี) หรือปล่อยว่างไว้ถ้าเป็นหมวดหมู่หลัก</li>
+                                        <li><strong>Description:</strong> คำอธิบายหมวดหมู่ (ไม่บังคับ)</li>
+                                    </ul>
+                                </li>
+                                <li>คลิกปุ่ม <strong>Add New Category</strong></li>
+                                <li>หมวดหมู่ใหม่จะปรากฏในรายการทางด้านขวา และพร้อมใช้งานทันที</li>
+                            </ol>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img11.jpg" alt="ตัวอย่างการจัดการหมวดหมู่" class="img-fluid rounded shadow">
+                            </div>
+
+                            <p><strong>เคล็ดลับการจัดการหมวดหมู่:</strong></p>
+                            <ul>
+                                <li><strong>ใช้หมวดหมู่หลักไม่เกิน 5-7 หมวด:</strong> เพื่อความเป็นระเบียบและไม่ให้ผู้เยี่ยมชมสับสน</li>
+                                <li><strong>ตั้งชื่อให้ชัดเจนและสื่อความหมาย:</strong> ช่วยให้ผู้อ่านค้นหาเนื้อหาได้ง่าย</li>
+                                <li><strong>ใช้โครงสร้างลำดับชั้น (Parent-Child):</strong> เมื่อมีหมวดหมู่ย่อยที่เกี่ยวข้องกับหมวดหมู่หลัก เช่น "เทคโนโลยี" → "สมาร์ทโฟน", "แท็บเล็ต"</li>
+                                <li><strong>โพสต์ควรอยู่ในหมวดหมู่เพียง 1-2 หมวด:</strong> หลีกเลี่ยงการใส่หมวดหมู่มากเกินไป</li>
+                            </ul>
+                            </li>
+
+                            <li><strong>เพิ่ม Tags (ป้ายกำกับ):</strong> ในส่วน <strong>Tags</strong> สามารถเพิ่มคำสำคัญหรือป้ายกำกับเพื่อช่วยในการค้นหาและจัดกลุ่มโพสต์ เช่น WordPress, Tutorial, เว็บไซต์
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img12.jpg" alt="การเพิ่ม Tags ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+
+                            <li><strong>ตั้งค่า Featured Image (รูปภาพประจำโพสต์):</strong> คลิกที่ <strong>Set featured image</strong> เพื่อเลือกรูปภาพที่จะแสดงเป็นตัวแทนของโพสต์ รูปนี้จะปรากฏในหน้าแรกหรือหน้ารวมโพสต์
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img13.jpg" alt="การตั้งค่า Featured Image ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+
+                            <li><strong>เลือกการเผยแพร่:</strong> ในแถบด้านขวา มีตัวเลือกการเผยแพร่ดังนี้
+                                <ul>
+                                    <li><strong>Save Draft:</strong> บันทึกเป็นฉบับร่าง ยังไม่เผยแพร่</li>
+                                    <li><strong>Preview:</strong> ดูตัวอย่างโพสต์ก่อนเผยแพร่</li>
+                                    <li><strong>Publish:</strong> เผยแพร่โพสต์ทันที</li>
+                                    <li><strong>Schedule:</strong> กำหนดเวลาเผยแพร่ในอนาคต</li>
+                                </ul>
+                            </li>
+
+                            <li><strong>คลิก Publish:</strong> เมื่อพร้อมแล้ว ให้คลิกปุ่ม <strong>Publish</strong> (เผยแพร่) เพื่อโพสต์เนื้อหาลงบนเว็บไซต์ หรือหากต้องการเก็บไว้เป็นฉบับร่างก่อน ให้คลิก <strong>Save Draft</strong></li>
+
+                            <li><strong>ตรวจสอบโพสต์:</strong> หลังจากเผยแพร่แล้ว สามารถคลิกที่ <strong>View Post</strong> เพื่อดูโพสต์ที่เผยแพร่บนหน้าเว็บไซต์ Frontend</li>
+                        </ol>
+
+                        <h2>การรวบรวมหลายโพสต์มาแสดงในเพจเดียว</h2>
+
+                        <p>หากต้องการนำเนื้อหาที่อยู่ในโพสต์ (Post) มาแสดงบนเว็บไซต์ จะต้องกำหนดเพจ (Page) เพื่อเก็บโพสต์ มีลักษณะคล้ายการนำข่าวหลายข่าวมารวมไว้ในหน้าข่าวหมวดหนึ่ง ในตัวอย่างต่อไปนี้ได้กำหนด Home เป็นเพจที่ใช้สำหรับแสดงเนื้อหาที่มาจากโพสต์ทั้งหมด</p>
+
+                        <h3>วิธีการสร้างเพจ (Page) สำหรับรวบรวมโพสต์</h3>
+
+                        <p>ในการสร้างเว็บไซต์ WordPress หากต้องการให้มีหน้าแสดงรวมโพสต์ทั้งหมด (เช่น หน้า Blog หรือ หน้าข่าว) จำเป็นต้องสร้างเพจขึ้นมาก่อน แล้วจึงกำหนดให้เพจนั้นเป็นหน้าแสดงโพสต์ มีขั้นตอนดังนี้:</p>
+
+                        <h4>ขั้นตอนที่ 1: สร้างเพจใหม่</h4>
+
+                        <ol>
+                            <li><strong>ไปที่เมนู Pages:</strong> ในแถบเมนูด้านซ้าย ให้คลิกที่ <strong>Pages</strong> (หน้า) แล้วเลือก <strong>Add New</strong> (เพิ่มใหม่)
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img14.jpg" alt="เมนู Pages ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+
+                            <li><strong>กรอกชื่อเพจ:</strong> ในช่อง Title ให้กรอกชื่อเพจที่ต้องการ เช่น:
+                                <ul>
+                                    <li><strong>"Home"</strong> - สำหรับหน้าแรกที่แสดงโพสต์ทั้งหมด</li>
+                                    <li><strong>"Blog"</strong> - สำหรับหน้ารวมบทความ</li>
+                                    <li><strong>"ข่าวสาร"</strong> - สำหรับหน้ารวมข่าว</li>
+                                    <li><strong>"บทเรียน"</strong> - สำหรับหน้ารวมบทเรียนต่างๆ</li>
+                                </ul>
+                            </li>
+                            <li><strong>เว้นว่างส่วน Content:</strong> ไม่จำเป็นต้องเพิ่มเนื้อหาใดๆ ในเพจนี้ เพราะ WordPress จะแสดงรายการโพสต์โดยอัตโนมัติ</li>
+                            <li><strong>คลิก Publish:</strong> เพื่อเผยแพร่เพจ</li>
+                        </ol>
+
+                        <h4>ขั้นตอนที่ 2: กำหนดเพจเป็นหน้าแสดงโพสต์</h4>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img30.jpg" alt="การกำหนดเพจเป็นหน้าแสดงโพสต์" class="img-fluid rounded shadow">
+                        </div>
+
+                        <ol>
+                            <li><strong>ไปที่เมนู Settings → Reading:</strong> ในแถบเมนูด้านซ้าย คลิกที่ <strong>Settings</strong> (การตั้งค่า) แล้วเลือก <strong>Reading</strong> (การอ่าน)</li>
+                            <li><strong>เลือก "A static page":</strong> ในส่วน <strong>Your homepage displays</strong> (หน้าแรกแสดง) ให้เลือก <strong>A static page</strong> (หน้าเว็บคงที่)</li>
+                            <li><strong>กำหนดหน้าแรก (Homepage):</strong> ในช่อง <strong>Homepage</strong> ให้เลือกเพจที่ต้องการเป็นหน้าแรก เช่น "Home"</li>
+                            <li><strong>กำหนดหน้าโพสต์ (Posts page):</strong> ในช่อง <strong>Posts page</strong> ให้เลือกเพจที่ต้องการให้แสดงรายการโพสต์ทั้งหมด เช่น:
+                                <ul>
+                                    <li>หากต้องการให้หน้า "Home" แสดงโพสต์ทั้งหมด ให้เลือก "Home"</li>
+                                    <li>หากสร้างเพจ "Blog" หรือ "ข่าวสาร" ให้เลือกเพจนั้น</li>
+                                </ul>
+                            </li>
+                            <li><strong>คลิก Save Changes:</strong> เพื่อบันทึกการเปลี่ยนแปลง</li>
+                        </ol>
+
+                        <h4>ทางเลือกอื่น: ใช้หน้าแรกแสดงโพสต์โดยตรง</h4>
+
+                        <p>หากต้องการให้หน้าแรกของเว็บไซต์แสดงโพสต์ล่าสุดโดยอัตโนมัติ (เหมือนเว็บบล็อกทั่วไป) สามารถทำได้โดย:</p>
+
+                        <ol>
+                            <li>ไปที่ <strong>Settings → Reading</strong></li>
+                            <li>ในส่วน <strong>Your homepage displays</strong> ให้เลือก <strong>Your latest posts</strong> (โพสต์ล่าสุด)</li>
+                            <li>คลิก <strong>Save Changes</strong></li>
+                        </ol>
+
+                        <p>ภาพตัวอย่างต่อไปนี้แสดงหน้า Settings → Reading ซึ่งเป็นหน้าสำหรับกำหนดค่าการแสดงผลหน้าแรกและหน้าโพสต์ ในตัวอย่างนี้ได้เลือก "A static page" (หน้าคงที่) และกำหนดให้ "Home" เป็นหน้าแรก (Homepage) ส่วน "Posts page" (หน้าเรื่อง) ยังไม่ได้เลือก หากต้องการให้ Home เป็นหน้าที่แสดงโพสต์ทั้งหมด ควรเลือก "Home" ในช่อง Posts page ด้วย นอกจากนี้ ในภาพจะเห็นเมนูที่แสดงอยู่มุมบนขวามือ (Blog, Home, Sample Page, ข่าวสาร, บทเรียน) ซึ่งเป็นรายการเพจ (Pages) ที่ถูกเพิ่มเข้าไปในเมนูนำทาง โดย Sample Page คือเพจตัวอย่างที่ WordPress สร้างให้อัตโนมัติ ส่วน Home, ข่าวสาร, บทเรียน และ Blog เป็นเพจที่ผู้ดูแลสร้างเพิ่มเข้ามาเอง การจัดการเมนูเหล่านี้สามารถทำได้ผ่าน Appearance → Menus (รูปลักษณ์ → เมนู) ซึ่งช่วยให้ผู้เยี่ยมชมสามารถคลิกเข้าถึงหน้าต่างๆ ในเว็บไซต์ได้สะดวก</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img16.jpg" alt="หน้า Settings → Reading ใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h4>ตัวอย่างการใช้งาน</h4>
+
+                        <p><strong>กรณีที่ 1: เว็บไซต์บล็อกทั่วไป</strong></p>
+                        <ul>
+                            <li>Homepage displays: <strong>Your latest posts</strong></li>
+                            <li>ผลลัพธ์: หน้าแรกจะแสดงโพสต์ล่าสุดทั้งหมดเรียงตามวันที่</li>
+                        </ul>
+
+                        <p><strong>กรณีที่ 2: เว็บไซต์องค์กรที่มีหน้า Landing Page และหน้าข่าวแยก</strong></p>
+                        <ul>
+                            <li>Homepage: <strong>หน้าแนะนำองค์กร</strong> (Static Page)</li>
+                            <li>Posts page: <strong>ข่าวสาร</strong> (แสดงโพสต์ทั้งหมด)</li>
+                            <li>ผลลัพธ์: หน้าแรกแสดงเนื้อหาแนะนำองค์กร ส่วนหน้า "ข่าวสาร" จะแสดงโพสต์ทั้งหมด</li>
+                        </ul>
+
+                        <p><strong>กรณีที่ 3: เว็บไซต์สื่อการเรียนการสอน</strong></p>
+                        <ul>
+                            <li>Homepage: <strong>หน้าแรก</strong> (Static Page ที่มีการออกแบบพิเศษ)</li>
+                            <li>Posts page: <strong>บทเรียน</strong> (แสดงโพสต์บทเรียนทั้งหมด)</li>
+                            <li>ผลลัพธ์: หน้าแรกแสดงการต้อนรับและเมนูหลัก ส่วนหน้า "บทเรียน" จะแสดงบทเรียนทั้งหมดที่เขียนไว้</li>
+                        </ul>
+
+                        <div class="alert alert-info my-4" role="alert">
+                            <h5 class="alert-heading">เคล็ดลับ:</h5>
+                            <ul class="mb-0">
+                                <li><strong>สร้างเพจว่างๆ ก่อน:</strong> เพจที่จะใช้แสดงโพสต์ไม่จำเป็นต้องมีเนื้อหา เพราะ WordPress จะใส่รายการโพสต์ให้อัตโนมัติ</li>
+                                <li><strong>เปลี่ยนได้ตลอดเวลา:</strong> สามารถเปลี่ยนการตั้งค่าหน้าแรกและหน้าโพสต์ได้ทุกเมื่อผ่าน Settings → Reading</li>
+                                <li><strong>ใช้ร่วมกับ Categories:</strong> สามารถสร้างเพจแยกตามหมวดหมู่ได้ด้วยการใช้ Blocks หรือ Widgets ที่กรองโพสต์ตามหมวดหมู่</li>
+                            </ul>
+                        </div>
+
+                        <h2>รายละเอียดในแต่ละโพสต์</h2>
+
+                        <p>จากหัวข้อที่ผ่านมา จะพบว่า เนื้อหาที่อยู่ใน WordPress มีอยู่ 2 แบบ คือ โพสต์กับเพจ</p>
+
+                        <p>โพสต์ (Post) เป็นการเขียนเรื่องราวลงบนเว็บเพจ ในแต่ละเรื่องราวจะมีการแสดงวันเวลาที่เขียน (Date) ผู้เขียน (Author) หมวดหมู่ (Category) และแท็ก (Tag) โพสต์จึงมีลักษณะเหมือนการเขียนบันทึกออนไลน์</p>
+
+                        <p>ส่วนเพจ (Page) เป็นการแสดงข้อมูลเป็นหน้าๆ ที่ไม่มีการระบุวันเวลาและผู้สร้าง สามารถสร้างเมนูเพื่อลิงก์ไปยังหน้าที่สร้างขึ้นได้ เช่น หน้าติดต่อผู้ดูแลเว็บไซต์ หรือหน้าสมัครสมาชิก</p>
+
+                        <p>ข้อสังเกตของโพสต์คือเป็นเรื่องราวที่มีการเรียงลำดับตามวันเวลา สามารถกำหนดหมวดหมู่ (Category) และแท็ก (Tag) ซึ่งช่วยให้สามารถค้นหาเนื้อหาที่เกี่ยวข้องได้ หรือแสดงโพสต์อื่นของผู้เขียนคนเดียวกัน</p>
+
+                        <h2>เปลี่ยนหน้าตาให้กับเว็บไซต์ด้วยธีม</h2>
+
+                        <p>WordPress มีธีม (Theme) ให้เลือกใช้จำนวนมาก ใช้สำหรับเปลี่ยนรูปร่างหน้าตาของเว็บไซต์ โดยที่เนื้อหายังคงเหมือนเดิม คล้ายกับการเปลี่ยนเคสให้กับโทรศัพท์มือถือ แม้ว่าหน้าตาและสีสันจะเปลี่ยนไป แต่โทรศัพท์ก็ยังเป็นเครื่องเดิมที่มีคุณสมบัติเท่าเดิม</p>
+
+                        <p>ธีมใน WordPress เปรียบเสมือนชุดเทมเพลตที่กำหนดรูปแบบการแสดงผลของเว็บไซต์ทั้งหมด ตั้งแต่สีสัน รูปแบบตัวอักษร การจัดวางเนื้อหา ตำแหน่งของเมนู และองค์ประกอบอื่นๆ ที่เกี่ยวข้องกับหน้าตา การเปลี่ยนธีมช่วยให้เว็บไซต์มีความสวยงามและเป็นมืออาชีพมากขึ้นโดยไม่ต้องเขียนโค้ดเอง</p>
+
+                        <h3>ประเภทของธีมใน WordPress</h3>
+
+                        <p>ธีมใน WordPress แบ่งออกเป็น 2 ประเภทหลัก:</p>
+
+                        <ul>
+                            <li><strong>ธีมฟรี (Free Themes):</strong> ธีมที่สามารถดาวน์โหลดและใช้งานได้ฟรีจาก WordPress.org มีให้เลือกหลายพันธีม เหมาะสำหรับผู้เริ่มต้นหรือผู้ที่ต้องการประหยัดค่าใช้จ่าย</li>
+                            <li><strong>ธีมพรีเมียม (Premium Themes):</strong> ธีมที่ต้องซื้อใบอนุญาต มักมาพร้อมกับฟีเจอร์เพิ่มเติม การสนับสนุนจากผู้พัฒนา และการอัปเดตเป็นประจำ เหมาะสำหรับเว็บไซต์ธุรกิจหรือผู้ที่ต้องการความยืดหยุ่นสูง</li>
+                        </ul>
+
+                        <h3>วิธีการเปลี่ยนธีมใน WordPress</h3>
+
+                        <p>การเปลี่ยนธีมใน WordPress ทำได้ง่ายและรวดเร็ว มีขั้นตอนดังนี้:</p>
+
+                        <h4>ขั้นตอนที่ 1: เข้าสู่หน้าจัดการธีม</h4>
+
+                        <ol>
+                            <li><strong>เข้าสู่ระบบ Backend:</strong> เข้าสู่ระบบผู้ดูแลของ WordPress โดยพิมพ์ URL ตามด้วย /wp-admin เช่น https://sunksun.lnb-elearning.go.th/wp-admin</li>
+                            <li><strong>ไปที่เมนู Appearance → Themes:</strong> ในแถบเมนูด้านซ้าย ให้คลิกที่ <strong>Appearance</strong> (รูปลักษณ์) แล้วเลือก <strong>Themes</strong> (ธีม)
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img17.jpg" alt="เมนู Appearance → Themes ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>จะเห็นธีมที่ติดตั้งอยู่ในปัจจุบัน โดยธีมที่กำลังใช้งานจะมีข้อความ <strong>"Active"</strong> (ใช้งานอยู่) แสดงอยู่
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img18.jpg" alt="ธีมที่ติดตั้งใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                        </ol>
+
+                        <h4>ขั้นตอนที่ 2: ค้นหาและติดตั้งธีมใหม่</h4>
+
+                        <p>มี 2 วิธีในการติดตั้งธีมใหม่:</p>
+
+                        <p><strong>วิธีที่ 1: ติดตั้งจาก WordPress Theme Directory (ธีมฟรี)</strong></p>
+
+                        <ol>
+                            <li>คลิกปุ่ม <strong>Add New Theme</strong> (เพิ่มธีมใหม่) ที่ด้านบนของหน้า
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img20.jpg" alt="ปุ่ม Add New Theme ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>จะเห็นธีมฟรีมากมายที่สามารถเลือกใช้ได้ โดยสามารถค้นหาธีมได้หลายวิธี:
+                                <ul>
+                                    <li><strong>Featured:</strong> ธีมแนะนำจาก WordPress</li>
+                                    <li><strong>Popular:</strong> ธีมยอดนิยมที่มีผู้ใช้งานมาก</li>
+                                    <li><strong>Latest:</strong> ธีมใหม่ล่าสุด</li>
+                                    <li><strong>Search:</strong> ค้นหาธีมตามคำสำคัญ เช่น "education", "blog", "business"</li>
+                                    <li><strong>Filter:</strong> กรองธีมตามหมวดหมู่และฟีเจอร์ต่างๆ</li>
+                                </ul>
+                            </li>
+                            <li>เมื่อเจอธีมที่ชอบ ให้เลื่อนเมาส์ไปที่รูปธีม แล้วคลิกปุ่ม <strong>Install</strong> (ใช้งาน)
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img21.jpg" alt="การติดตั้งธีมใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>รอให้ระบบดาวน์โหลดและติดตั้งธีมให้โดยอัตโนมัติ</li>
+                            <li>เมื่อติดตั้งเสร็จ จะมีปุ่ม <strong>Activate</strong> (เปิดใช้งาน) ปรากฏขึ้น</li>
+                        </ol>
+
+                        <p><strong>วิธีที่ 2: อัปโหลดธีมจากไฟล์ ZIP (สำหรับธีมพรีเมียมหรือธีมที่ดาวน์โหลดมาแล้ว)</strong></p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img22.jpg" alt="การอัปโหลดธีมจากไฟล์ ZIP" class="img-fluid rounded shadow">
+                        </div>
+
+                        <ol>
+                            <li>คลิกปุ่ม <strong>Add New Theme</strong> (เพิ่มธีมใหม่)</li>
+                            <li>คลิกปุ่ม <strong>Upload Theme</strong> (อัปโหลดธีม) ที่ด้านบน</li>
+                            <li>คลิกปุ่ม <strong>Choose File</strong> (เลือกไฟล์) แล้วเลือกไฟล์ธีมในรูปแบบ .zip จากเครื่องคอมพิวเตอร์</li>
+                            <li>คลิกปุ่ม <strong>Install Now</strong> (ติดตั้งเลย)</li>
+                            <li>รอให้ระบบอัปโหลดและติดตั้งธีมให้โดยอัตโนมัติ</li>
+                            <li>เมื่อติดตั้งเสร็จ จะมีปุ่ม <strong>Activate</strong> (เปิดใช้งาน) ปรากฏขึ้น
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img23.jpg" alt="ปุ่ม Activate หลังติดตั้งธีม" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                        </ol>
+
+                        <h4>ขั้นตอนที่ 3: เปิดใช้งานธีม</h4>
+
+                        <ol>
+                            <li>หลังจากติดตั้งธีมเสร็จแล้ว ให้คลิกปุ่ม <strong>Activate</strong> (เปิดใช้งาน)</li>
+                            <li>WordPress จะเปลี่ยนหน้าตาของเว็บไซต์ให้เป็นธีมใหม่ทันที</li>
+                            <li>สามารถดูตัวอย่างหน้าเว็บไซต์ได้โดยคลิกที่ชื่อเว็บไซต์ที่มุมบนซ้าย หรือเปิดแท็บใหม่แล้วพิมพ์ URL ของเว็บไซต์</li>
+                        </ol>
+
+                        <h4>ขั้นตอนที่ 4: ปรับแต่งธีม (Customize)</h4>
+
+                        <p>หลังจากเปิดใช้งานธีมแล้ว สามารถปรับแต่งรายละเอียดต่างๆ ได้ดังนี้:</p>
+
+                        <ol>
+                            <li>ไปที่ <strong>Appearance → Customize</strong> (รูปลักษณ์ → ปรับแต่ง)</li>
+                            <li>จะเข้าสู่หน้า <strong>Theme Customizer</strong> ซึ่งช่วยให้สามารถปรับแต่งธีมได้แบบเรียลไทม์ โดยเห็นการเปลี่ยนแปลงทันทีด้านขวา</li>
+                            <li>ตัวเลือกที่สามารถปรับแต่งได้ (แต่ละธีมอาจแตกต่างกัน):
+                                <ul>
+                                    <li><strong>Site Identity:</strong> เปลี่ยนชื่อเว็บไซต์, คำขวัญ, และโลโก้</li>
+                                    <li><strong>Colors:</strong> เปลี่ยนสีของพื้นหลัง, ข้อความ, ลิงก์</li>
+                                    <li><strong>Typography:</strong> เปลี่ยนฟอนต์และขนาดตัวอักษร (ในบางธีม)</li>
+                                    <li><strong>Header:</strong> ปรับแต่งส่วนหัวของเว็บไซต์ เช่น รูปหัวเว็บ, เมนูนำทาง</li>
+                                    <li><strong>Background:</strong> เปลี่ยนพื้นหลังของเว็บไซต์</li>
+                                    <li><strong>Menus:</strong> จัดการเมนูนำทาง</li>
+                                    <li><strong>Widgets:</strong> เพิ่มหรือลดวิดเจ็ตในแถบด้านข้าง (Sidebar) หรือ Footer</li>
+                                    <li><strong>Homepage Settings:</strong> กำหนดว่าหน้าแรกจะแสดงโพสต์ล่าสุดหรือหน้าคงที่</li>
+                                    <li><strong>Additional CSS:</strong> เพิ่ม CSS เพื่อปรับแต่งหน้าตาเพิ่มเติม (สำหรับผู้ที่มีความรู้ CSS)</li>
+                                </ul>
+                            </li>
+                            <li>หลังจากปรับแต่งเสร็จแล้ว ให้คลิกปุ่ม <strong>Publish</strong> (เผยแพร่) เพื่อบันทึกการเปลี่ยนแปลง</li>
+                        </ol>
+
+                        <h3>การทดลองใช้ธีมก่อนเปิดใช้งาน (Live Preview)</h3>
+
+                        <p>หากต้องการดูตัวอย่างธีมก่อนเปิดใช้งานจริง สามารถทำได้ดังนี้:</p>
+
+                        <ol>
+                            <li>ไปที่ <strong>Appearance → Themes</strong></li>
+                            <li>เลื่อนเมาส์ไปที่ธีมที่ต้องการทดลอง</li>
+                            <li>คลิกปุ่ม <strong>Live Preview</strong> (ดูตัวอย่าง)</li>
+                            <li>จะเห็นหน้าเว็บไซต์ที่ใช้ธีมนี้โดยยังไม่มีผลต่อเว็บไซต์จริง</li>
+                            <li>สามารถปรับแต่งธีมได้เลยในหน้าตัวอย่าง</li>
+                            <li>หากชอบ ให้คลิก <strong>Activate & Publish</strong> (เปิดใช้งานและเผยแพร่) หากไม่ชอบ ให้คลิกปุ่มกากบาท (X) เพื่อออกจากหน้าตัวอย่าง</li>
+                        </ol>
+
+                        <h3>ธีมยอดนิยมสำหรับเว็บไซต์สื่อการเรียนการสอน</h3>
+
+                        <p>สำหรับเว็บไซต์สื่อการเรียนการสอน มีธีมแนะนำดังนี้:</p>
+
+                        <ul>
+                            <li><strong>Astra:</strong> ธีมที่มีน้ำหนักเบา โหลดเร็ว และรองรับ Page Builder ได้ดี เหมาะสำหรับเว็บไซต์ทุกประเภท</li>
+                            <li><strong>OceanWP:</strong> ธีมที่มีเทมเพลตสำเร็จรูปมากมาย รองรับการทำ E-Learning และมีตัวเลือกการปรับแต่งที่หลากหลาย</li>
+                            <li><strong>GeneratePress:</strong> ธีมที่เน้นความเร็วและประสิทธิภาพ เหมาะสำหรับผู้ที่ต้องการเว็บไซต์ที่โหลดเร็ว</li>
+                            <li><strong>Kadence:</strong> ธีมที่มาพร้อม Block Editor ที่ทรงพลัง เหมาะสำหรับการสร้างหน้าเว็บที่สวยงาม</li>
+                            <li><strong>Twenty Twenty-Four:</strong> ธีมเริ่มต้นของ WordPress ที่ออกแบบมาสำหรับ Full Site Editing (FSE) ใช้งานง่ายและทันสมัย</li>
+                        </ul>
+
+                        <h3>คำแนะนำในการเลือกธีม</h3>
+
+                        <ul>
+                            <li><strong>เลือกธีมที่รองรับ Responsive Design:</strong> ธีมต้องแสดงผลได้ดีบนทุกอุปกรณ์ ทั้งคอมพิวเตอร์ แท็บเล็ต และสมาร์ทโฟน</li>
+                            <li><strong>ตรวจสอบความเร็วในการโหลด:</strong> ธีมที่มีน้ำหนักเบาจะช่วยให้เว็บไซต์โหลดเร็วขึ้น ซึ่งดีต่อ SEO และประสบการณ์ผู้ใช้</li>
+                            <li><strong>ดูรีวิวและคะแนน:</strong> ธีมที่มีรีวิวดีและคะแนนสูงมักมีคุณภาพและการสนับสนุนที่ดี</li>
+                            <li><strong>ตรวจสอบการอัปเดต:</strong> เลือกธีมที่มีการอัปเดตเป็นประจำ เพื่อความปลอดภัยและรองรับ WordPress เวอร์ชันล่าสุด</li>
+                            <li><strong>ทดลองใช้ก่อนตัดสินใจ:</strong> ใช้ฟีเจอร์ Live Preview เพื่อดูว่าธีมนั้นเหมาะกับเนื้อหาหรือไม่</li>
+                            <li><strong>เลือกธีมที่รองรับภาษาไทย:</strong> บางธีมอาจแสดงฟอนต์ภาษาไทยไม่สวยงาม ควรทดลองพิมพ์ภาษาไทยดูก่อน</li>
+                        </ul>
+
+                        <div class="alert alert-info my-4" role="alert">
+                            <h5 class="alert-heading">เคล็ดลับ:</h5>
+                            <ul class="mb-0">
+                                <li><strong>สำรองข้อมูลก่อนเปลี่ยนธีม:</strong> แม้ว่าการเปลี่ยนธีมจะไม่ลบข้อมูล แต่ควรสำรองข้อมูลไว้ก่อนเพื่อความปลอดภัย</li>
+                                <li><strong>เปลี่ยนธีมได้ตลอดเวลา:</strong> สามารถเปลี่ยนกลับไปใช้ธีมเก่าได้ทุกเมื่อโดยไปที่ Appearance → Themes แล้วคลิก Activate ที่ธีมเก่า</li>
+                                <li><strong>ใช้ Child Theme สำหรับการปรับแต่งขั้นสูง:</strong> หากต้องการแก้ไขโค้ดของธีม ควรใช้ Child Theme เพื่อป้องกันการเปลี่ยนแปลงหายเมื่ออัปเดตธีม</li>
+                                <li><strong>อย่าติดตั้งธีมมากเกินไป:</strong> ธีมที่ไม่ได้ใช้ควรลบออก เพื่อประหยัดพื้นที่และลดความเสี่ยงด้านความปลอดภัย</li>
+                            </ul>
+                        </div>
+
+                        <h3>การจัดการเมนูนำทาง (Navigation Menu)</h3>
+
+                        <p>หลังจากเปลี่ยนธีมแล้ว อาจต้องการจัดการเมนูนำทางให้เหมาะกับธีมใหม่ โดยสามารถทำได้ดังนี้:</p>
+
+                        <ol>
+                            <li>ไปที่ <strong>Appearance → Menus</strong> (รูปลักษณ์ → เมนู)
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img24.jpg" alt="เมนู Appearance → Menus ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>สร้างเมนูใหม่โดยกรอกชื่อเมนู แล้วคลิก <strong>Create Menu</strong> (สร้างเมนู)
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img25.jpg" alt="การสร้างเมนูใหม่ใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>เพิ่มรายการเมนูจากด้านซ้าย เช่น:
+                                <ul>
+                                    <li><strong>Pages:</strong> เลือกเพจที่ต้องการเพิ่มในเมนู</li>
+                                    <li><strong>Posts:</strong> เลือกโพสต์ที่ต้องการเพิ่มในเมนู</li>
+                                    <li><strong>Custom Links:</strong> เพิ่มลิงก์ภายนอกหรือ URL อื่นๆ</li>
+                                    <li><strong>Categories:</strong> เพิ่มหมวดหมู่เพื่อแสดงโพสต์ในหมวดนั้นๆ</li>
+                                </ul>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img26.jpg" alt="การเพิ่มรายการเมนูใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img27.jpg" alt="ตัวอย่างการจัดการเมนูใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+
+                            <div class="text-center my-4">
+                                <img src="../assets/img/chapter2/img28.jpg" alt="การจัดเรียงเมนูใน WordPress" class="img-fluid rounded shadow">
+                            </div>
+                            </li>
+                            <li>จัดเรียงลำดับเมนูโดยลากและวาง (Drag & Drop)</li>
+                            <li>สร้างเมนูย่อย (Sub-menu) โดยลากรายการเมนูไปทางขวาเล็กน้อยให้อยู่ใต้รายการหลัก</li>
+                            <li>เลือกตำแหน่งที่จะแสดงเมนู (Menu Location) เช่น Primary Menu, Footer Menu</li>
+                            <li>คลิก <strong>Save Menu</strong> (บันทึกเมนู) เพื่อบันทึกการเปลี่ยนแปลง</li>
+                        </ol>
+
+                        <p>การเปลี่ยนธีมเป็นวิธีที่ง่ายและรวดเร็วในการปรับปรุงหน้าตาของเว็บไซต์ WordPress โดยไม่ต้องมีความรู้ด้านการเขียนโปรแกรม สามารถทดลองใช้ธีมต่างๆ เพื่อหาธีมที่เหมาะกับเนื้อหาและวัตถุประสงค์ของเว็บไซต์มากที่สุด</p>
+
+                        <h2>การติดตั้งเพื่อเริ่มต้นใช้งานธีม Rara Academic</h2>
+
+                        <p>ธีม Rara Academic เป็นธีมที่เหมาะสำหรับเว็บไซต์สถาบันการศึกษาและสื่อการเรียนการสอน มีฟีเจอร์ครบครันและรองรับการทำงานแบบมืออาชีพ การติดตั้งและตั้งค่าเบื้องต้นมีขั้นตอนดังนี้:</p>
+
+                        <h3>ขั้นตอนการเตรียมระบบด้วยปลั๊กอินแนะนำ</h3>
+
+                        <ol>
+                            <li><strong>เข้าสู่หน้าติดตั้งปลั๊กอิน:</strong> ไปที่เมนูปลั๊กอินที่ระบบแนะนำ (Recommended Plugins) เพื่อดูรายการที่จำเป็น</li>
+                            <li><strong>เลือกติดตั้งปลั๊กอินที่ต้องการ:</strong> แม้การติดตั้งจะเป็นทางเลือก (Optional) แต่แนะนำให้ติดตั้งเพื่อให้ธีมทำงานได้เต็มประสิทธิภาพ</li>
+                            <li><strong>ติดตั้งปลั๊กอินหลักที่สำคัญ:</strong> ค้นหาและติดตั้งปลั๊กอิน <strong>Rara One Click Demo Import</strong></li>
+                        </ol>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter2/img29.jpg" alt="การติดตั้งปลั๊กอินสำหรับธีม Rara Academic" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>ขั้นตอนการตั้งค่าเพื่อให้เหมือนตัวอย่าง (Demo)</h3>
+
+                        <ol>
+                            <li><strong>นำเข้าข้อมูลตัวอย่าง:</strong> ใช้ปลั๊กอิน <strong>Rara One Click Demo Import</strong> เพื่อสร้างหน้าเว็บไซต์ให้มีหน้าตาและโครงสร้างเหมือนกับตัวอย่าง Demo ของธีม</li>
+                        </ol>
+
+                        <div class="alert alert-info my-4" role="alert">
+                            <h5 class="alert-heading">หมายเหตุ:</h5>
+                            <p class="mb-0">การนำเข้าข้อมูล Demo จะช่วยให้ได้โครงสร้างเว็บไซต์พื้นฐานที่พร้อมใช้งาน จากนั้นสามารถปรับแต่งเนื้อหาและรูปภาพให้เหมาะกับความต้องการของตนเอง</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter1.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter3.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 2 > 1) {
+                window.location.href = 'chapter' + (2 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 2 < 10) {
+                window.location.href = 'chapter' + (2 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

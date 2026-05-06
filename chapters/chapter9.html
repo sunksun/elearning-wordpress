@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 9: Chapter 9</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 9</h1>
+                        <span class="text-muted small">บทเรียนที่ 9 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">ระบบสมาชิก และการแสดงความเห็น</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p style="text-indent: 2em;">เว็บไซต์ที่ดีควรมีระบบสมาชิก โดยเฉพาะเว็บไซต์ที่เกี่ยวข้องกับการค้าขายหรืองานบริการเพราะสามารถใช้ข้อมูลจากสมาชิกมาทำโปรโมชันส่งเสริมการขาย หรือใช้เพื่อควบคุมเนื้อหาในเว็บไซต์ เช่น กำหนดว่าใครบ้างที่สามารถแสดงความเห็นที่มีต่อโพสต์หรือต่อตัวสินค้า และยังสามารถนำข้อมูลการเข้าเยี่ยมชมของสมาชิกมาปรับปรุงเว็บไซต์ในอนาคตได้ด้วย</p>
+
+                        <h2>เพิ่มสมาชิก</h2>
+                        <p style="text-indent: 2em;">การเพิ่มสมาชิกใน WordPress สามารถทำได้ด้วยการเพิ่มรายชื่อลงในส่วนของ Backend ซึ่ง WordPress อนุญาตให้ผู้ดูแลเว็บไซต์ หรือผู้มีสิทธิ์ในการเพิ่มสมาชิกเป็นผู้กรอกข้อมูลแทนสมาชิกโดยกรอกยูสเซอร์เนม, รหัสผ่าน, อีเมล หรือข้อมูลอื่น ดังตัวอย่างต่อไปนี้</p>
+                        <p style="text-indent: 2em;">หลังจากที่ผู้ดูแลเว็บไซต์ได้เพิ่มสมาชิกไปแล้ว รหัสผ่านจะถูกส่งไปทางอีเมลของสมาชิกดังกล่าว และสมาชิกจะสามารถล็อกอินเข้าใช้งานเว็บไซต์ได้ ดังตัวอย่างต่อไปนี้</p>
+
+                        <h2>อนุญาตให้ผู้ใช้สามารถลงทะเบียนเองได้</h2>
+                        <p style="text-indent: 2em;">หากต้องการให้ผู้ใช้สามารถสมัครลงทะเบียนเป็นสมาชิกกับทางเว็บไซต์ได้เอง โดยไม่ต้องเสียเวลาเพิ่มสมาชิกดังวิธีที่ผ่านมา ต้องเปิดระบบการลงทะเบียนก่อน ด้วยขั้นตอนต่อไปนี้</p>
+
+                        <h2>การลงทะเบียนที่เว็บไซต์</h2>
+                        <p style="text-indent: 2em;">หลังจากเปิดให้ผู้ใช้สามารถลงทะเบียนได้แล้ว ขั้นตอนต่อไปคือ การสร้างเมนู หรือลิงก์สำหรับการลงทะเบียน โดยตัวอย่างต่อไปนี้จะสร้างเมนูสำหรับการลงทะเบียนโดยเฉพาะ ซึ่งหน้าเพจที่ใช้สำหรับล็อกอินของ WordPress นั้นจะมี URL คือ <code>http://ชื่อเว็บไซต์/wp-login.php?action=register</code></p>
+                        <p style="text-indent: 2em;">จากขั้นตอนข้างต้น จะพบเมนู "ลงทะเบียน" ที่เมนูหลักของเว็บไซต์ เมื่อผู้ใช้คลิกที่เมนูนี้ จะไปยังหน้าเพจที่ใช้ลงทะเบียน ซึ่งผู้ใช้จะต้องตั้งชื่อยูสเซอร์และใส่อีเมลเพื่อขอลงทะเบียน ส่วนรหัสผ่านจะถูกส่งไปทางอีเมล</p>
+
+                        <h2>เมื่อสมาชิกลืมรหัสผ่าน</h2>
+                        <p style="text-indent: 2em;">ในกรณีที่สมาชิกลืมรหัสผ่าน สามารถรีเซ็ตรหัสผ่านผ่านทางอีเมล ซึ่งเป็นระบบที่มีความปลอดภัยสูง และมีขั้นตอนไม่ยุ่งยาก</p>
+                        <p style="text-indent: 2em;">เมื่อกำหนดให้รีเซ็ตรหัสผ่านแล้ว WordPress จะส่งลิงก์ไปยังอีเมลที่สมาชิกลงทะเบียนไว้ ให้เปิดอีเมลดังกล่าวและคลิกที่ข้อความยืนยันการเปลี่ยนรหัสผ่าน จะพบหน้าจอสำหรับกำหนดรหัสผ่านใหม่ ดังนี้</p>
+
+                        <h2>แสดงความเห็น</h2>
+                        <p style="text-indent: 2em;">ทุกโพสต์หรือเพจใน WordPress สามารถเปิดให้ผู้เยี่ยมชมเว็บไซต์แสดงความเห็นต่อเนื้อหาในโพสต์ หรือเพจนั้นได้ โดยมีหลักการพื้นฐานคือ ความเห็นจะยังไม่ถูกแสดงบนเว็บไซต์จนกว่าจะได้รับการอนุมัติจากผู้ดูแลเว็บไซต์ก่อน นอกจากนั้นแล้ว ผู้ดูแลเว็บไซต์ยังเป็นผู้กำหนดว่าจะอนุญาตให้เฉพาะสมาชิกแสดงความเห็น หรืออนุญาตให้บุคคลทั่วไปแสดงความคิดเห็นด้วยได้</p>
+
+                        <h2>อนุมัติให้แสดงความคิดเห็นได้</h2>
+                        <p style="text-indent: 2em;">ข้อความที่มีผู้แสดงความคิดเห็นจะปรากฏในรายการข้อคิดเห็นของ WordPress ซึ่งผู้ดูแลเว็บไซต์สามารถเข้าไปตรวจสอบว่าจะอนุมัติให้แสดงบนเว็บไซต์หรือไม่ นอกจากนั้นผู้ดูแลเว็บไซต์ยังสามารถแก้ไขข้อความไม่เหมาะสมในข้อคิดเห็นดังกล่าวได้อีกด้วย</p>
+                        <p style="text-indent: 2em;">เมื่อสมาชิกที่แสดงความเห็นไว้ในตอนแรกกลับไปดูที่ข้อคิดเห็น จะพบว่า ข้อคิดเห็นที่ตนเขียนได้ถูกอนุมัติให้แสดงบนเว็บไซต์แล้ว</p>
+
+                        <h2>เปิดหรือปิดการแสดงความเห็นในหน้าเว็บเพจ</h2>
+                        <p style="text-indent: 2em;">หลังจากได้สร้างเพจขึ้นมาใหม่ WordPress จะให้สมาชิกสามารถแสดงความคิดเห็นที่หน้าเพจนี้ได้ แต่การใช้งานโดยทั่วไป จะไม่นิยมให้มีการแสดงความคิดเห็น เช่น หากสร้างเพจ "ติดต่อเรา" มักใช้เพื่อแสดงที่อยู่ เบอร์โทรศัพท์หรือให้ผู้ใช้กรอกแบบฟอร์มติดต่อเท่านั้น ไม่ควรอนุญาตให้แสดงความเห็นได้</p>
+                        <p style="text-indent: 2em;">Trackbacks และ pingbacks เป็นการเชื่อมโยงระหว่างบล็อกกับบล็อกของคนอื่น เช่น หากได้สร้างลิงก์ไปยังบล็อกอื่น ข้อความที่เขียนเกี่ยวกับบล็อกปัจจุบัน จะไปปรากฏที่บล็อกของบุคคลนั้นด้วย (แต่บุคคลนั้นต้องเปิดใช้งาน trackbacks และ pingbacks ด้วยเช่นกัน)</p>
+
+                        <h2>ปรับแต่งตัวเลือกเกี่ยวกับการสนทนา</h2>
+                        <p style="text-indent: 2em;">WordPress อนุญาตให้เราปรับแต่งตัวเลือกเกี่ยวกับการแสดงข้อคิดเห็น รวมถึงการโพสต์โต้ตอบกันในลักษณะเป็นการสนทนา เช่น เลือกเปิดหรือปิดการแสดงข้อคิดเห็น ตลอดจนการกำหนดตัวเลือกในการแสดงรูปภาพประจำตัว (Avatar) ดังนี้</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter8.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter10.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 9 > 1) {
+                window.location.href = 'chapter' + (9 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 9 < 10) {
+                window.location.href = 'chapter' + (9 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

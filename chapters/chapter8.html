@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 8: Chapter 8</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 8</h1>
+                        <span class="text-muted small">บทเรียนที่ 8 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">ตกแต่ง WordPress ด้วยวิดเจ็ต</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <h2>วิดเจ็ตใน WordPress</h2>
+          <p style="text-indent: 2em;">วิดเจ็ต (Widget) คือส่วนประกอบสำคัญอย่างหนึ่งใน WordPress ซึ่งสามารถใช้วิดเจ็ตเพื่อแสดงราคาน้ำมันประจำวัน แสดงเพื่อนที่อยู่ในเฟซบุ๊ก หรือแสดงข้อความที่ทวีตในทวิตเตอร์</p>
+          <p style="text-indent: 2em;">ธีม (Theme) คือลักษณะรูปทรงหน้าตาของเว็บ ยิ่งกว่านั้นธีมใน WordPress ยังรองรับการใช้วิดเจ็ตเพื่อตกแต่งเว็บให้มีความสวยงามมากขึ้น ทำให้เว็บไซต์มีความน่าสนใจมากขึ้น ในส่วนนี้จะศึกษาถึงการใช้งานวิดเจ็ตเพื่อตกแต่งเว็บ</p>
+
+          <h2>พื้นที่แสดงวิดเจ็ต (Widget Area)</h2>
+          <p style="text-indent: 2em;">ในแต่ละธีมจะมีพื้นที่ที่รองรับการแสดงวิดเจ็ตไว้ โดยส่วนใหญ่ถ้าธีมนั้นสนับสนุนการใช้งานวิดเจ็ต ส่วนที่สามารถแสดงวิดเจ็ตได้จะอยู่ใน 4 จุดใหญ่ ๆ ได้แก่</p>
+
+          <h3>Sidebar (แถบด้านข้าง)</h3>
+          <p style="text-indent: 2em;">หมายถึงพื้นที่ทางด้านซ้าย หรือทางด้านขวาของเว็บไซต์ที่เว้นไว้สำหรับการนำข้อมูลเล็ก ๆ น้อย ๆ ที่ต้องการจัดแสดงให้แก่ผู้เข้าชม เช่น แสดงหมวดหมู่บทความ แสดงวันเวลา แสดงความคิดเห็นล่าสุด แสดงลิงค์ที่น่าสนใจ แสดงข้อความต่าง ๆ หรือแม้กระทั่งสคริปต์ที่นำมาจากเว็บไซต์อื่น</p>
+
+          <h3>Header (ส่วนหัว)</h3>
+          <p style="text-indent: 2em;">เป็นส่วนบนสุดของเว็บที่ใช้ในการจัดแสดงตรา หรือข้อความขนาดใหญ่ให้ผู้เข้าชมได้เห็น เพื่อแสดงถึงเอกลักษณ์ของเว็บไซต์</p>
+
+          <h3>Footer (ส่วนท้าย)</h3>
+          <p style="text-indent: 2em;">เป็นส่วนล่างสุดของเว็บที่มักใช้จัดแสดงข้อมูลลิขสิทธิ์ของเว็บไซต์ หรือข้อมูลอื่นที่ผู้เข้าชมอาจสนใจหรือไม่สนใจก็ได้</p>
+
+          <h3>Body (ส่วนเนื้อหา)</h3>
+          <p style="text-indent: 2em;">เป็นส่วนที่มีขนาดใหญ่ที่สุด ใช้สำหรับจัดแสดงเนื้อหา หรือบทความของเว็บไซต์</p>
+
+          <h2>วิธีกำหนดวิดเจ็ตลงในพื้นที่แสดงวิดเจ็ต</h2>
+          <p style="text-indent: 2em;">การกำหนดวิดเจ็ตลงในพื้นที่ที่จะแสดงนั้น ควรพิจารณาว่าจะนำวิดเจ็ตไปใช้ที่ใด ตัวอย่างเช่น หากต้องการนำวิดเจ็ตชื่อปฏิทิน (Calendar) ที่มีมากับ WordPress ไปแสดงในแถบด้านข้างของธีมชื่อ Twenty Seventeen สามารถดำเนินการได้ดังนี้</p>
+
+          <div class="text-center my-4">
+              <img src="../assets/img/chapter7/IMG36.jpg" alt="วิธีกำหนดวิดเจ็ตลงในพื้นที่แสดงวิดเจ็ต" class="img-fluid rounded shadow">
+          </div>
+
+          <div class="text-center my-4">
+              <img src="../assets/img/chapter7/IMG37.jpg" alt="วิธีกำหนดวิดเจ็ตลงในพื้นที่แสดงวิดเจ็ต" class="img-fluid rounded shadow">
+          </div>
+
+          <ol>
+            <li>ล็อกอินเข้าเว็บไซต์ WordPress ในฐานะผู้ดูแลระบบ</li>
+            <li>เลื่อนเมาส์ไปที่เมนู Appearance จากนั้นคลิกเมนู Widgets</li>
+            <li>พบหน้าจอแสดงวิดเจ็ตที่สามารถใช้งานได้อยู่ทางด้านซ้าย</li>
+            <li>หมายเลข 1 ส่วน Available Widgets เป็นวิดเจ็ตที่สามารถนำไปใช้งานได้</li>
+            <li>หมายเลข 2 ส่วน Blog Sidebar ก็คือพื้นที่สำหรับจัดแสดงวิดเจ็ตใน Sidebar ของธีมนี้ ซึ่งเป็นพื้นที่แนวตั้งบริเวณด้านขวาของเว็บไซต์ที่ปรากฏในทุกหน้า</li>
+            <li>หมายเลข 3 ส่วน Footer 1, Footer 2 ก็คือพื้นที่สำหรับจัดแสดงวิดเจ็ตใน Footer ของธีมนี้ ซึ่งเป็นพื้นที่ด้านล่างของเว็บไซต์ที่ปรากฏในทุกหน้า โดยแบ่งออกเป็น 2 พื้นที่จัดแสดง คือ พื้นที่ด้านซ้ายและพื้นที่ด้านขวา</li>
+            <li>คลิกที่วิดเจ็ต Calendar บริเวณหมายเลข 1 แล้วคลิกที่พื้นที่แสดง Blog Sidebar บริเวณหมายเลข 2</li>
+            <li>วิดเจ็ตปฏิทินก็จะย้ายมาอยู่ในพื้นที่แสดง Blog Sidebar</li>
+            <li>คลิกปุ่ม Save</li>
+            <li>ไปที่หน้าเว็บดู (ที่หน้าต่างอื่น หรือใช้แท็ปอื่นเพื่อเปิดเว็บไซต์ที่พัฒนาขึ้นมาดู) จะพบหน้าเว็บมีปฏิทินแล้วทางด้านบน Sidebar ซึ่งอยู่ทางด้านขวาของหน้าเว็บไซต์</li>
+          </ol>
+
+          <h2>จัดเรียงวิดเจ็ต</h2>
+          <p style="text-indent: 2em;">ในกรณีที่มีวิดเจ็ตมากกว่า 1 ตัว เช่น นอกจากปฏิทินแล้วยังมีวิดเจ็ตหมวดหมู่อีก สมมติว่าต้องการแสดงหมวดหมู่ก่อนปฏิทิน ให้คลิกและลากวิดเจ็ต Categories ไปไว้เหนือวิดเจ็ต Calendar ตามต้องการ ทั้งนี้สามารถจัดเรียงวิดเจ็ตอื่นในพื้นที่แสดง Blog Sidebar โดยการคลิกและลากได้ แต่หากต้องการลากวิดเจ็ตไปยังพื้นที่ใหม่ เช่น Blog Sidebar สามารถลากไปวางในพื้นที่ที่ต้องการได้เช่นกัน หลังจากจัดเรียงเรียบร้อยแล้ว จะได้หน้าจอแสดงผลของเว็บไซต์ที่แสดงหมวดหมู่ก่อนปฏิทิน</p>
+
+          <h2>ใส่สคริปต์ลงใน Text Widget</h2>
+          <p style="text-indent: 2em;">Text Widget เป็นวิดเจ็ตพื้นฐานที่ใช้เพื่อนำเสนอข้อความที่ต้องการ ข้อความที่ใส่สามารถเป็น HTML ได้ นอกจากนี้ยังสามารถใส่สคริปต์ลงใน Text Widget เพื่อจัดแสดงข้อมูลพิเศษ ไม่ว่าจะเป็นแผนที่ผ่าน Google Map ราคาน้ำมันประจำวัน ข้อมูลสภาพอากาศปัจจุบัน ราคาทองคำหรือราคาหุ้น ซึ่งสามารถขอสคริปต์เหล่านี้ได้จากแหล่งให้บริการต่าง เช่น</p>
+
+          <h3>Google Map</h3>
+          <p style="text-indent: 2em;">เว็บ https://www.google.co.th/maps เป็นเว็บให้บริการแผนที่ทั่วโลก สามารถฝังแผนที่ที่เลือกไปใช้ในเว็บไซต์ได้ โดยหาสถานที่บนแผนที่ที่ต้องการ จากนั้นคลิกปุ่มแชร์ (Share) หรือฝังแผนที่ (Embed a map) แล้วสามารถนำสคริปต์ที่ได้ไปใส่ใน Text Widget ได้</p>
+
+          <h3>อัตราแลกเปลี่ยนเงินตราต่างประเทศ</h3>
+          <p style="text-indent: 2em;">เว็บ https://www.thaibank.com/exchange เป็นเว็บ Thaibank ที่ให้บริการข้อมูลสำหรับสถาบันการเงิน ซึ่งมีข้อมูลอัตราแลกเปลี่ยนเงินตราต่างประเทศ รวมทั้งยังมีสคริปต์สำหรับฝังอัตราแลกเปลี่ยนเงินตราต่างประเทศบนเว็บไซต์ของเราได้ด้วย</p>
+
+          <h3>ข้อมูลสภาพอากาศ</h3>
+          <p style="text-indent: 2em;">เว็บ http://weather.tmd.go.th/forecast-widget.php เป็นเว็บกรมอุตุนิยมวิทยาที่ให้บริการข้อมูลสภาพอากาศและให้สคริปต์ที่สามารถใช้ฝังข้อมูลสภาพอากาศลงบนเว็บไซต์ของเราได้</p>
+
+          <h3>ราคาน้ำมันประจำวัน</h3>
+          <p style="text-indent: 2em;">เว็บ http://www.pttplc.com/widget.aspx เป็นเว็บของ ปตท. ที่ให้บริการข้อมูลราคาน้ำมันประจำวัน ซึ่งในหน้าเว็บยังให้สคริปต์ที่สามารถใช้ฝังข้อมูลราคาน้ำมันประจำวันลงบนเว็บไซต์ของเราได้</p>
+
+          <h3>ราคาทองคำ</h3>
+          <p style="text-indent: 2em;">เว็บ https://www.goldtraders.or.th/home มีสคริปต์ให้สำหรับฝังข้อมูลราคาทองคำในแต่ละวันลงบนเว็บไซต์ของเรา</p>
+
+          <h3>ราคาหุ้น</h3>
+          <p style="text-indent: 2em;">เว็บ https://www.settrade.com มีสคริปต์ให้สำหรับใส่ข้อมูลราคาหุ้นลงบนเว็บไซต์ของเราได้</p>
+
+          <h2>พื้นที่แสดงวิดเจ็ตในธีมที่ต่างกัน</h2>
+          <p style="text-indent: 2em;">อาจมีการเปลี่ยนธีมใหม่ จากเดิมที่ใช้ธีม Twenty Seventeen เป็นธีม Avada ซึ่งเป็นธีมที่ได้รับความนิยมมากที่สุดในเว็บไซต์ขายธีม ThemeForest ในหน้าจัดการวิดเจ็ตในธีมนี้ จะพบว่าพื้นที่แสดงวิดเจ็ตมีจำนวนมากกว่าธีม Twenty Seventeen ดังนั้นในอนาคตหากใช้ธีมอื่น จะพบว่าพื้นที่แสดงวิดเจ็ตในแต่ละธีมจะแตกต่างกันไป</p>
+
+          <h2>วิดเจ็ตที่มาพร้อมกับธีม</h2>
+          <p style="text-indent: 2em;">นอกจากวิดเจ็ตที่ WordPress จัดมาให้พร้อมกับการติดตั้ง วิดเจ็ตบางตัวจะมาพร้อมกับธีมด้วย เช่น ธีม Avada มีวิดเจ็ตของตนเองมากกว่า 10 ตัว สามารถนำมาใช้ในการตกแต่งเว็บไซต์ได้อีกด้วย</p>
+
+          <h2>วิดเจ็ตที่มาพร้อมกับปลั๊กอิน</h2>
+          <p style="text-indent: 2em;">บางครั้งวิดเจ็ตมาพร้อมกับปลั๊กอินที่ได้ติดตั้งไว้ ตัวอย่างเช่น ปลั๊กอินชื่อ Facebook Widget (ติดตั้งปลั๊กอินตามวิธีที่ได้กล่าวไว้ก่อนหน้า) ซึ่งปลั๊กอินนี้ถูกใช้เพื่อแสดงโพสต์จากเพจในเฟซบุ๊ก หลังจากติดตั้งเสร็จแล้วจะปรากฏวิดเจ็ตใหม่ที่ชื่อว่า Facebook Widget ใน Available Widgets (ส่วนวิดเจ็ตที่พร้อมใช้) ให้กำหนดหมายเลขเพจที่ต้องการแสดงโพสต์ลงไป (เช่น 193100777379837) แล้วคลิกปุ่ม Save จากนั้นไปที่หน้าเว็บดู (ที่หน้าต่างอื่น หรือใช้แท็ปอื่นเพื่อเปิดเว็บไซต์ที่พัฒนาขึ้นมาดู) จะเห็นโพสต์จากเพจเฟซบุ๊กในหน้าเว็บไซต์แล้ว</p>
+
+          <h2>วิดเจ็ตสำหรับเว็บไซต์เรียนการสอนออนไลน์</h2>
+          <p style="text-indent: 2em;">สำหรับเว็บไซต์ที่ใช้จัดการเรียนการสอนออนไลน์ การใช้วิดเจ็ตจะช่วยเพิ่มประสิทธิภาพและความสะดวกให้กับทั้งผู้สอนและผู้เรียน ต่อไปนี้เป็นวิดเจ็ตที่เป็นประโยชน์สำหรับการเรียนการสอนออนไลน์</p>
+
+          <h3>1. วิดเจ็ตแสดงคอร์สเรียนล่าสุด (Recent Courses Widget)</h3>
+          <p style="text-indent: 2em;">วิดเจ็ตนี้จะแสดงรายการคอร์สเรียนที่เพิ่มล่าสุด ช่วยให้ผู้เยี่ยมชมเห็นคอร์สใหม่ๆ ที่น่าสนใจได้ทันที วิดเจ็ตนี้มักมาพร้อมกับปลั๊กอิน LMS เช่น LearnDash, Tutor LMS หรือ LifterLMS</p>
+          <p style="text-indent: 2em;"><strong>วิธีใช้งาน:</strong></p>
+          <ol>
+            <li>ติดตั้งปลั๊กอิน LMS เช่น Tutor LMS (ฟรี)</li>
+            <li>ไปที่ <strong>รูปแบบ > วิดเจ็ต</strong></li>
+            <li>ค้นหาวิดเจ็ตชื่อ "Tutor Course" หรือ "Recent Courses"</li>
+            <li>ลากวางลงใน Sidebar หรือ Footer</li>
+            <li>ตั้งค่าจำนวนคอร์สที่จะแสดง (เช่น 5 คอร์สล่าสุด)</li>
+            <li>คลิก "บันทึก"</li>
+          </ol>
+
+          <h3>2. วิดเจ็ตความคืบหน้าการเรียน (Course Progress Widget)</h3>
+          <p style="text-indent: 2em;">วิดเจ็ตนี้แสดงความคืบหน้าของผู้เรียนในคอร์สที่กำลังเรียนอยู่ เป็นการจูงใจให้ผู้เรียนเห็นว่าเรียนไปแล้วกี่เปอร์เซ็นต์ และเหลืออีกเท่าไรจึงจะจบคอร์ส</p>
+          <p style="text-indent: 2em;"><strong>คุณสมบัติ:</strong></p>
+          <ul>
+            <li>แสดงแถบ Progress Bar แบบเปอร์เซ็นต์</li>
+            <li>แสดงจำนวนบทเรียนที่เรียนแล้ว/ทั้งหมด</li>
+            <li>แสดงเวลาโดยประมาณที่ต้องใช้เรียนจนจบ</li>
+            <li>ปุ่ม "เรียนต่อ" เพื่อกลับไปยังบทเรียนล่าสุด</li>
+          </ul>
+
+          <h3>3. วิดเจ็ตประกาศสำคัญ (Announcement Widget)</h3>
+          <p style="text-indent: 2em;">วิดเจ็ตสำหรับแสดงประกาศสำคัญจากอาจารย์ผู้สอน เช่น การเลื่อนเวลาสอบ การเพิ่มเนื้อหาใหม่ หรือกิจกรรมพิเศษ</p>
+          <p style="text-indent: 2em;"><strong>วิธีสร้าง:</strong></p>
+          <ol>
+            <li>ใช้วิดเจ็ต "ข้อความ" (Text Widget) ที่มีใน WordPress</li>
+            <li>เขียนประกาศด้วย HTML เช่น:
+              <pre><code>&lt;div class="announcement-box"&gt;
+  &lt;h4&gt;📢 ประกาศสำคัญ&lt;/h4&gt;
+  &lt;p&gt;การสอบกลางภาคจะจัดในวันที่ 15 มีนาคม 2025&lt;/p&gt;
+  &lt;p&gt;กรุณาเตรียมตัวให้พร้อม&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+            </li>
+            <li>ปรับแต่ง CSS เพื่อให้ดูเด่นชัดและน่าสนใจ</li>
+          </ol>
+
+          <h3>4. วิดเจ็ตปฏิทินการเรียน (Class Schedule Widget)</h3>
+          <p style="text-indent: 2em;">แสดงตารางเรียนหรือกำหนดการสอนสดแบบ Live Class สำหรับระบบเรียนแบบ Hybrid (ผสมผสานระหว่าง Online และ Offline)</p>
+          <p style="text-indent: 2em;"><strong>วิธีติดตั้ง:</strong></p>
+          <ol>
+            <li>ติดตั้งปลั๊กอิน "The Events Calendar" (ฟรี)</li>
+            <li>สร้างกิจกรรมการเรียนผ่าน <strong>Events > Add New</strong></li>
+            <li>ไปที่ <strong>รูปแบบ > วิดเจ็ต</strong></li>
+            <li>ลากวิดเจ็ต "Upcoming Events" มาใส่ใน Sidebar</li>
+            <li>ตั้งค่าจำนวนกิจกรรมที่จะแสดง</li>
+          </ol>
+
+          <h3>5. วิดเจ็ตผู้สอน/อาจารย์ (Instructor Widget)</h3>
+          <p style="text-indent: 2em;">แสดงข้อมูลของอาจารย์ผู้สอน รูปภาพ ประวัติย่อ และช่องทางติดต่อ ช่วยให้ผู้เรียนรู้จักผู้สอนมากขึ้น</p>
+          <p style="text-indent: 2em;"><strong>วิธีสร้างด้วย Text Widget:</strong></p>
+          <ol>
+            <li>ไปที่ <strong>รูปแบบ > วิดเจ็ต</strong></li>
+            <li>ลากวิดเจ็ต "ข้อความ" มาวาง</li>
+            <li>ใส่ HTML:
+              <pre><code>&lt;div class="instructor-card"&gt;
+  &lt;img src="path/to/photo.jpg" width="100%" /&gt;
+  &lt;h4&gt;ดร.สมชาย ใจดี&lt;/h4&gt;
+  &lt;p&gt;อาจารย์ประจำสาขาคอมพิวเตอร์&lt;/p&gt;
+  &lt;p&gt;📧 somchai@example.com&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+            </li>
+          </ol>
+
+          <h3>6. วิดเจ็ตสถิติการเรียน (Learning Statistics Widget)</h3>
+          <p style="text-indent: 2em;">แสดงสถิติต่างๆ ที่เกี่ยวข้องกับการเรียน เช่น จำนวนผู้เรียนทั้งหมด จำนวนคอร์สที่มี จำนวนบทเรียนที่ผ่าน</p>
+          <p style="text-indent: 2em;"><strong>ตัวอย่างข้อมูลที่แสดง:</strong></p>
+          <ul>
+            <li>👨‍🎓 นักเรียนทั้งหมด: 1,250 คน</li>
+            <li>📚 คอร์สเรียน: 35 คอร์ส</li>
+            <li>🎓 ผู้จบหลักสูตร: 850 คน</li>
+            <li>⭐ คะแนนความพึงพอใจ: 4.8/5.0</li>
+          </ul>
+
+          <h3>7. วิดเจ็ตลิงก์ด่วน (Quick Links Widget)</h3>
+          <p style="text-indent: 2em;">รวมลิงก์สำคัญที่ผู้เรียนใช้บ่อยๆ ไว้ในที่เดียว ช่วยให้เข้าถึงฟีเจอร์ต่างๆ ได้รวดเร็ว</p>
+          <p style="text-indent: 2em;"><strong>ตัวอย่างลิงก์:</strong></p>
+          <ul>
+            <li>📖 คอร์สของฉัน</li>
+            <li>📝 แบบทดสอบ</li>
+            <li>📊 ผลการเรียน</li>
+            <li>💬 กระดานสนทนา</li>
+            <li>📧 ติดต่ออาจารย์</li>
+            <li>❓ คำถามที่พบบ่อย (FAQ)</li>
+          </ul>
+          <p style="text-indent: 2em;"><strong>วิธีสร้าง:</strong> ใช้วิดเจ็ต "Custom Menu" หรือ "Navigation Menu" แล้วเลือกเมนูที่สร้างไว้แล้ว</p>
+
+          <h3>8. วิดเจ็ตแจ้งเตือน (Notification Widget)</h3>
+          <p style="text-indent: 2em;">แสดงการแจ้งเตือนสำคัญ เช่น มีการบ้านใหม่ มีความคิดเห็นในโพสต์ มีข้อความใหม่จากอาจารย์</p>
+          <p style="text-indent: 2em;"><strong>วิธีติดตั้ง:</strong></p>
+          <ol>
+            <li>ติดตั้งปลั๊กอิน "BuddyPress" หรือ "LearnDash Notifications"</li>
+            <li>เปิดใช้งานระบบการแจ้งเตือน</li>
+            <li>เพิ่มวิดเจ็ต "Notifications" ลงใน Sidebar</li>
+            <li>ผู้เรียนจะเห็นการแจ้งเตือนแบบ Real-time</li>
+          </ol>
+
+          <h3>9. วิดเจ็ตค้นหาคอร์ส (Course Search Widget)</h3>
+          <p style="text-indent: 2em;">ช่วยให้ผู้เรียนค้นหาคอร์สที่สนใจได้อย่างรวดเร็ว โดยสามารถค้นหาจากชื่อคอร์ส หมวดหมู่ หรือคำสำคัญ</p>
+          <p style="text-indent: 2em;"><strong>วิธีติดตั้ง:</strong></p>
+          <ol>
+            <li>ปลั๊กอิน LMS ส่วนใหญ่จะมีวิดเจ็ตค้นหามาให้</li>
+            <li>หากไม่มี ให้ใช้วิดเจ็ต "ค้นหา" (Search) ที่มีใน WordPress</li>
+            <li>ลากมาวางใน Sidebar</li>
+            <li>ผู้เรียนสามารถพิมพ์คำค้นหาเพื่อหาคอร์สที่ต้องการ</li>
+          </ol>
+
+          <h3>10. วิดเจ็ตแสดงใบประกาศนียบัตร (Certificates Widget)</h3>
+          <p style="text-indent: 2em;">แสดงใบประกาศนียบัตรที่ผู้เรียนได้รับจากคอร์สที่ผ่านมา เป็นแรงจูงใจให้เรียนต่อไป</p>
+          <p style="text-indent: 2em;"><strong>คุณสมบัติ:</strong></p>
+          <ul>
+            <li>แสดงรายการใบประกาศนียบัตรทั้งหมด</li>
+            <li>คลิกเพื่อดูใบประกาศนียบัตรแบบเต็ม</li>
+            <li>ดาวน์โหลดใบประกาศนียบัตรเป็น PDF</li>
+            <li>แชร์ใบประกาศนียบัตรไปยัง Social Media</li>
+          </ul>
+
+          <h3>11. วิดเจ็ตแสดงอันดับ (Leaderboard Widget)</h3>
+          <p style="text-indent: 2em;">แสดงอันดับผู้เรียนที่มีคะแนนสูงสุด ส่งเสริมการแข่งขันและกระตุ้นให้ผู้เรียนพยายามมากขึ้น</p>
+          <p style="text-indent: 2em;"><strong>วิธีติดตั้ง:</strong></p>
+          <ol>
+            <li>ติดตั้งปลั๊กอิน "GamiPress" พร้อม Add-on "GamiPress - Leaderboards"</li>
+            <li>ตั้งค่าระบบคะแนนและอันดับ</li>
+            <li>เพิ่มวิดเจ็ต "GamiPress Leaderboard" ลงใน Sidebar</li>
+            <li>เลือกประเภทอันดับที่ต้องการแสดง (รายสัปดาห์, รายเดือน, ตลอดกาล)</li>
+          </ol>
+
+          <h3>12. วิดเจ็ตเวลาเรียนสด (Live Class Timer Widget)</h3>
+          <p style="text-indent: 2em;">แสดงนับถอยหลังเวลาก่อนเริ่มคลาสเรียนสด เหมาะสำหรับระบบที่มีการสอนแบบ Live Streaming</p>
+          <p style="text-indent: 2em;"><strong>วิธีสร้างด้วย Text Widget:</strong></p>
+          <ol>
+            <li>ใช้วิดเจ็ต "ข้อความ" (Text Widget)</li>
+            <li>เพิ่ม JavaScript สำหรับนับถอยหลัง หรือใช้ปลั๊กอิน "Countdown Timer"</li>
+            <li>ตั้งค่าวันเวลาที่จะเริ่มสอน</li>
+            <li>วิดเจ็ตจะแสดงเวลาที่เหลือก่อนเริ่มคลาส เช่น "เหลืออีก 2 ชั่วโมง 30 นาที"</li>
+          </ol>
+
+          <h2>สรุปการใช้วิดเจ็ตสำหรับ E-Learning</h2>
+          <p style="text-indent: 2em;">การเลือกใช้วิดเจ็ตที่เหมาะสมจะช่วยเพิ่มประสบการณ์การเรียนรู้ให้ดีขึ้น วิดเจ็ตที่แนะนำให้มีในทุกเว็บไซต์เรียนการสอน ได้แก่ <strong>วิดเจ็ตความคืบหน้าการเรียน</strong>, <strong>วิดเจ็ตลิงก์ด่วน</strong>, <strong>วิดเจ็ตค้นหาคอร์ส</strong> และ <strong>วิดเจ็ตปฏิทินการเรียน</strong> ส่วนวิดเจ็ตอื่นๆ สามารถเพิ่มตามความเหมาะสมกับรูปแบบการสอนของแต่ละสถาบัน</p>
+          <p style="text-indent: 2em;">ข้อควรระวัง: ไม่ควรใส่วิดเจ็ตมากเกินไป เพราะจะทำให้หน้าเว็บโหลดช้าและดูรก ควรเลือกเฉพาะวิดเจ็ตที่จำเป็นและมีประโยชน์ต่อผู้เรียนจริงๆ และจัดวางให้เหมาะสมกับพื้นที่ที่มี</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <a href="chapter7.html" class="btn btn-outline-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            บทก่อนหน้า
+        </a>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter9.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 8 > 1) {
+                window.location.href = 'chapter' + (8 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 8 < 10) {
+                window.location.href = 'chapter' + (8 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

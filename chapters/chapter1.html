@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บทที่ 1: Chapter 1 </title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="../assets/css/style.css" rel="stylesheet">
+
+    <!-- Thai Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-book me-2" viewBox="0 0 16 16">
+                    <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811V2.828zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492V2.687zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783z"/>
+                </svg>
+                สร้างเว็บไซต์ได้เร็วและสวยด้วย
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list me-1" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                            </svg>
+                            สารบัญ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.php">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-house me-1" viewBox="0 0 16 16">
+                                <path d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.707 1.5ZM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5 5 5Z"/>
+                            </svg>
+                            กลับหน้าแรก
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <!-- Chapter Header -->
+                <div class="lesson-header mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h1 class="badge bg-primary fs-3">บทที่ 1</h1>
+                        <span class="text-muted small">บทเรียนที่ 1 จากทั้งหมด 10 บท</span>
+                    </div>
+                    <h2 class="fs-4 fw-bold mb-4">แนะนำและการติดตั้ง WordPress</h2>
+                </div>
+
+                <!-- Chapter Content -->
+                <div class="lesson-content card shadow-sm mb-4">
+                    <div class="card-body p-4 p-md-5">
+                        <p>ในปัจจุบันไม่ว่าจะเป็นกิจการเล็กของที่บ้าน องค์กรของรัฐ ธุรกิจขนาดย่อม ขนาดกลาง จนถึงขนาดใหญ่ ต่างต้องการมีเว็บไซต์เป็นของตัวเองทั้งสิ้น ซึ่งส่วนใหญ่เลือกที่จะจ้างโปรแกรมเมอร์มาช่วยสร้างเว็บไซต์ให้ แต่ก็มีบางส่วนที่ต้องการสร้างเว็บไซต์ด้วยตนเองด้วยการศึกษาวิธีเขียนเว็บเพจอย่างจริงจัง เช่น HTML, PHP, JavaScript, jQuery, CSS, JSON, AJAX แน่นอนว่ามีผู้ที่จะประสบความสำเร็จ แต่อีกหลายคนก็อาจต้องล้มเลิกกลางคัน</p>
+
+                        <p>หากไม่มีเวลาหรือไม่ถนัดเขียนโปรแกรม ทางหนึ่งที่ช่วยให้สามารถสร้างเว็บไซต์ได้อย่างรวดเร็วโดยไม่ต้องพึ่งผู้อื่น คือการใช้โปรแกรมช่วยสร้างเว็บไซต์แบบสำเร็จรูป ที่เรียกว่าระบบ CMS (Content Management System) ซึ่งในปัจจุบันมีให้เลือกมากมาย เช่น Joomla, Drupal และ WordPress ในบทเรียนนี้จะกล่าวถึงหนึ่งในระบบช่วยสร้างเว็บไซต์ที่ดีที่สุดของโลกอย่าง WordPress</p>
+
+                        <h2>รู้เขารู้เราก่อนลงมือสร้างเว็บไซต์</h2>
+
+                        <p>ก่อนลงมือสร้างเว็บไซต์จะต้องทราบก่อนว่า เว็บไซต์มีขนาดเป็นอย่างไร ซึ่งสามารถแบ่งเป็น 3 ขนาด คือ เล็ก กลาง และใหญ่ โดยเว็บไซต์ขนาดเล็กจะเป็นเว็บไซต์ง่ายที่มีข้อมูลไม่มาก หรือหากมีการขายสินค้าจะมีสินค้าไม่มากนัก ส่วนเว็บไซต์ขนาดกลางจะมีข้อมูลเพิ่มมากขึ้น มีสินค้าในระดับร้อยสองร้อยชิ้น มีการเก็บข้อมูลสมาชิก มีการติดตามการขาย ส่วนเว็บไซต์ขนาดใหญ่มักเป็นเว็บไซต์ขององค์กร หรือเป็นร้านค้าที่มีสินค้าในระดับพันชิ้นขึ้นไป</p>
+
+                        <p>แต่ไม่ว่าเว็บไซต์จะมีขนาดเท่าใด หลักการของการออกแบบเว็บไซต์จะคล้ายกันคือ ควรออกแบบให้ใช้งานง่าย เช่น หากผู้ใช้ต้องการซื้อสินค้า จะต้องสามารถซื้อสินค้าได้อย่างรวดเร็ว มีขั้นตอนที่ไม่ซับซ้อน เข้าใจง่าย หมายความว่าเมื่อต้องการสินค้า สามารถชำระเงินได้ทันที</p>
+
+                        <p>สิ่งสำคัญคือ ต้องให้เวลากับการออกแบบ โดยควรออกแบบเผื่ออนาคต เช่น หากคิดว่าเว็บไซต์จะมีการขยายภายในหนึ่งปี ควรออกแบบรองรับไว้ล่วงหน้า ซึ่งการออกแบบที่ดีอาจใช้เวลาเพิ่มขึ้น แต่ช่วยให้ผู้เยี่ยมชมเว็บไซต์ได้ประสบการณ์ที่ดี และประทับใจในตัวเว็บไซต์ และกลับเข้ามาเยี่ยมชมซ้ำอีก</p>
+
+                        <p>นอกจากข้างต้นแล้ว การออกแบบเว็บไซต์ ควรพิจารณาสิ่งเหล่านี้ประกอบด้วย</p>
+
+                        <ul>
+                            <li>ต้องรู้จักลูกค้า หรือผู้เยี่ยมชมเว็บไซต์เป็นใคร เป็นคนกลุ่มไหน</li>
+                            <li>ต้องทราบว่ามีเว็บไซต์ใดบ้างที่เป็นคู่แข่ง ให้ศึกษาเว็บไซต์เหล่านั้น วิเคราะห์ข้อดีและข้อเสียของเว็บไซต์ แล้วนำข้อมูลดังกล่าวมาปรับปรุงเว็บไซต์ต่อไป</li>
+                            <li>การออกแบบเว็บไซต์จะต้องมีเอกลักษณ์เฉพาะตัว มีคาแรกเตอร์ คือควรออกแบบให้ลูกค้าจำได้ว่า สีสันและรูปแบบแบบนี้คือเว็บไซต์ของตน โดยควรเน้นให้เรียบง่าย แต่สามารถจดจำได้ทันที</li>
+                            <li>ทำให้เว็บไซต์เร็วและเข้าใช้งานง่าย หลายเว็บอาจนำภาพเคลื่อนไหวมาใช้เพื่อให้เว็บไซต์ดูน่าตื่นตาตื่นใจ แต่หากมากเกินไป การโหลดหน้าเว็บเพจจะช้า โดยเฉพาะเมื่อมีผู้คนเข้ามาเยี่ยมชมเว็บไซต์พร้อมกัน จะทำให้ลูกค้ารู้สึกเบื่อและไม่อยากเข้ามาชมเว็บไซต์อีก</li>
+                            <li>มีระบบค้นหาที่ดี ซึ่งเป็นส่วนสำคัญที่ช่วยให้ผู้เยี่ยมชมเว็บไซต์สามารถค้นหาสิ่งที่ต้องการได้อย่างง่ายดาย และที่สำคัญควรออกแบบให้มี Search Engine Index เพื่อให้ Google หรือเว็บอื่น ๆ ที่เป็น Search Engine สามารถนำเว็บไปติดอันดับของการค้นหาได้ด้วย</li>
+                            <li>เว็บไซต์ควรมีโครงสร้างที่ชัดเจนและมีลำดับที่เข้าใจง่าย คือมีการแบ่งหมวดหมู่และแบ่งระดับที่เหมาะสม ซึ่งเป็นผลดีหากมีการปรับปรุงเว็บไซต์ในอนาคต และการจัดหมวดหมู่ที่ดีจะทำให้ผู้เยี่ยมชมเว็บไซต์สามารถเข้าถึงข้อมูลที่ต้องการได้สะดวกรวดเร็ว แม้ว่าในตอนแรกอาจใช้เวลาในการออกแบบเพิ่มขึ้น แต่ในภายหลัง โครงสร้างเหล่านี้จะช่วยให้สามารถจัดการแก้ไขหรือปรับปรุงเว็บไซต์ได้ง่าย</li>
+                        </ul>
+
+                        <p><strong>สรุป</strong> หลักสำคัญของการออกแบบเว็บไซต์ คือ ลูกค้า หรือผู้มาเยี่ยมชมเว็บไซต์ ต้องสามารถใช้งานสะดวกที่สุด และควรประทับใจในการเข้าชมเว็บไซต์ ไม่ว่าจะเป็นสีสันที่สวยงาน เรียบง่าย ทำงานเร็ว และที่สำคัญ หากเป็นเว็บไซต์ค้าขาย จะต้องสามารถหาสินค้าและสั่งซื้อด้วยขั้นตอนที่ง่าย และต้องเป็นรูปแบบที่เป็นมาตรฐานไม่ทำให้ลูกค้าสับสน</p>
+
+                        <h2>แนวทางการใช้งานเว็บไซต์บทเรียนออนไลน์ (E-learning)</h2>
+
+                        <p>เว็บไซต์บทเรียนออนไลน์ (E-learning) มีจุดประสงค์เพื่อการเผยแพร่ความรู้และการเรียนการสอนผ่านระบบออนไลน์ ซึ่งช่วยให้ผู้เรียนสามารถเข้าถึงเนื้อหาได้ทุกที่ทุกเวลา เว็บไซต์บทเรียนออนไลน์อาจมีหลายรูปแบบ เช่น การนำเสนอเนื้อหาบทเรียนแบบ HTML, วิดีโอสอน, แบบทดสอบออนไลน์, ระบบติดตามผลการเรียน หรือห้องเรียนแบบ Interactive เป็นต้น</p>
+
+                        <p>การสร้างเว็บไซต์บทเรียนออนไลน์ แบ่งออกได้เป็น 3 แนวทาง ดังนี้</p>
+
+                        <ol>
+                            <li><strong>ใช้ระบบสำเร็จรูป</strong> เช่น Google Classroom, Moodle (ระบบจัดการเรียนรู้ (Learning Management System - LMS), หรือ Teachable เป็นต้น วิธีนี้เหมาะสำหรับผู้ที่ต้องการสร้างเว็บไซต์อย่างรวดเร็ว ซึ่งข้อดีคือ จะได้เว็บไซต์ที่มีเสถียรภาพและมีฟีเจอร์สำหรับการจัดการบทเรียนครบถ้วนอยู่แล้ว ส่วนข้อเสียคือ หากต้องการปรับแต่งหรือเพิ่มฟีเจอร์พิเศษเฉพาะ ก็จะทำได้จำกัด เนื่องจากต้องทำงานภายในกรอบที่ระบบกำหนดไว้</li>
+                            <li><strong>สร้างแบบง่ายด้วย HTML และ CSS</strong> โดยสร้างหน้าเว็บแบบคงที่ (Static Website) ที่นำเสนอเนื้อหาบทเรียนในรูปแบบของหน้าเว็บธรรมดา วิธีนี้เหมาะสำหรับบทเรียนที่มีเนื้อหาไม่ซับซ้อน ไม่ต้องการระบบจัดการผู้ใช้หรือการติดตามผลการเรียน แต่ต้องการความเรียบง่ายและโหลดเร็ว</li>
+                            <li><strong>สร้างเว็บไซต์ด้วย CMS (Content Management System)</strong> วิธีนี้จะไม่เน้นผูกติดกับระบบสำเร็จรูป โดยอาจเขียนโค้ดทั้งหมดด้วยตนเอง หรือใช้ระบบช่วยสร้างเนื้อหาเว็บอย่าง WordPress, Joomla หรือ Drupal มาใช้ การสร้างเว็บไซต์ในแบบนี้เหมาะกับเว็บไซต์ตั้งแต่ขนาดเล็กที่มีโครงสร้างง่ายจนถึงเว็บไซต์ขนาดใหญ่ที่มีจำนวนผู้เข้าชมพร้อมกันเป็นจำนวนมาก และสามารถปรับแต่งให้เหมาะกับความต้องการเฉพาะได้อย่างยืดหยุ่น</li>
+                        </ol>
+
+                        <h2>WordPress กับการสร้างเว็บไซต์บทเรียนออนไลน์</h2>
+
+                        <p>WordPress คือ เว็บแอปพลิเคชันที่ช่วยให้สามารถสร้างเว็บไซต์ได้อย่างง่ายดาย โดยไม่จำเป็นต้องมีความรู้เกี่ยวกับการเขียนเว็บไซต์ ก็สามารถสร้างเว็บไซต์ที่มีคุณภาพได้ตามต้องการ อาจมีผู้สงสัยว่าจริงหรือที่ไม่ต้องมีความรู้ด้านนี้เลย คำตอบคือ ไม่จำเป็นต้องมีพื้นฐานใด ก็สามารถสร้างเว็บไซต์ด้วย WordPress ได้</p>
+
+                        <p>อย่างไรก็ตาม การมีพื้นฐานเกี่ยวกับการสร้างเว็บไซต์ย่อมเป็นประโยชน์ เช่น หากมีความรู้เกี่ยวกับ HTML, CSS หรือ JavaScript จะทำให้การใช้ WordPress มีความยืดหยุ่นมากยิ่งขึ้น เช่น หากต้องการปรับขนาดหรือตำแหน่งของรูปภาพโลโก้บนหน้าเว็บไซต์ การมีความรู้พื้นฐาน HTML และ CSS จะช่วยให้สามารถปรับแต่งได้อย่างไม่จำกัด</p>
+
+                        <p>WordPress เป็นแอปพลิเคชันประเภท CMS (Content Management System) เช่นเดียวกับ Joomla และ Drupal ซึ่งเป็นระบบที่ช่วยให้สามารถจัดการเนื้อหาบนเว็บไซต์ได้อย่างสะดวก เพียงนำเนื้อหาต่าง ๆ ไม่ว่าจะเป็นข้อความ รูปภาพ วิดีโอ สไลด์ หรือสื่ออื่น ๆ มาใส่ใน WordPress จะได้หน้าเว็บที่มีคุณภาพตามที่ต้องการ</p>
+
+                        <p>ด้วยความยืดหยุ่นของ WordPress จึงสามารถนำมาสร้างเว็บไซต์ได้หลากหลายรูปแบบ ตั้งแต่เว็บบล็อกส่วนตัวขนาดเล็ก ไปจนถึงเว็บไซต์ที่ซับซ้อน เช่น เว็บไซต์ที่มีกระดานสนทนาสำหรับสมาชิก เว็บแกลเลอรีสำหรับแสดงผลงาน เว็บหนังสือพิมพ์ออนไลน์ เว็บสำหรับดาวน์โหลดสื่อ เว็บแสดงผลงานขององค์กร รวมถึงเว็บไซต์อีคอมเมิร์ซสำหรับการค้าขายออนไลน์</p>
+
+                        <p>มีเว็บไซต์และบล็อกชั้นนำของโลกจำนวนมากที่ใช้ WordPress เช่น https://kku.ac.th/, https://www.chula.ac.th/, https://www.nasa.gov/, https://www.whitehouse.gov/ เป็นต้น ซึ่งแสดงให้เห็นถึงคุณภาพและความน่าเชื่อถือของ WordPress</p>
+
+                        <h2>การดาวน์โหลด WordPress</h2>
+
+                        <p>สามารถดาวน์โหลด WordPress มาใช้งานได้ฟรี โดยเข้าไปที่เว็บไซต์ http://wordpress.org และทำตามขั้นตอนที่ปรากฏบนหน้าจอ ดังตัวอย่างต่อไปนี้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img1.jpg" alt="ดาวน์โหลด WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p>หากผู้อ่านต้องการใช้เวอร์ชันภาษาไทย สามารถดาวน์โหลดได้ที่เว็บไซต์ http://th.wordpress.org/ โดยขั้นตอนการติดตั้งจะเหมือนกันทุกประการ แต่เมนูและคำสั่งต่างๆ จะแสดงเป็นภาษาไทย</p>
+
+                        <h2>ขั้นตอนการติดตั้ง WordPress</h2>
+
+                        <p>การติดตั้ง WordPress ลงในเครื่องคอมพิวเตอร์ เพื่อทดสอบและใช้งานนั้น ประกอบด้วย 4 ขั้นตอนหลัก คือ</p>
+
+                        <ul>
+                            <li><strong>ขั้นตอนที่ 1</strong> ติดตั้งเว็บเซิร์ฟเวอร์</li>
+                            <li><strong>ขั้นตอนที่ 2</strong> เตรียมฐานข้อมูล</li>
+                            <li><strong>ขั้นตอนที่ 3</strong> กำหนดยูสเซอร์สำหรับจัดการฐานข้อมูล</li>
+                            <li><strong>ขั้นตอนที่ 4</strong> ติดตั้ง WordPress ลงในเว็บเซิร์ฟเวอร์</li>
+                        </ul>
+
+                        <h3>ขั้นตอนที่ 1 ติดตั้งเว็บเซิร์ฟเวอร์</h3>
+
+                        <p>ในการทดสอบและใช้งาน WordPress จะต้องทำบนเว็บเซิร์ฟเวอร์ หากได้เช่าเว็บโฮสติง (Web Hosting) อยู่แล้ว สามารถใช้งานเว็บเซิร์ฟเวอร์ (Web Server) จากผู้ให้บริการดังกล่าวได้ แต่หากไม่มี สามารถจำลองเว็บเซิร์ฟเวอร์ในเครื่องคอมพิวเตอร์ของตนเองได้</p>
+
+                        <p>ปัจจุบันมีซอฟต์แวร์หลายตัวที่สามารถจำลองเครื่องคอมพิวเตอร์ให้กลายเป็นเว็บเซิร์ฟเวอร์ส่วนตัว เช่น XAMPP, AppServ และ WAMP ในบทเรียนนี้จะใช้ XAMPP เนื่องจากมีความเร็วและใช้งานง่าย</p>
+
+                        <p>เข้าไปที่เว็บไซต์ www.apachefriends.org จากนั้นคลิกเพื่อดาวน์โหลด XAMPP มาใช้งาน โดยมีให้เลือกทั้งเวอร์ชันบน Windows, Linux และ macOS ให้เลือกดาวน์โหลดตามระบบปฏิบัติการที่ใช้งาน</p>
+
+                        <p>การจำลองเครื่องคอมพิวเตอร์เป็นเว็บเซิร์ฟเวอร์ด้วย XAMPP จะต้องเปิดใช้งาน Apache และ MySQL โดยคลิก Start > All Programs > XAMPP > XAMPP Control Panel เพื่อเปิดหน้าต่าง XAMPP Control Panel จากนั้นสังเกตว่า Apache และ MySQL ถูกเปิดแล้วหรือไม่ หากมีแถบสีเขียวปรากฏแสดงว่าพร้อมใช้งาน แต่หากไม่มีให้คลิกปุ่ม Start เพื่อเปิดใช้งาน</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img2.jpg" alt="XAMPP Control Panel" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p>XAMPP เป็นโปรแกรมฟรีแบบ open-source ที่ได้รวมสิ่งที่ทำให้คอมพิวเตอร์ของเราเป็น web server พัฒนาโดย Apache Friends โดยได้รวมโปรแกรมต่าง ๆ คือ Apache (เว็บเซิร์ฟเวอร์) + MariaDB (ฐานข้อมูล) + PHP + Perl ซึ่งสามารถโหลดได้จาก www.apachefriends.org</p>
+
+                        <h3>ขั้นตอนที่ 2 เตรียมฐานข้อมูล</h3>
+
+                        <p>เว็บไซต์ส่วนใหญ่จะถูกออกแบบให้เก็บข้อมูลต่าง ๆ ลงในฐานข้อมูล เนื่องจากสะดวกในการจัดเก็บ แก้ไข และค้นหาข้อมูล โดยเฉพาะหากเว็บไซต์มีข้อมูลจำนวนมาก WordPress เป็นระบบที่จำเป็นต้องใช้ฐานข้อมูลเช่นกัน ดังนั้นจึงต้องสร้างฐานข้อมูลไว้สำหรับใช้งานกับ WordPress</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img3.jpg" alt="เตรียมฐานข้อมูล" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>ขั้นตอนที่ 3 กำหนดยูสเซอร์สำหรับจัดการฐานข้อมูล</h3>
+
+                        <p>เมื่อสร้างฐานข้อมูลเรียบร้อยแล้ว ขั้นตอนต่อไปคือการสร้างบัญชีผู้ใช้ (User) ที่มีสิทธิ์ในการจัดการฐานข้อมูล การกำหนดสิทธิ์เป็นมาตรการรักษาความปลอดภัยเพื่อป้องกันไม่ให้บุคคลที่ไม่มีสิทธิ์เข้าถึงหรือแก้ไขข้อมูลภายในเว็บไซต์</p>
+
+                        <h3>ขั้นตอนที่ 4 ติดตั้ง WordPress</h3>
+
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img4.jpg" alt="ติดตั้ง WordPress - ขั้นตอนที่ 1" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img5.jpg" alt="ติดตั้ง WordPress - ขั้นตอนที่ 2" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <p>คัดลอกไฟล์ทั้งหมดของ WordPress ไปยัง Public Root Folder ของเว็บเซิร์ฟเวอร์ สำหรับกรณีของ XAMPP ให้คัดลอกไฟล์ WordPress ไปไว้ที่โฟลเดอร์ c:/xampp/htdocs</p>
+
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img6.jpg" alt="ติดตั้ง WordPress - ขั้นตอนที่ 3" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img7.jpg" alt="ติดตั้ง WordPress - ขั้นตอนที่ 4" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <p>เมื่อคัดลอกไฟล์ไปยังโฟลเดอร์ htdocs เรียบร้อยแล้ว ขั้นตอนต่อไปคือการติดตั้ง WordPress ลงในเว็บเซิร์ฟเวอร์ โดยต้องระบุชื่อฐานข้อมูลที่ใช้ใน WordPress และบัญชีผู้ใช้ที่มีสิทธิ์ในการจัดการฐานข้อมูลนี้</p>
+
+                        <p>หลังจากติดตั้ง WordPress เรียบร้อยแล้ว การใช้งานครั้งแรกจะปรากฏหน้าต่างให้ล็อกอินเข้าสู่ระบบ โดยใช้ชื่อผู้ใช้และรหัสผ่านตามที่ได้กำหนดไว้ในขั้นตอนการติดตั้ง</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img8.jpg" alt="หน้าล็อกอิน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img9.jpg" alt="Dashboard WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p>ข้อมูลการตั้งค่าพื้นฐานของ WordPress จะอยู่ในไฟล์ wp-config.php ซึ่งเมื่อเปิดดูรายละเอียดในไฟล์นี้ จะพบชื่อฐานข้อมูล ชื่อผู้ใช้ และรหัสผ่านที่ใช้เชื่อมต่อไปยังฐานข้อมูล นอกจากนั้นภายในไฟล์ wp-config.php ยังใช้ควบคุมการทำงานอื่น ๆ ของ WordPress เช่น กำหนดขนาดไฟล์สูงสุดที่สามารถอัปโหลดไปยัง WordPress</p>
+
+                        <div class="alert alert-warning my-4" role="alert">
+                            <h4 class="alert-heading">หมายเหตุ: กรณีไม่สามารถเขียนไฟล์ wp-config.php ได้</h4>
+                            <p>ในบางกรณีอาจพบข้อความแจ้งเตือน "Unable to write to wp-config.php file" ซึ่งหมายความว่าระบบไม่สามารถสร้างไฟล์ wp-config.php ได้โดยอัตโนมัติ ซึ่งอาจเกิดจากปัญหาสิทธิ์ในการเขียนไฟล์</p>
+                            <p>หากเกิดกรณีดังกล่าว สามารถแก้ไขได้โดยการสร้างไฟล์ wp-config.php ด้วยตนเอง ดังนี้:</p>
+                            <ol>
+                                <li>สร้างไฟล์ใหม่ในโฟลเดอร์รากของ WordPress และตั้งชื่อว่า <code>wp-config.php</code></li>
+                                <li>คัดลอกโค้ดการกำหนดค่าที่ระบบแสดงให้ (Configuration rules) มาวางในไฟล์ wp-config.php</li>
+                                <li>บันทึกไฟล์และรีเฟรชหน้าเว็บเพื่อดำเนินการติดตั้งต่อ</li>
+                            </ol>
+                            <p class="mb-0"><strong>ตัวอย่างไฟล์ wp-config.php พื้นฐาน:</strong></p>
+                        </div>
+
+                        <pre class="bg-light p-3 rounded"><code>&lt;?php
+/**
+ * The base configuration for WordPress
+ *
+ * The wp-config.php creation script uses this file during the installation.
+ * You don't have to use the website, you can copy this file to "wp-config.php"
+ * and fill in the values.
+ *
+ * This file contains the following configurations:
+ *
+ * * Database settings
+ * * Secret keys
+ * * Database table prefix
+ * * ABSPATH
+ *
+ * @link https://developer.wordpress.org/advanced-administration/wordpress/wp-config/
+ *
+ * @package WordPress
+ */
+
+// ** Database settings - You can get this info from your web host ** //
+/** The name of the database for WordPress */
+define( 'DB_NAME', 'DB_Wordpress' );
+
+/** Database username */
+define( 'DB_USER', 'root' );
+
+/** Database password */
+define( 'DB_PASSWORD', '' );
+
+/** Database hostname */
+define( 'DB_HOST', 'localhost' );
+
+/** Database charset to use in creating database tables. */
+define( 'DB_CHARSET', 'utf8mb4' );
+
+/** The database collate type. Don't change this if in doubt. */
+define( 'DB_COLLATE', '' );
+
+/**#@+
+ * Authentication unique keys and salts.
+ *
+ * Change these to different unique phrases! You can generate these using
+ * the {@link https://api.wordpress.org/secret-key/1.1/salt/ WordPress.org secret-key service}.
+ *
+ * You can change these at any point in time to invalidate all existing cookies.
+ * This will force all users to have to log in again.
+ *
+ * @since 2.6.0
+ */
+define( 'AUTH_KEY',         '+)0Yg|j{jZn*~_d((;a:} t8.i8.FpYr~(wjn6jiQ:8WA)m0H8tdeZz,O1U~fo{J' );
+define( 'SECURE_AUTH_KEY',  'i.,]~$z) sl%o;G`t~^bKMefgn+(27+*d&lt;PO6yS&lt;A-DhbNM>*K~g]I`),cW)Roc~' );
+define( 'LOGGED_IN_KEY',    '&amp;$z*3hM(XG+1SW~HZKFewE[[(Ew5L$+`jQ%7dC}/-D*Q0K;]U4&lt;idiDEtAs5/rUN' );
+define( 'NONCE_KEY',        'qcS@BBGtnjn/~:9a{.s*|c>n&amp;rHEQrq%FMOEv5;TQxjxM+rb=6@UHaC7!)h S;*:' );
+define( 'AUTH_SALT',        '6qzTZWp45V^91[[eRc;;e|/));82VtM5IR;G;]UbnrQ6YAg8bc`CNCA;1ncW KDP' );
+define( 'SECURE_AUTH_SALT', '(P.Bb1-=@Io]O/%iD?cA=$`%unDoe`Igj8[sqjQIL@]sYu}%ld8Xe]C}_5+b@]#-' );
+define( 'LOGGED_IN_SALT',   'a;,+rodP)*$^mEQhrOw:).&lt;*U;(SpI_ECnqN~p%eqrFf&lt;iMUb.uE7CCo-h Tj9zw' );
+define( 'NONCE_SALT',       '*o9.Dgp,@j1D-%iq7BDAiC#eNf>&amp;nS)_doj9s~CW:C/mzb5j&amp;=t~ggQ(OuG{[EfJ' );
+
+/**#@-*/
+
+/**
+ * WordPress database table prefix.
+ *
+ * You can have multiple installations in one database if you give each
+ * a unique prefix. Only numbers, letters, and underscores please!
+ *
+ * At the installation time, database tables are created with the specified prefix.
+ * Changing this value after WordPress is installed will make your site think
+ * it has not been installed.
+ *
+ * @link https://developer.wordpress.org/advanced-administration/wordpress/wp-config/#table-prefix
+ */
+$table_prefix = 'wp_';
+
+/**
+ * For developers: WordPress debugging mode.
+ *
+ * Change this to true to enable the display of notices during development.
+ * It is strongly recommended that plugin and theme developers use WP_DEBUG
+ * in their development environments.
+ *
+ * For information on other constants that can be used for debugging,
+ * visit the documentation.
+ *
+ * @link https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/
+ */
+define( 'WP_DEBUG', false );
+
+/* Add any custom values between this line and the "stop editing" line. */
+
+
+
+/* That's all, stop editing! Happy publishing. */
+
+/** Absolute path to the WordPress directory. */
+if ( ! defined( 'ABSPATH' ) ) {
+	define( 'ABSPATH', __DIR__ . '/' );
+}
+
+/** Sets up WordPress vars and included files. */
+require_once ABSPATH . 'wp-settings.php';
+</code></pre>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img10.jpg" alt="ไฟล์ wp-config.php" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img11.jpg" alt="การกำหนดค่า WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img12.jpg" alt="ขั้นตอนการติดตั้ง WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="row my-4">
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img13.jpg" alt="การกำหนดค่า WordPress - ภาพที่ 1" class="img-fluid rounded shadow">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <img src="../assets/img/chapter1/img14.jpg" alt="การกำหนดค่า WordPress - ภาพที่ 2" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <p>เนื่องจาก WordPress มีการอัปเดตเวอร์ชันบ่อยครั้ง โดยแต่ละเวอร์ชันห่างกันไม่นาน ซึ่งส่วนใหญ่เป็นการแก้ไขข้อผิดพลาดที่เกิดขึ้นจากการรายงานของผู้ใช้และนักพัฒนาทั่วโลก หากเวอร์ชันในบทเรียนนี้ต่างจากเวอร์ชันที่ใช้งานอยู่ ไม่ต้องกังวล เพราะพื้นฐานการใช้งานเหมือนกัน เพียงแต่หน้าตาและคำสั่งบางอย่างอาจแตกต่างกันเล็กน้อย</p>
+
+                        <p>เมื่อติดตั้ง WordPress เสร็จสมบูรณ์แล้ว หน้าแรกของเว็บไซต์จะปรากฏดังภาพต่อไปนี้ ซึ่งเป็นหน้าแรกเริ่มต้นของ WordPress ที่พร้อมให้เริ่มปรับแต่งและจัดการเนื้อหาได้</p>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img15.jpg" alt="หน้าแรกของ WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <h3>การเปลี่ยนภาษาใน WordPress</h3>
+
+                        <p>หากในตอนแรกได้ติดตั้ง WordPress เวอร์ชันภาษาอังกฤษ แต่ในภายหลังต้องการเปลี่ยนเป็นภาษาอื่น เช่น ภาษาไทย ภาษาจีน หรือภาษาญี่ปุ่น ก็สามารถทำได้ โดยทำตามขั้นตอนดังนี้:</p>
+
+                        <ol>
+                            <li>เข้าสู่ระบบ Backend ของ WordPress โดยเพิ่ม /wp-admin ต่อท้าย URL เช่น http://localhost/wp-admin</li>
+                            <li>ไปที่เมนู <strong>Settings</strong> (การตั้งค่า) แล้วเลือก <strong>General</strong> (ทั่วไป)</li>
+                            <li>ในส่วน <strong>Site Language</strong> (ภาษาของเว็บไซต์) ให้เลือกภาษาที่ต้องการ เช่น "ไทย" สำหรับภาษาไทย</li>
+                            <li>เลื่อนลงมาด้านล่างและคลิกปุ่ม <strong>Save Changes</strong> (บันทึกการเปลี่ยนแปลง)</li>
+                            <li>WordPress จะทำการดาวน์โหลดไฟล์ภาษาและเปลี่ยนภาษาของระบบทันที</li>
+                        </ol>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img16.jpg" alt="การเปลี่ยนภาษาใน WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <div class="text-center my-4">
+                            <img src="../assets/img/chapter1/img17.jpg" alt="ผลลัพธ์การเปลี่ยนภาษา WordPress" class="img-fluid rounded shadow">
+                        </div>
+
+                        <p>สำหรับเนื้อหาในบทเรียนนี้จะใช้หน้าจอ WordPress ที่กำหนดค่าเป็นภาษาอังกฤษ แต่เมื่อมีการกล่าวถึงคำสั่งใดก็จะแทรกคำสั่งภาษาไทยในวงเล็บข้างภาษาอังกฤษไว้ด้วย เพื่อให้ผู้ใช้ที่กำหนดหน้าจอเป็นภาษาไทยสามารถทำตามได้</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="row g-3 mb-4">
+                    <div class="col-md-6">
+                        <button class="btn btn-outline-secondary" disabled>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left me-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8z"/>
+            </svg>
+            ไม่มีบทก่อนหน้า
+        </button>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="chapter2.html" class="btn btn-primary">
+            บทถัดไป
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right ms-1" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+            </svg>
+        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">เนื้อหาส่วนนี้เรียบเรียงโดยสรุปจากหนังสือ: ประยุกต์สร้างเว็บไซต์ด้วย WordPress+Themes & Plugin เริ่มต้น โดย จีราวุธ วารินทร์ (2562)</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/script.js"></script>
+
+    <script>
+        // Chapter navigation with keyboard
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowLeft' && 1 > 1) {
+                window.location.href = 'chapter' + (1 - 1) + '.html';
+            }
+            if (e.key === 'ArrowRight' && 1 < 10) {
+                window.location.href = 'chapter' + (1 + 1) + '.html';
+            }
+            if (e.key === 'h' || e.key === 'H') {
+                if (!e.ctrlKey && !e.metaKey) {
+                    window.location.href = 'index.html';
+                }
+            }
+        });
+    </script>
+</body>
+</html>
